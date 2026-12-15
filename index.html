@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#6d3bd1"><meta name="description" content="Offline JAMB study workspace for Amaka Florence.">
+  <title>Amaka Florence — JAMB Study Workspace</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body><header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button><a class="brand" href="#home"><span class="brand-mark">AF</span><span>Amaka Florence<small>JAMB Study Workspace</small></span></a><label class="search"><span>⌕</span><input id="searchInput" placeholder="Search subjects and topics…" autocomplete="off"><kbd>/</kbd><div class="search-results" id="searchResults"></div></label><button class="top-progress" id="progressShortcut">My progress <b id="navProgress">0%</b></button></header>
+<div class="layout"><aside class="sidebar" id="sidebar"><button class="nav-link active" data-page="home">⌂ <span>Dashboard</span></button><button class="nav-link" data-page="progress">◷ <span>My progress</span></button><div id="sideSubjects"></div><div class="side-note">Your steady effort adds up.<br><b>Learn it. Understand it. Pass it.</b></div></aside><main id="app" tabindex="-1"></main></div><footer>Built for Amaka Florence · JAMB 2026/2027 Success</footer><div id="modalRoot"></div><script src="app.js"></script><script>if('serviceWorker' in navigator) addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script></body></html>
