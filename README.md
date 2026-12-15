@@ -1,4 +1,4 @@
-# Amaka Florence — JAMB Study Workspace
+# Learning Platform
 
 Offline-ready, single-page JAMB study app. Lessons and question banks are stored locally; no account or backend is required.
 
