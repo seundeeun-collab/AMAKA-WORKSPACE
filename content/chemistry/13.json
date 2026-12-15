@@ -1,0 +1,532 @@
+{
+  "id": "C13",
+  "subject": "Chemistry",
+  "title": "Rates of Chemical Reaction",
+  "definition": "Reaction rate is the change in concentration of reactant or product per unit time.",
+  "simple": "Reaction rate tells how quickly reactants turn into products.",
+  "formal": "Reaction rate is the change in concentration of reactant or product per unit time.",
+  "focus": [
+    "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+    "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+    "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+    "A catalyst offers a lower-activation-energy pathway and is regenerated."
+  ],
+  "points": [
+    "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+    "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+    "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+    "A catalyst offers a lower-activation-energy pathway and is regenerated."
+  ],
+  "steps": [
+    "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+    "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+    "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+    "A catalyst offers a lower-activation-energy pathway and is regenerated."
+  ],
+  "local": "Powdered limestone reacting faster than chips with acid; Food spoilage slowing in a refrigerator; Manganese(IV) oxide speeding peroxide decomposition.",
+  "examples": [
+    {
+      "title": "Rates of Chemical Reaction: recognise the concept",
+      "realLife": "Powdered limestone reacting faster than chips with acid",
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+      "question": "Using powdered limestone reacting faster than chips with acid, explain one syllabus point from Rates of Chemical Reaction.",
+      "answer": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time."
+    },
+    {
+      "title": "Rates of Chemical Reaction: apply the principle",
+      "realLife": "Food spoilage slowing in a refrigerator",
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+      "question": "Using food spoilage slowing in a refrigerator, explain one syllabus point from Rates of Chemical Reaction.",
+      "answer": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Manganese(IV) oxide speeding peroxide decomposition",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A reaction forms 40 cm³ gas in 20 s. Find average rate.",
+      "answer": "Rate=40/20=2 cm³ s⁻¹."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "rate = change in concentration / time  |  rate ∝ 1/time for fixed endpoint",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+    "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+    "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+    "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Activation energy",
+      "Minimum energy needed for reaction."
+    ],
+    [
+      "Collision frequency",
+      "Number of particle collisions per unit time."
+    ],
+    [
+      "Catalyst",
+      "Substance that changes rate and is regenerated."
+    ]
+  ],
+  "glossary": [
+    [
+      "Activation energy",
+      "Minimum energy needed for reaction."
+    ],
+    [
+      "Collision frequency",
+      "Number of particle collisions per unit time."
+    ],
+    [
+      "Catalyst",
+      "Substance that changes rate and is regenerated."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation."
+      ],
+      "answer": 3,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate."
+      ],
+      "answer": 3,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation."
+      ],
+      "answer": 3,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time."
+      ],
+      "answer": 3,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Rates of Chemical Reaction — Powdered limestone reacting faster than chips with acid.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time."
+      ],
+      "answer": 3,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation."
+      ],
+      "answer": 3,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Rates of Chemical Reaction — Food spoilage slowing in a refrigerator.",
+      "options": [
+        "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "A catalyst offers a lower-activation-energy pathway and is regenerated.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time."
+      ],
+      "answer": 3,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate."
+      ],
+      "answer": 3,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated."
+      ],
+      "answer": 3,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time."
+      ],
+      "answer": 3,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Rates of Chemical Reaction — Manganese(IV) oxide speeding peroxide decomposition.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Collision theory: particles must collide with sufficient energy and suitable orientation."
+      ],
+      "answer": 3,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated."
+      ],
+      "answer": 3,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate."
+      ],
+      "answer": 3,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst offers a lower-activation-energy pathway and is regenerated."
+      ],
+      "answer": 3,
+      "explanation": "A catalyst offers a lower-activation-energy pathway and is regenerated. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time."
+      ],
+      "answer": 3,
+      "explanation": "Rate can be measured by gas volume, mass change, precipitate formation or concentration change per time. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Higher temperature, concentration, pressure (gases), surface area and catalysts can increase rate. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Rates of Chemical Reaction — when interpreting a JAMB practical or diagram for Rates of Chemical Reaction.",
+      "options": [
+        "Collision theory: particles must collide with sufficient energy and suitable orientation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Collision theory: particles must collide with sufficient energy and suitable orientation. This is the syllabus point being tested in Rates of Chemical Reaction."
+    },
+    {
+      "question": "A reaction forms 40 cm³ gas in 20 s. Find average rate.",
+      "options": [
+        "2 cm³ s⁻¹",
+        "4 cm³ s⁻¹",
+        "1 cm³ s⁻¹",
+        "3 cm³ s⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "Rate=40/20=2 cm³ s⁻¹."
+    }
+  ]
+}

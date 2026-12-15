@@ -1,0 +1,532 @@
+{
+  "id": "B23",
+  "subject": "Biology",
+  "title": "Theories of Evolution",
+  "definition": "Evolutionary theories explain how inherited characteristics in populations change over generations and how diversity arises.",
+  "simple": "Evolution explains how inherited traits in populations change over generations.",
+  "formal": "Evolutionary theories explain how inherited characteristics in populations change over generations and how diversity arises.",
+  "focus": [
+    "Lamarck proposed use/disuse and inheritance of acquired characteristics; this is not the accepted mechanism for inherited evolution.",
+    "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+    "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+    "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs."
+  ],
+  "points": [
+    "Lamarck proposed use/disuse and inheritance of acquired characteristics; this is not the accepted mechanism for inherited evolution.",
+    "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+    "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+    "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs."
+  ],
+  "steps": [
+    "Lamarck proposed use/disuse and inheritance of acquired characteristics; this is not the accepted mechanism for inherited evolution.",
+    "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+    "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+    "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs."
+  ],
+  "local": "Insecticide resistance in mosquito populations; Darwin’s finch beak variation; Antibiotic resistance selected in bacteria.",
+  "examples": [
+    {
+      "title": "Theories of Evolution: recognise the concept",
+      "realLife": "Insecticide resistance in mosquito populations",
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; this is not the accepted mechanism for inherited evolution.",
+      "question": "Using insecticide resistance in mosquito populations, explain one syllabus point from Theories of Evolution.",
+      "answer": "Lamarck proposed use/disuse and inheritance of acquired characteristics; this is not the accepted mechanism for inherited evolution."
+    },
+    {
+      "title": "Theories of Evolution: apply the principle",
+      "realLife": "Darwin’s finch beak variation",
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+      "question": "Using darwin’s finch beak variation, explain one syllabus point from Theories of Evolution.",
+      "answer": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success."
+    },
+    {
+      "title": "Theories of Evolution: JAMB practice",
+      "realLife": "Antibiotic resistance selected in bacteria",
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+      "question": "Using antibiotic resistance selected in bacteria, explain one syllabus point from Theories of Evolution.",
+      "answer": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "heritable variation + differential reproduction → allele-frequency change over generations",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Lamarck proposed use/disuse and inheritance of acquired characteristics; this is not the accepted mechanism for inherited evolution.",
+    "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+    "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+    "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Natural selection",
+      "Differential survival/reproduction linked to inherited traits."
+    ],
+    [
+      "Mutation",
+      "Change in genetic material."
+    ],
+    [
+      "Adaptation",
+      "Inherited feature increasing reproductive success in context."
+    ]
+  ],
+  "glossary": [
+    [
+      "Natural selection",
+      "Differential survival/reproduction linked to inherited traits."
+    ],
+    [
+      "Mutation",
+      "Change in genetic material."
+    ],
+    [
+      "Adaptation",
+      "Inherited feature increasing reproductive success in context."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "this is not the accepted mechanism for inherited evolution.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success."
+      ],
+      "answer": 3,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;"
+      ],
+      "answer": 3,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "this is not the accepted mechanism for inherited evolution."
+      ],
+      "answer": 3,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change."
+      ],
+      "answer": 3,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Theories of Evolution — Insecticide resistance in mosquito populations.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;"
+      ],
+      "answer": 3,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "this is not the accepted mechanism for inherited evolution.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;"
+      ],
+      "answer": 3,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "this is not the accepted mechanism for inherited evolution.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success."
+      ],
+      "answer": 3,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Theories of Evolution — Darwin’s finch beak variation.",
+      "options": [
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "this is not the accepted mechanism for inherited evolution.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change."
+      ],
+      "answer": 3,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs."
+      ],
+      "answer": 3,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "this is not the accepted mechanism for inherited evolution."
+      ],
+      "answer": 3,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Theories of Evolution — Antibiotic resistance selected in bacteria.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs."
+      ],
+      "answer": 3,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;"
+      ],
+      "answer": 3,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "this is not the accepted mechanism for inherited evolution.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change."
+      ],
+      "answer": 3,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Lamarck proposed use/disuse and inheritance of acquired characteristics;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Lamarck proposed use/disuse and inheritance of acquired characteristics; This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "this is not the accepted mechanism for inherited evolution.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "this is not the accepted mechanism for inherited evolution. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "Darwin proposed natural selection: heritable variation, competition and differential reproductive success.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Darwin proposed natural selection: heritable variation, competition and differential reproductive success. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Modern evolutionary theory combines natural selection with genetics, mutation, recombination and population change. This is the syllabus point being tested in Theories of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Theories of Evolution — when interpreting a JAMB practical or diagram for Theories of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Evolution occurs in populations over generations, not because individuals intentionally change to meet needs. This is the syllabus point being tested in Theories of Evolution."
+    }
+  ]
+}

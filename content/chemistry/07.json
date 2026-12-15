@@ -1,0 +1,532 @@
+{
+  "id": "C7",
+  "subject": "Chemistry",
+  "title": "Solubility",
+  "definition": "Solubility is the maximum amount of solute that dissolves in a specified amount of solvent at a stated temperature.",
+  "simple": "Solubility tells how much of a substance can dissolve in a solvent.",
+  "formal": "Solubility is the maximum amount of solute that dissolves in a specified amount of solvent at a stated temperature.",
+  "focus": [
+    "A saturated solution is in dynamic equilibrium with undissolved solute; an unsaturated solution can dissolve more.",
+    "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+    "For most solids, solubility increases with temperature; gas solubility usually decreases as temperature rises.",
+    "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution."
+  ],
+  "points": [
+    "A saturated solution is in dynamic equilibrium with undissolved solute; an unsaturated solution can dissolve more.",
+    "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+    "For most solids, solubility increases with temperature; gas solubility usually decreases as temperature rises.",
+    "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution."
+  ],
+  "steps": [
+    "A saturated solution is in dynamic equilibrium with undissolved solute; an unsaturated solution can dissolve more.",
+    "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+    "For most solids, solubility increases with temperature; gas solubility usually decreases as temperature rises.",
+    "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution."
+  ],
+  "local": "Sugar dissolving in hot tea; Salt crystals forming as brine evaporates; A cold fizzy drink retaining more dissolved CO₂.",
+  "examples": [
+    {
+      "title": "Solubility: recognise the concept",
+      "realLife": "Sugar dissolving in hot tea",
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; an unsaturated solution can dissolve more.",
+      "question": "Using sugar dissolving in hot tea, explain one syllabus point from Solubility.",
+      "answer": "A saturated solution is in dynamic equilibrium with undissolved solute; an unsaturated solution can dissolve more."
+    },
+    {
+      "title": "Solubility: apply the principle",
+      "realLife": "Salt crystals forming as brine evaporates",
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+      "question": "Using salt crystals forming as brine evaporates, explain one syllabus point from Solubility.",
+      "answer": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A cold fizzy drink retaining more dissolved CO₂",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "At a given temperature, 30 g solute dissolves in 100 g water. How much dissolves in 250 g water at the same temperature?",
+      "answer": "30×250/100=75 g."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "solubility = mass solute / 100 g solvent (at stated temperature)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "A saturated solution is in dynamic equilibrium with undissolved solute; an unsaturated solution can dissolve more.",
+    "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+    "For most solids, solubility increases with temperature; gas solubility usually decreases as temperature rises.",
+    "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Solute",
+      "Substance dissolved."
+    ],
+    [
+      "Solvent",
+      "Liquid that dissolves a solute."
+    ],
+    [
+      "Saturated solution",
+      "Solution holding the maximum dissolved solute at given conditions."
+    ]
+  ],
+  "glossary": [
+    [
+      "Solute",
+      "Substance dissolved."
+    ],
+    [
+      "Solvent",
+      "Liquid that dissolves a solute."
+    ],
+    [
+      "Saturated solution",
+      "Solution holding the maximum dissolved solute at given conditions."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A saturated solution is in dynamic equilibrium with undissolved solute;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "an unsaturated solution can dissolve more.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "For most solids, solubility increases with temperature;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "For most solids, solubility increases with temperature; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "gas solubility usually decreases as temperature rises.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "gas solubility usually decreases as temperature rises. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "A saturated solution is in dynamic equilibrium with undissolved solute;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which definition matches the term being tested? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "an unsaturated solution can dissolve more.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations."
+      ],
+      "answer": 3,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Solubility — Sugar dissolving in hot tea.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "For most solids, solubility increases with temperature;"
+      ],
+      "answer": 3,
+      "explanation": "For most solids, solubility increases with temperature; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "gas solubility usually decreases as temperature rises.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "gas solubility usually decreases as temperature rises. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution."
+      ],
+      "answer": 3,
+      "explanation": "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A saturated solution is in dynamic equilibrium with undissolved solute;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "an unsaturated solution can dissolve more.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "For most solids, solubility increases with temperature;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "For most solids, solubility increases with temperature; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "gas solubility usually decreases as temperature rises.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "gas solubility usually decreases as temperature rises. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which definition matches the term being tested? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "A saturated solution is in dynamic equilibrium with undissolved solute;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Solubility — Salt crystals forming as brine evaporates.",
+      "options": [
+        "an unsaturated solution can dissolve more.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "For most solids, solubility increases with temperature;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "For most solids, solubility increases with temperature; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "gas solubility usually decreases as temperature rises.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "gas solubility usually decreases as temperature rises. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A saturated solution is in dynamic equilibrium with undissolved solute;"
+      ],
+      "answer": 3,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "an unsaturated solution can dissolve more.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which definition matches the term being tested? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "For most solids, solubility increases with temperature;"
+      ],
+      "answer": 3,
+      "explanation": "For most solids, solubility increases with temperature; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "gas solubility usually decreases as temperature rises.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "gas solubility usually decreases as temperature rises. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Solubility — A cold fizzy drink retaining more dissolved CO₂.",
+      "options": [
+        "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "A saturated solution is in dynamic equilibrium with undissolved solute;"
+      ],
+      "answer": 3,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "an unsaturated solution can dissolve more.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "For most solids, solubility increases with temperature;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "For most solids, solubility increases with temperature; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "gas solubility usually decreases as temperature rises.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "gas solubility usually decreases as temperature rises. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Crystallisation obtains crystals by evaporating some solvent then cooling a hot saturated solution. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A saturated solution is in dynamic equilibrium with undissolved solute;"
+      ],
+      "answer": 3,
+      "explanation": "A saturated solution is in dynamic equilibrium with undissolved solute; This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which definition matches the term being tested? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "an unsaturated solution can dissolve more.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "an unsaturated solution can dissolve more. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Solubility — when interpreting a JAMB practical or diagram for Solubility.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Solubility curves show how solubility changes with temperature and allow crystallisation calculations.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Solubility curves show how solubility changes with temperature and allow crystallisation calculations. This is the syllabus point being tested in Solubility."
+    },
+    {
+      "question": "At a given temperature, 30 g solute dissolves in 100 g water. How much dissolves in 250 g water at the same temperature?",
+      "options": [
+        "75 g",
+        "150 g",
+        "37.5 g",
+        "76 g"
+      ],
+      "answer": 0,
+      "explanation": "30×250/100=75 g."
+    }
+  ]
+}

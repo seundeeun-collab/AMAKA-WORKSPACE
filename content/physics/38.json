@@ -1,0 +1,532 @@
+{
+  "id": "P38",
+  "subject": "Physics",
+  "title": "Elementary Modern Physics - Bohr's Theory",
+  "definition": "Bohr’s model describes hydrogen electrons in permitted energy levels; transitions between levels involve absorption or emission of photons.",
+  "simple": "Bohr’s model says electrons in an atom can have only certain energies.",
+  "formal": "Bohr’s model describes hydrogen electrons in permitted energy levels; transitions between levels involve absorption or emission of photons.",
+  "focus": [
+    "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+    "An electron emits a photon when it moves to a lower energy level; it absorbs a photon to move higher.",
+    "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+    "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms."
+  ],
+  "points": [
+    "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+    "An electron emits a photon when it moves to a lower energy level; it absorbs a photon to move higher.",
+    "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+    "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms."
+  ],
+  "steps": [
+    "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+    "An electron emits a photon when it moves to a lower energy level; it absorbs a photon to move higher.",
+    "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+    "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms."
+  ],
+  "local": "Hydrogen gas emission lines; A fluorescent lamp spectrum; Energy absorbed by an atom after excitation.",
+  "examples": [
+    {
+      "title": "Elementary Modern Physics - Bohr's Theory: recognise the concept",
+      "realLife": "Hydrogen gas emission lines",
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+      "question": "Using hydrogen gas emission lines, explain one syllabus point from Elementary Modern Physics - Bohr's Theory.",
+      "answer": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model."
+    },
+    {
+      "title": "Elementary Modern Physics - Bohr's Theory: apply the principle",
+      "realLife": "A fluorescent lamp spectrum",
+      "explanation": "An electron emits a photon when it moves to a lower energy level; it absorbs a photon to move higher.",
+      "question": "Using a fluorescent lamp spectrum, explain one syllabus point from Elementary Modern Physics - Bohr's Theory.",
+      "answer": "An electron emits a photon when it moves to a lower energy level; it absorbs a photon to move higher."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Energy absorbed by an atom after excitation",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "An atom emits light of wavelength 600 nm. Find photon energy (h=6.63×10⁻³⁴ J s, c=3×10⁸ m s⁻¹).",
+      "answer": "E=hc/λ=(6.63×10⁻³⁴×3×10⁸)/(600×10⁻⁹)=3.32×10⁻¹⁹ J."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "ΔE = hf = hc/λ",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+    "An electron emits a photon when it moves to a lower energy level; it absorbs a photon to move higher.",
+    "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+    "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Energy level",
+      "Allowed electron energy in an atom."
+    ],
+    [
+      "Line spectrum",
+      "Discrete wavelengths emitted or absorbed by atoms."
+    ],
+    [
+      "Photon",
+      "Quantum of electromagnetic energy."
+    ]
+  ],
+  "glossary": [
+    [
+      "Energy level",
+      "Allowed electron energy in an atom."
+    ],
+    [
+      "Line spectrum",
+      "Discrete wavelengths emitted or absorbed by atoms."
+    ],
+    [
+      "Photon",
+      "Quantum of electromagnetic energy."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "An electron emits a photon when it moves to a lower energy level;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "it absorbs a photon to move higher."
+      ],
+      "answer": 3,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude."
+      ],
+      "answer": 3,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms."
+      ],
+      "answer": 3,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model."
+      ],
+      "answer": 3,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "An electron emits a photon when it moves to a lower energy level;"
+      ],
+      "answer": 3,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "it absorbs a photon to move higher.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Elementary Modern Physics - Bohr's Theory — Hydrogen gas emission lines.",
+      "options": [
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "An electron emits a photon when it moves to a lower energy level;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "A scalar always has a direction.",
+        "it absorbs a photon to move higher.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "An electron emits a photon when it moves to a lower energy level;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "it absorbs a photon to move higher.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Elementary Modern Physics - Bohr's Theory — A fluorescent lamp spectrum.",
+      "options": [
+        "A scalar always has a direction.",
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model."
+      ],
+      "answer": 3,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "An electron emits a photon when it moves to a lower energy level;"
+      ],
+      "answer": 3,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "it absorbs a photon to move higher.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "An electron emits a photon when it moves to a lower energy level;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "it absorbs a photon to move higher."
+      ],
+      "answer": 3,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Elementary Modern Physics - Bohr's Theory — Energy absorbed by an atom after excitation.",
+      "options": [
+        "A scalar always has a direction.",
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "An electron emits a photon when it moves to a lower energy level;"
+      ],
+      "answer": 3,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "it absorbs a photon to move higher.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms."
+      ],
+      "answer": 3,
+      "explanation": "The model explains hydrogen’s line spectrum but is not a complete model for multi-electron atoms. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Electrons occupy discrete stationary energy levels and do not radiate while in an allowed orbit in the model. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "An electron emits a photon when it moves to a lower energy level;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "An electron emits a photon when it moves to a lower energy level; This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "it absorbs a photon to move higher.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "it absorbs a photon to move higher. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elementary Modern Physics - Bohr's Theory — when interpreting a JAMB practical or diagram for Elementary Modern Physics - Bohr's Theory.",
+      "options": [
+        "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Photon energy equals the difference between energy levels: hf = E₂ − E₁ in magnitude. This is the syllabus point being tested in Elementary Modern Physics - Bohr's Theory."
+    },
+    {
+      "question": "An atom emits light of wavelength 600 nm. Find photon energy (h=6.63×10⁻³⁴ J s, c=3×10⁸ m s⁻¹).",
+      "options": [
+        "3.32 × 10⁻¹⁹ J",
+        "6.64 × 10⁻¹⁹ J",
+        "1.66 × 10⁻¹⁹ J",
+        "4.32 × 10⁻¹⁹ J"
+      ],
+      "answer": 0,
+      "explanation": "E=hc/λ=(6.63×10⁻³⁴×3×10⁸)/(600×10⁻⁹)=3.32×10⁻¹⁹ J."
+    }
+  ]
+}

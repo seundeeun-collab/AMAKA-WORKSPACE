@@ -1,0 +1,532 @@
+{
+  "id": "P36",
+  "subject": "Physics",
+  "title": "Simple A.C. Circuits",
+  "definition": "An alternating-current circuit has current and potential difference that reverse direction periodically.",
+  "simple": "Alternating current repeatedly changes direction.",
+  "formal": "An alternating-current circuit has current and potential difference that reverse direction periodically.",
+  "focus": [
+    "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; rms gives equivalent heating effect.",
+    "In a resistor, current and voltage are in phase. In an inductor current lags; in a capacitor current leads.",
+    "Inductive reactance Xₗ = 2πfL; capacitive reactance X꜀ = 1/(2πfC).",
+    "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour."
+  ],
+  "points": [
+    "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; rms gives equivalent heating effect.",
+    "In a resistor, current and voltage are in phase. In an inductor current lags; in a capacitor current leads.",
+    "Inductive reactance Xₗ = 2πfL; capacitive reactance X꜀ = 1/(2πfC).",
+    "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour."
+  ],
+  "steps": [
+    "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; rms gives equivalent heating effect.",
+    "In a resistor, current and voltage are in phase. In an inductor current lags; in a capacitor current leads.",
+    "Inductive reactance Xₗ = 2πfL; capacitive reactance X꜀ = 1/(2πfC).",
+    "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour."
+  ],
+  "local": "A 230 V mains appliance; Comparing peak and rms voltage; A capacitor in an AC circuit.",
+  "examples": [
+    {
+      "title": "Simple A.C. Circuits: recognise the concept",
+      "realLife": "A 230 V mains appliance",
+      "explanation": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; rms gives equivalent heating effect.",
+      "question": "Using a 230 v mains appliance, explain one syllabus point from Simple A.C. Circuits.",
+      "answer": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; rms gives equivalent heating effect."
+    },
+    {
+      "title": "Simple A.C. Circuits: apply the principle",
+      "realLife": "Comparing peak and rms voltage",
+      "explanation": "In a resistor, current and voltage are in phase. In an inductor current lags; in a capacitor current leads.",
+      "question": "Using comparing peak and rms voltage, explain one syllabus point from Simple A.C. Circuits.",
+      "answer": "In a resistor, current and voltage are in phase. In an inductor current lags; in a capacitor current leads."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A capacitor in an AC circuit",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "An AC supply has peak voltage 325 V. Find its rms voltage.",
+      "answer": "Vᵣₘₛ=V₀/√2=325/1.414≈230 V."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "Iᵣₘₛ = I₀/√2  |  Xₗ = 2πfL  |  X꜀ = 1/(2πfC)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; rms gives equivalent heating effect.",
+    "In a resistor, current and voltage are in phase. In an inductor current lags; in a capacitor current leads.",
+    "Inductive reactance Xₗ = 2πfL; capacitive reactance X꜀ = 1/(2πfC).",
+    "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "RMS value",
+      "DC-equivalent value for the same heating effect."
+    ],
+    [
+      "Reactance",
+      "AC opposition from inductance or capacitance."
+    ],
+    [
+      "Frequency",
+      "AC cycles per second."
+    ]
+  ],
+  "glossary": [
+    [
+      "RMS value",
+      "DC-equivalent value for the same heating effect."
+    ],
+    [
+      "Reactance",
+      "AC opposition from inductance or capacitance."
+    ],
+    [
+      "Frequency",
+      "AC cycles per second."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "rms gives equivalent heating effect.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "rms gives equivalent heating effect. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "A scalar always has a direction.",
+        "In a resistor, current and voltage are in phase.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "In a resistor, current and voltage are in phase. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "In an inductor current lags;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "In an inductor current lags; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "in a capacitor current leads."
+      ],
+      "answer": 3,
+      "explanation": "in a capacitor current leads. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "Inductive reactance Xₗ = 2πfL;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Inductive reactance Xₗ = 2πfL; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "capacitive reactance X꜀ = 1/(2πfC)."
+      ],
+      "answer": 3,
+      "explanation": "capacitive reactance X꜀ = 1/(2πfC). This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Simple A.C. Circuits — A 230 V mains appliance.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "rms gives equivalent heating effect."
+      ],
+      "answer": 3,
+      "explanation": "rms gives equivalent heating effect. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "In a resistor, current and voltage are in phase."
+      ],
+      "answer": 3,
+      "explanation": "In a resistor, current and voltage are in phase. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "In an inductor current lags;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "In an inductor current lags; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "in a capacitor current leads.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "in a capacitor current leads. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Inductive reactance Xₗ = 2πfL;"
+      ],
+      "answer": 3,
+      "explanation": "Inductive reactance Xₗ = 2πfL; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "capacitive reactance X꜀ = 1/(2πfC).",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "capacitive reactance X꜀ = 1/(2πfC). This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "rms gives equivalent heating effect.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "rms gives equivalent heating effect. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "In a resistor, current and voltage are in phase."
+      ],
+      "answer": 3,
+      "explanation": "In a resistor, current and voltage are in phase. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Simple A.C. Circuits — Comparing peak and rms voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "In an inductor current lags;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "In an inductor current lags; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "in a capacitor current leads.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "in a capacitor current leads. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Inductive reactance Xₗ = 2πfL;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Inductive reactance Xₗ = 2πfL; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "capacitive reactance X꜀ = 1/(2πfC)."
+      ],
+      "answer": 3,
+      "explanation": "capacitive reactance X꜀ = 1/(2πfC). This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour."
+      ],
+      "answer": 3,
+      "explanation": "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "rms gives equivalent heating effect."
+      ],
+      "answer": 3,
+      "explanation": "rms gives equivalent heating effect. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "In a resistor, current and voltage are in phase."
+      ],
+      "answer": 3,
+      "explanation": "In a resistor, current and voltage are in phase. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "In an inductor current lags;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "In an inductor current lags; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "in a capacitor current leads."
+      ],
+      "answer": 3,
+      "explanation": "in a capacitor current leads. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Simple A.C. Circuits — A capacitor in an AC circuit.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Inductive reactance Xₗ = 2πfL;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Inductive reactance Xₗ = 2πfL; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "capacitive reactance X꜀ = 1/(2πfC).",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "capacitive reactance X꜀ = 1/(2πfC). This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Transformer action, impedance and phase relationships explain AC power transmission and circuit behaviour. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "A scalar always has a direction.",
+        "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "For sinusoidal AC, peak value I₀ and rms value Iᵣₘₛ = I₀/√2; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "rms gives equivalent heating effect.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "rms gives equivalent heating effect. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "In a resistor, current and voltage are in phase."
+      ],
+      "answer": 3,
+      "explanation": "In a resistor, current and voltage are in phase. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "A scalar always has a direction.",
+        "In an inductor current lags;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "In an inductor current lags; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "in a capacitor current leads."
+      ],
+      "answer": 3,
+      "explanation": "in a capacitor current leads. This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Inductive reactance Xₗ = 2πfL;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Inductive reactance Xₗ = 2πfL; This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple A.C. Circuits — when interpreting a JAMB practical or diagram for Simple A.C. Circuits.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "capacitive reactance X꜀ = 1/(2πfC)."
+      ],
+      "answer": 3,
+      "explanation": "capacitive reactance X꜀ = 1/(2πfC). This is the syllabus point being tested in Simple A.C. Circuits."
+    },
+    {
+      "question": "An AC supply has peak voltage 325 V. Find its rms voltage.",
+      "options": [
+        "230 V",
+        "460 V",
+        "115 V",
+        "231 V"
+      ],
+      "answer": 0,
+      "explanation": "Vᵣₘₛ=V₀/√2=325/1.414≈230 V."
+    }
+  ]
+}

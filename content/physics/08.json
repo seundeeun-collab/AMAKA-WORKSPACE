@@ -1,0 +1,532 @@
+{
+  "id": "P8",
+  "subject": "Physics",
+  "title": "Simple Machines",
+  "definition": "A simple machine changes the magnitude or direction of a force, or the distance over which it acts, to make a task easier.",
+  "simple": "A simple machine makes a task easier by changing a force or its direction.",
+  "formal": "A simple machine changes the magnitude or direction of a force, or the distance over which it acts, to make a task easier.",
+  "focus": [
+    "Lever classes depend on the relative positions of fulcrum, effort and load. Identify the pivot before classifying.",
+    "Mechanical advantage MA = load/effort; velocity ratio VR = effort distance/load distance.",
+    "Efficiency = (MA/VR) × 100%; ideal machines have no energy loss, while real machines lose energy to friction.",
+    "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines."
+  ],
+  "points": [
+    "Lever classes depend on the relative positions of fulcrum, effort and load. Identify the pivot before classifying.",
+    "Mechanical advantage MA = load/effort; velocity ratio VR = effort distance/load distance.",
+    "Efficiency = (MA/VR) × 100%; ideal machines have no energy loss, while real machines lose energy to friction.",
+    "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines."
+  ],
+  "steps": [
+    "Lever classes depend on the relative positions of fulcrum, effort and load. Identify the pivot before classifying.",
+    "Mechanical advantage MA = load/effort; velocity ratio VR = effort distance/load distance.",
+    "Efficiency = (MA/VR) × 100%; ideal machines have no energy loss, while real machines lose energy to friction.",
+    "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines."
+  ],
+  "local": "Using a crowbar to lift a heavy crate; A pulley lifting a water bucket from a well; A wheelbarrow carrying market goods.",
+  "examples": [
+    {
+      "title": "Simple Machines: recognise the concept",
+      "realLife": "Using a crowbar to lift a heavy crate",
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. Identify the pivot before classifying.",
+      "question": "Using using a crowbar to lift a heavy crate, explain one syllabus point from Simple Machines.",
+      "answer": "Lever classes depend on the relative positions of fulcrum, effort and load. Identify the pivot before classifying."
+    },
+    {
+      "title": "Simple Machines: apply the principle",
+      "realLife": "A pulley lifting a water bucket from a well",
+      "explanation": "Mechanical advantage MA = load/effort; velocity ratio VR = effort distance/load distance.",
+      "question": "Using a pulley lifting a water bucket from a well, explain one syllabus point from Simple Machines.",
+      "answer": "Mechanical advantage MA = load/effort; velocity ratio VR = effort distance/load distance."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A wheelbarrow carrying market goods",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A machine lifts a 300 N load with an effort of 75 N. Find mechanical advantage.",
+      "answer": "MA = load/effort = 300/75 = 4."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "MA = L/E  |  VR = dₑ/dₗ  |  efficiency = MA/VR × 100%",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Lever classes depend on the relative positions of fulcrum, effort and load. Identify the pivot before classifying.",
+    "Mechanical advantage MA = load/effort; velocity ratio VR = effort distance/load distance.",
+    "Efficiency = (MA/VR) × 100%; ideal machines have no energy loss, while real machines lose energy to friction.",
+    "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Effort",
+      "Input force applied to a machine."
+    ],
+    [
+      "Load",
+      "Resistance or useful output force."
+    ],
+    [
+      "Fulcrum",
+      "Pivot about which a lever turns."
+    ]
+  ],
+  "glossary": [
+    [
+      "Effort",
+      "Input force applied to a machine."
+    ],
+    [
+      "Load",
+      "Resistance or useful output force."
+    ],
+    [
+      "Fulcrum",
+      "Pivot about which a lever turns."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "Lever classes depend on the relative positions of fulcrum, effort and load.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Identify the pivot before classifying.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Identify the pivot before classifying. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "Mechanical advantage MA = load/effort;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Mechanical advantage MA = load/effort; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "velocity ratio VR = effort distance/load distance.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "velocity ratio VR = effort distance/load distance. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "Efficiency = (MA/VR) × 100%;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Efficiency = (MA/VR) × 100%; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "ideal machines have no energy loss, while real machines lose energy to friction."
+      ],
+      "answer": 3,
+      "explanation": "ideal machines have no energy loss, while real machines lose energy to friction. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines."
+      ],
+      "answer": 3,
+      "explanation": "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Lever classes depend on the relative positions of fulcrum, effort and load.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Identify the pivot before classifying.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Identify the pivot before classifying. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Simple Machines — Using a crowbar to lift a heavy crate.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Mechanical advantage MA = load/effort;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Mechanical advantage MA = load/effort; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "velocity ratio VR = effort distance/load distance.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "velocity ratio VR = effort distance/load distance. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Efficiency = (MA/VR) × 100%;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Efficiency = (MA/VR) × 100%; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "ideal machines have no energy loss, while real machines lose energy to friction."
+      ],
+      "answer": 3,
+      "explanation": "ideal machines have no energy loss, while real machines lose energy to friction. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "A scalar always has a direction.",
+        "Lever classes depend on the relative positions of fulcrum, effort and load.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Identify the pivot before classifying.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Identify the pivot before classifying. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Mechanical advantage MA = load/effort;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Mechanical advantage MA = load/effort; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "velocity ratio VR = effort distance/load distance.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "velocity ratio VR = effort distance/load distance. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Efficiency = (MA/VR) × 100%;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Efficiency = (MA/VR) × 100%; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Simple Machines — A pulley lifting a water bucket from a well.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "ideal machines have no energy loss, while real machines lose energy to friction."
+      ],
+      "answer": 3,
+      "explanation": "ideal machines have no energy loss, while real machines lose energy to friction. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "Lever classes depend on the relative positions of fulcrum, effort and load.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Identify the pivot before classifying."
+      ],
+      "answer": 3,
+      "explanation": "Identify the pivot before classifying. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Mechanical advantage MA = load/effort;"
+      ],
+      "answer": 3,
+      "explanation": "Mechanical advantage MA = load/effort; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "velocity ratio VR = effort distance/load distance.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "velocity ratio VR = effort distance/load distance. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Efficiency = (MA/VR) × 100%;"
+      ],
+      "answer": 3,
+      "explanation": "Efficiency = (MA/VR) × 100%; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "ideal machines have no energy loss, while real machines lose energy to friction.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "ideal machines have no energy loss, while real machines lose energy to friction. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Lever classes depend on the relative positions of fulcrum, effort and load.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Simple Machines — A wheelbarrow carrying market goods.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Identify the pivot before classifying.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Identify the pivot before classifying. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "Mechanical advantage MA = load/effort;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Mechanical advantage MA = load/effort; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "velocity ratio VR = effort distance/load distance.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "velocity ratio VR = effort distance/load distance. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Efficiency = (MA/VR) × 100%;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Efficiency = (MA/VR) × 100%; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "ideal machines have no energy loss, while real machines lose energy to friction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "ideal machines have no energy loss, while real machines lose energy to friction. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Pulleys, wheel-and-axle systems, inclined planes and screws are common machines. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Lever classes depend on the relative positions of fulcrum, effort and load."
+      ],
+      "answer": 3,
+      "explanation": "Lever classes depend on the relative positions of fulcrum, effort and load. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Identify the pivot before classifying."
+      ],
+      "answer": 3,
+      "explanation": "Identify the pivot before classifying. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which definition matches the term being tested? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Mechanical advantage MA = load/effort;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Mechanical advantage MA = load/effort; This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Simple Machines — when interpreting a JAMB practical or diagram for Simple Machines.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "velocity ratio VR = effort distance/load distance.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "velocity ratio VR = effort distance/load distance. This is the syllabus point being tested in Simple Machines."
+    },
+    {
+      "question": "A machine lifts a 300 N load with an effort of 75 N. Find mechanical advantage.",
+      "options": [
+        "4",
+        "8",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "MA = load/effort = 300/75 = 4."
+    }
+  ]
+}

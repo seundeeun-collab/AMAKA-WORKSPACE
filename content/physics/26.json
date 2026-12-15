@@ -1,0 +1,532 @@
+{
+  "id": "P26",
+  "subject": "Physics",
+  "title": "Optical Instruments",
+  "definition": "Optical instruments use lenses or mirrors to form images for viewing or measurement.",
+  "simple": "Optical instruments use lenses or mirrors to make useful images.",
+  "formal": "Optical instruments use lenses or mirrors to form images for viewing or measurement.",
+  "focus": [
+    "A converging lens is thicker at the centre; a diverging lens is thinner at the centre.",
+    "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; magnification m = image height/object height = v/u in magnitude.",
+    "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+    "The eye focuses images on the retina; spectacles correct common refractive errors."
+  ],
+  "points": [
+    "A converging lens is thicker at the centre; a diverging lens is thinner at the centre.",
+    "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; magnification m = image height/object height = v/u in magnitude.",
+    "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+    "The eye focuses images on the retina; spectacles correct common refractive errors."
+  ],
+  "steps": [
+    "A converging lens is thicker at the centre; a diverging lens is thinner at the centre.",
+    "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; magnification m = image height/object height = v/u in magnitude.",
+    "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+    "The eye focuses images on the retina; spectacles correct common refractive errors."
+  ],
+  "local": "A magnifying glass reading small print; A camera focusing on a market stall; Spectacles correcting short-sightedness.",
+  "examples": [
+    {
+      "title": "Optical Instruments: recognise the concept",
+      "realLife": "A magnifying glass reading small print",
+      "explanation": "A converging lens is thicker at the centre; a diverging lens is thinner at the centre.",
+      "question": "Using a magnifying glass reading small print, explain one syllabus point from Optical Instruments.",
+      "answer": "A converging lens is thicker at the centre; a diverging lens is thinner at the centre."
+    },
+    {
+      "title": "Optical Instruments: apply the principle",
+      "realLife": "A camera focusing on a market stall",
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; magnification m = image height/object height = v/u in magnitude.",
+      "question": "Using a camera focusing on a market stall, explain one syllabus point from Optical Instruments.",
+      "answer": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; magnification m = image height/object height = v/u in magnitude."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Spectacles correcting short-sightedness",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "An object is 30 cm from a converging lens of focal length 10 cm. Find image distance.",
+      "answer": "1/v=1/f−1/u=1/10−1/30=1/15; v=15 cm."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "1/f = 1/u + 1/v  |  m = v/u = hᵢ/hₒ",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "A converging lens is thicker at the centre; a diverging lens is thinner at the centre.",
+    "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; magnification m = image height/object height = v/u in magnitude.",
+    "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+    "The eye focuses images on the retina; spectacles correct common refractive errors.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Focal length",
+      "Distance from lens centre to principal focus."
+    ],
+    [
+      "Magnification",
+      "Image size divided by object size."
+    ],
+    [
+      "Accommodation",
+      "Eye lens adjustment for focusing at different distances."
+    ]
+  ],
+  "glossary": [
+    [
+      "Focal length",
+      "Distance from lens centre to principal focus."
+    ],
+    [
+      "Magnification",
+      "Image size divided by object size."
+    ],
+    [
+      "Accommodation",
+      "Eye lens adjustment for focusing at different distances."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "A converging lens is thicker at the centre;"
+      ],
+      "answer": 3,
+      "explanation": "A converging lens is thicker at the centre; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "a diverging lens is thinner at the centre."
+      ],
+      "answer": 3,
+      "explanation": "a diverging lens is thinner at the centre. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "magnification m = image height/object height = v/u in magnitude."
+      ],
+      "answer": 3,
+      "explanation": "magnification m = image height/object height = v/u in magnitude. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "The eye focuses images on the retina;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "The eye focuses images on the retina; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "spectacles correct common refractive errors.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "spectacles correct common refractive errors. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which definition matches the term being tested? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "A converging lens is thicker at the centre;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "A converging lens is thicker at the centre; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "a diverging lens is thinner at the centre.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "a diverging lens is thinner at the centre. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Optical Instruments — A magnifying glass reading small print.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "magnification m = image height/object height = v/u in magnitude.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "magnification m = image height/object height = v/u in magnitude. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image."
+      ],
+      "answer": 3,
+      "explanation": "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The eye focuses images on the retina;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "The eye focuses images on the retina; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "spectacles correct common refractive errors."
+      ],
+      "answer": 3,
+      "explanation": "spectacles correct common refractive errors. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A converging lens is thicker at the centre;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A converging lens is thicker at the centre; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "a diverging lens is thinner at the centre.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "a diverging lens is thinner at the centre. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which definition matches the term being tested? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "magnification m = image height/object height = v/u in magnitude.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "magnification m = image height/object height = v/u in magnitude. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Optical Instruments — A camera focusing on a market stall.",
+      "options": [
+        "The eye focuses images on the retina;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The eye focuses images on the retina; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "spectacles correct common refractive errors.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "spectacles correct common refractive errors. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "A converging lens is thicker at the centre;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "A converging lens is thicker at the centre; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "a diverging lens is thinner at the centre.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "a diverging lens is thinner at the centre. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "magnification m = image height/object height = v/u in magnitude.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "magnification m = image height/object height = v/u in magnitude. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "The eye focuses images on the retina;"
+      ],
+      "answer": 3,
+      "explanation": "The eye focuses images on the retina; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which definition matches the term being tested? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "spectacles correct common refractive errors."
+      ],
+      "answer": 3,
+      "explanation": "spectacles correct common refractive errors. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A converging lens is thicker at the centre;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "A converging lens is thicker at the centre; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Optical Instruments — Spectacles correcting short-sightedness.",
+      "options": [
+        "a diverging lens is thinner at the centre.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "a diverging lens is thinner at the centre. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "magnification m = image height/object height = v/u in magnitude.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "magnification m = image height/object height = v/u in magnitude. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "A simple magnifier uses a convex lens with the object within its focal length to form an enlarged virtual image. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "The eye focuses images on the retina;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The eye focuses images on the retina; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "spectacles correct common refractive errors."
+      ],
+      "answer": 3,
+      "explanation": "spectacles correct common refractive errors. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A converging lens is thicker at the centre;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A converging lens is thicker at the centre; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "a diverging lens is thinner at the centre.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "a diverging lens is thinner at the centre. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which definition matches the term being tested? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Thin-lens relation 1/f = 1/u + 1/v using the stated sign convention; This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Optical Instruments — when interpreting a JAMB practical or diagram for Optical Instruments.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "magnification m = image height/object height = v/u in magnitude."
+      ],
+      "answer": 3,
+      "explanation": "magnification m = image height/object height = v/u in magnitude. This is the syllabus point being tested in Optical Instruments."
+    },
+    {
+      "question": "An object is 30 cm from a converging lens of focal length 10 cm. Find image distance.",
+      "options": [
+        "15 cm",
+        "30 cm",
+        "7.5 cm",
+        "16 cm"
+      ],
+      "answer": 0,
+      "explanation": "1/v=1/f−1/u=1/10−1/30=1/15; v=15 cm."
+    }
+  ]
+}

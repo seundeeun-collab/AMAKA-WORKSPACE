@@ -1,0 +1,532 @@
+{
+  "id": "B11",
+  "subject": "Biology",
+  "title": "Growth",
+  "definition": "Growth is a permanent increase in size and dry mass due to cell division and enlargement; development includes changes in form and function.",
+  "simple": "Growth is a lasting increase in an organism’s size or dry mass.",
+  "formal": "Growth is a permanent increase in size and dry mass due to cell division and enlargement; development includes changes in form and function.",
+  "focus": [
+    "Measure growth using height, mass, length or cell number; distinguish growth from temporary swelling.",
+    "Seed germination needs water, oxygen and a suitable temperature; some seeds also require light or particular conditions.",
+    "Epigeal germination raises cotyledons above soil; hypogeal germination keeps them below.",
+    "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination."
+  ],
+  "points": [
+    "Measure growth using height, mass, length or cell number; distinguish growth from temporary swelling.",
+    "Seed germination needs water, oxygen and a suitable temperature; some seeds also require light or particular conditions.",
+    "Epigeal germination raises cotyledons above soil; hypogeal germination keeps them below.",
+    "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination."
+  ],
+  "steps": [
+    "Measure growth using height, mass, length or cell number; distinguish growth from temporary swelling.",
+    "Seed germination needs water, oxygen and a suitable temperature; some seeds also require light or particular conditions.",
+    "Epigeal germination raises cotyledons above soil; hypogeal germination keeps them below.",
+    "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination."
+  ],
+  "local": "Maize seed germinating after rain; A bean seedling raising cotyledons above soil; Measuring a child’s height over a year.",
+  "examples": [
+    {
+      "title": "Growth: recognise the concept",
+      "realLife": "Maize seed germinating after rain",
+      "explanation": "Measure growth using height, mass, length or cell number; distinguish growth from temporary swelling.",
+      "question": "Using maize seed germinating after rain, explain one syllabus point from Growth.",
+      "answer": "Measure growth using height, mass, length or cell number; distinguish growth from temporary swelling."
+    },
+    {
+      "title": "Growth: apply the principle",
+      "realLife": "A bean seedling raising cotyledons above soil",
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; some seeds also require light or particular conditions.",
+      "question": "Using a bean seedling raising cotyledons above soil, explain one syllabus point from Growth.",
+      "answer": "Seed germination needs water, oxygen and a suitable temperature; some seeds also require light or particular conditions."
+    },
+    {
+      "title": "Growth: JAMB practice",
+      "realLife": "Measuring a child’s height over a year",
+      "explanation": "Epigeal germination raises cotyledons above soil; hypogeal germination keeps them below.",
+      "question": "Using measuring a child’s height over a year, explain one syllabus point from Growth.",
+      "answer": "Epigeal germination raises cotyledons above soil; hypogeal germination keeps them below."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "growth rate = change in size or mass / time",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Measure growth using height, mass, length or cell number; distinguish growth from temporary swelling.",
+    "Seed germination needs water, oxygen and a suitable temperature; some seeds also require light or particular conditions.",
+    "Epigeal germination raises cotyledons above soil; hypogeal germination keeps them below.",
+    "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Germination",
+      "Resumption of embryo growth into a seedling."
+    ],
+    [
+      "Epigeal",
+      "Cotyledons carried above the soil."
+    ],
+    [
+      "Hypogeal",
+      "Cotyledons remain below the soil."
+    ]
+  ],
+  "glossary": [
+    [
+      "Germination",
+      "Resumption of embryo growth into a seedling."
+    ],
+    [
+      "Epigeal",
+      "Cotyledons carried above the soil."
+    ],
+    [
+      "Hypogeal",
+      "Cotyledons remain below the soil."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Growth — Maize seed germinating after rain.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Measure growth using height, mass, length or cell number;"
+      ],
+      "answer": 3,
+      "explanation": "Measure growth using height, mass, length or cell number; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Growth — Maize seed germinating after rain.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish growth from temporary swelling.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "distinguish growth from temporary swelling. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Growth — Maize seed germinating after rain.",
+      "options": [
+        "Seed germination needs water, oxygen and a suitable temperature;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Growth — Maize seed germinating after rain.",
+      "options": [
+        "some seeds also require light or particular conditions.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "some seeds also require light or particular conditions. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Growth — Maize seed germinating after rain.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Epigeal germination raises cotyledons above soil;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Epigeal germination raises cotyledons above soil; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Growth — Maize seed germinating after rain.",
+      "options": [
+        "hypogeal germination keeps them below.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "hypogeal germination keeps them below. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Growth — Maize seed germinating after rain.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which definition matches the term being tested? Growth — Maize seed germinating after rain.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Measure growth using height, mass, length or cell number;"
+      ],
+      "answer": 3,
+      "explanation": "Measure growth using height, mass, length or cell number; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Growth — Maize seed germinating after rain.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "distinguish growth from temporary swelling.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "distinguish growth from temporary swelling. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Growth — Maize seed germinating after rain.",
+      "options": [
+        "Seed germination needs water, oxygen and a suitable temperature;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "some seeds also require light or particular conditions."
+      ],
+      "answer": 3,
+      "explanation": "some seeds also require light or particular conditions. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Epigeal germination raises cotyledons above soil;"
+      ],
+      "answer": 3,
+      "explanation": "Epigeal germination raises cotyledons above soil; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "hypogeal germination keeps them below.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "hypogeal germination keeps them below. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Measure growth using height, mass, length or cell number;"
+      ],
+      "answer": 3,
+      "explanation": "Measure growth using height, mass, length or cell number; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish growth from temporary swelling.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "distinguish growth from temporary swelling. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Seed germination needs water, oxygen and a suitable temperature;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which definition matches the term being tested? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "some seeds also require light or particular conditions.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "some seeds also require light or particular conditions. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Epigeal germination raises cotyledons above soil;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Epigeal germination raises cotyledons above soil; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Growth — A bean seedling raising cotyledons above soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "hypogeal germination keeps them below.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "hypogeal germination keeps them below. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Measure growth using height, mass, length or cell number;"
+      ],
+      "answer": 3,
+      "explanation": "Measure growth using height, mass, length or cell number; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish growth from temporary swelling.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "distinguish growth from temporary swelling. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Seed germination needs water, oxygen and a suitable temperature;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "some seeds also require light or particular conditions.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "some seeds also require light or particular conditions. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Epigeal germination raises cotyledons above soil;"
+      ],
+      "answer": 3,
+      "explanation": "Epigeal germination raises cotyledons above soil; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "hypogeal germination keeps them below.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "hypogeal germination keeps them below. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which definition matches the term being tested? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Measure growth using height, mass, length or cell number;"
+      ],
+      "answer": 3,
+      "explanation": "Measure growth using height, mass, length or cell number; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Growth — Measuring a child’s height over a year.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "distinguish growth from temporary swelling.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "distinguish growth from temporary swelling. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Seed germination needs water, oxygen and a suitable temperature;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "some seeds also require light or particular conditions."
+      ],
+      "answer": 3,
+      "explanation": "some seeds also require light or particular conditions. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "Epigeal germination raises cotyledons above soil;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Epigeal germination raises cotyledons above soil; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "hypogeal germination keeps them below."
+      ],
+      "answer": 3,
+      "explanation": "hypogeal germination keeps them below. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Plant hormones including auxin and gibberellin affect growth, tropism, flowering and germination. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Measure growth using height, mass, length or cell number;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Measure growth using height, mass, length or cell number; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish growth from temporary swelling.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "distinguish growth from temporary swelling. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which definition matches the term being tested? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "Seed germination needs water, oxygen and a suitable temperature;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Seed germination needs water, oxygen and a suitable temperature; This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "some seeds also require light or particular conditions.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "some seeds also require light or particular conditions. This is the syllabus point being tested in Growth."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Growth — when interpreting a JAMB practical or diagram for Growth.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Epigeal germination raises cotyledons above soil;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Epigeal germination raises cotyledons above soil; This is the syllabus point being tested in Growth."
+    }
+  ]
+}

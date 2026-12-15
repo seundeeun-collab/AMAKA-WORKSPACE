@@ -1,0 +1,532 @@
+{
+  "id": "P6",
+  "subject": "Physics",
+  "title": "Work Energy and Power",
+  "definition": "Work is done when a force causes displacement in its direction. Energy is the capacity to do work; power is the rate at which work is done or energy transferred.",
+  "simple": "Work moves something with a force; energy makes change possible; power tells how fast.",
+  "formal": "Work is done when a force causes displacement in its direction. Energy is the capacity to do work; power is the rate at which work is done or energy transferred.",
+  "focus": [
+    "For a constant force, W = Fs cos θ. No displacement means no mechanical work by that force.",
+    "Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh.",
+    "Power P = W/t = energy transferred/time; its SI unit is the watt (W).",
+    "Apply conservation of energy while accounting for heat, sound and frictional losses."
+  ],
+  "points": [
+    "For a constant force, W = Fs cos θ. No displacement means no mechanical work by that force.",
+    "Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh.",
+    "Power P = W/t = energy transferred/time; its SI unit is the watt (W).",
+    "Apply conservation of energy while accounting for heat, sound and frictional losses."
+  ],
+  "steps": [
+    "For a constant force, W = Fs cos θ. No displacement means no mechanical work by that force.",
+    "Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh.",
+    "Power P = W/t = energy transferred/time; its SI unit is the watt (W).",
+    "Apply conservation of energy while accounting for heat, sound and frictional losses."
+  ],
+  "local": "A porter lifts a bag of garri onto a lorry; A generator converts fuel energy into electrical energy; Comparing the power of two water pumps.",
+  "examples": [
+    {
+      "title": "Work Energy and Power: recognise the concept",
+      "realLife": "A porter lifts a bag of garri onto a lorry",
+      "explanation": "For a constant force, W = Fs cos θ. No displacement means no mechanical work by that force.",
+      "question": "Using a porter lifts a bag of garri onto a lorry, explain one syllabus point from Work Energy and Power.",
+      "answer": "For a constant force, W = Fs cos θ. No displacement means no mechanical work by that force."
+    },
+    {
+      "title": "Work Energy and Power: apply the principle",
+      "realLife": "A generator converts fuel energy into electrical energy",
+      "explanation": "Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh.",
+      "question": "Using a generator converts fuel energy into electrical energy, explain one syllabus point from Work Energy and Power.",
+      "answer": "Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Comparing the power of two water pumps",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A student pushes a 30 N load through 5 m in 10 s. Find work and average power.",
+      "answer": "W = Fs = 30 × 5 = 150 J; P = W/t = 150/10 = 15 W."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "W = Fs cos θ  |  Eₖ = ½mv²  |  Eₚ = mgh  |  P = W/t",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "For a constant force, W = Fs cos θ. No displacement means no mechanical work by that force.",
+    "Kinetic energy is ½mv²; gravitational potential energy near Earth is mgh.",
+    "Power P = W/t = energy transferred/time; its SI unit is the watt (W).",
+    "Apply conservation of energy while accounting for heat, sound and frictional losses.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Joule",
+      "SI unit of work and energy."
+    ],
+    [
+      "Watt",
+      "One joule per second."
+    ],
+    [
+      "Efficiency",
+      "Useful output energy ÷ input energy × 100%."
+    ]
+  ],
+  "glossary": [
+    [
+      "Joule",
+      "SI unit of work and energy."
+    ],
+    [
+      "Watt",
+      "One joule per second."
+    ],
+    [
+      "Efficiency",
+      "Useful output energy ÷ input energy × 100%."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "For a constant force, W = Fs cos θ."
+      ],
+      "answer": 3,
+      "explanation": "For a constant force, W = Fs cos θ. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "No displacement means no mechanical work by that force."
+      ],
+      "answer": 3,
+      "explanation": "No displacement means no mechanical work by that force. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Kinetic energy is ½mv²;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Kinetic energy is ½mv²; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "gravitational potential energy near Earth is mgh."
+      ],
+      "answer": 3,
+      "explanation": "gravitational potential energy near Earth is mgh. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Power P = W/t = energy transferred/time;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Power P = W/t = energy transferred/time; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "its SI unit is the watt (W)."
+      ],
+      "answer": 3,
+      "explanation": "its SI unit is the watt (W). This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "Apply conservation of energy while accounting for heat, sound and frictional losses.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Apply conservation of energy while accounting for heat, sound and frictional losses. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which definition matches the term being tested? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "For a constant force, W = Fs cos θ.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "For a constant force, W = Fs cos θ. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "No displacement means no mechanical work by that force.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "No displacement means no mechanical work by that force. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Work Energy and Power — A porter lifts a bag of garri onto a lorry.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Kinetic energy is ½mv²;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Kinetic energy is ½mv²; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "gravitational potential energy near Earth is mgh.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "gravitational potential energy near Earth is mgh. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Power P = W/t = energy transferred/time;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Power P = W/t = energy transferred/time; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "its SI unit is the watt (W).",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "its SI unit is the watt (W). This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Apply conservation of energy while accounting for heat, sound and frictional losses.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Apply conservation of energy while accounting for heat, sound and frictional losses. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For a constant force, W = Fs cos θ.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For a constant force, W = Fs cos θ. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "No displacement means no mechanical work by that force.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "No displacement means no mechanical work by that force. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "Kinetic energy is ½mv²;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Kinetic energy is ½mv²; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which definition matches the term being tested? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "gravitational potential energy near Earth is mgh.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "gravitational potential energy near Earth is mgh. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Power P = W/t = energy transferred/time;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Power P = W/t = energy transferred/time; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Work Energy and Power — A generator converts fuel energy into electrical energy.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "its SI unit is the watt (W).",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "its SI unit is the watt (W). This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Apply conservation of energy while accounting for heat, sound and frictional losses."
+      ],
+      "answer": 3,
+      "explanation": "Apply conservation of energy while accounting for heat, sound and frictional losses. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "For a constant force, W = Fs cos θ.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "For a constant force, W = Fs cos θ. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "No displacement means no mechanical work by that force.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "No displacement means no mechanical work by that force. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Kinetic energy is ½mv²;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Kinetic energy is ½mv²; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "gravitational potential energy near Earth is mgh.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "gravitational potential energy near Earth is mgh. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Power P = W/t = energy transferred/time;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Power P = W/t = energy transferred/time; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "A scalar always has a direction.",
+        "its SI unit is the watt (W).",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "its SI unit is the watt (W). This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which definition matches the term being tested? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "Apply conservation of energy while accounting for heat, sound and frictional losses.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Apply conservation of energy while accounting for heat, sound and frictional losses. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "For a constant force, W = Fs cos θ.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For a constant force, W = Fs cos θ. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Work Energy and Power — Comparing the power of two water pumps.",
+      "options": [
+        "No displacement means no mechanical work by that force.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "No displacement means no mechanical work by that force. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Kinetic energy is ½mv²;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Kinetic energy is ½mv²; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "gravitational potential energy near Earth is mgh."
+      ],
+      "answer": 3,
+      "explanation": "gravitational potential energy near Earth is mgh. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "Power P = W/t = energy transferred/time;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Power P = W/t = energy transferred/time; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "its SI unit is the watt (W).",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "its SI unit is the watt (W). This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "Apply conservation of energy while accounting for heat, sound and frictional losses.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Apply conservation of energy while accounting for heat, sound and frictional losses. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "For a constant force, W = Fs cos θ.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "For a constant force, W = Fs cos θ. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "No displacement means no mechanical work by that force.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "No displacement means no mechanical work by that force. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which definition matches the term being tested? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Kinetic energy is ½mv²;"
+      ],
+      "answer": 3,
+      "explanation": "Kinetic energy is ½mv²; This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Work Energy and Power — when interpreting a JAMB practical or diagram for Work Energy and Power.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "gravitational potential energy near Earth is mgh.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "gravitational potential energy near Earth is mgh. This is the syllabus point being tested in Work Energy and Power."
+    },
+    {
+      "question": "A student pushes a 30 N load through 5 m in 10 s. Find work and average power.",
+      "options": [
+        "150 J; 15 W",
+        "150 J; 30 W",
+        "35 J; 3.5 W",
+        "6 J; 0.6 W"
+      ],
+      "answer": 0,
+      "explanation": "W = Fs = 30 × 5 = 150 J; P = W/t = 150/10 = 15 W."
+    }
+  ]
+}

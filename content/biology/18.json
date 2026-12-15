@@ -1,0 +1,532 @@
+{
+  "id": "B18",
+  "subject": "Biology",
+  "title": "Soil",
+  "definition": "Soil is a dynamic mixture of mineral particles, organic matter, water, air and living organisms that supports plant growth.",
+  "simple": "Soil is a mixture that supplies plants with support, water and minerals.",
+  "formal": "Soil is a dynamic mixture of mineral particles, organic matter, water, air and living organisms that supports plant growth.",
+  "focus": [
+    "Soil forms through weathering of parent rock and decomposition of organic matter.",
+    "Sandy soil drains quickly; clay retains water and nutrients; loam balances drainage, aeration and fertility.",
+    "A soil profile contains horizons; humus improves structure and nutrient supply.",
+    "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity."
+  ],
+  "points": [
+    "Soil forms through weathering of parent rock and decomposition of organic matter.",
+    "Sandy soil drains quickly; clay retains water and nutrients; loam balances drainage, aeration and fertility.",
+    "A soil profile contains horizons; humus improves structure and nutrient supply.",
+    "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity."
+  ],
+  "steps": [
+    "Soil forms through weathering of parent rock and decomposition of organic matter.",
+    "Sandy soil drains quickly; clay retains water and nutrients; loam balances drainage, aeration and fertility.",
+    "A soil profile contains horizons; humus improves structure and nutrient supply.",
+    "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity."
+  ],
+  "local": "Comparing sandy and clayey farm plots; Earthworms improving soil aeration; Nutrient-rich topsoil lost through erosion.",
+  "examples": [
+    {
+      "title": "Soil: recognise the concept",
+      "realLife": "Comparing sandy and clayey farm plots",
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter.",
+      "question": "Using comparing sandy and clayey farm plots, explain one syllabus point from Soil.",
+      "answer": "Soil forms through weathering of parent rock and decomposition of organic matter."
+    },
+    {
+      "title": "Soil: apply the principle",
+      "realLife": "Earthworms improving soil aeration",
+      "explanation": "Sandy soil drains quickly; clay retains water and nutrients; loam balances drainage, aeration and fertility.",
+      "question": "Using earthworms improving soil aeration, explain one syllabus point from Soil.",
+      "answer": "Sandy soil drains quickly; clay retains water and nutrients; loam balances drainage, aeration and fertility."
+    },
+    {
+      "title": "Soil: JAMB practice",
+      "realLife": "Nutrient-rich topsoil lost through erosion",
+      "explanation": "A soil profile contains horizons; humus improves structure and nutrient supply.",
+      "question": "Using nutrient-rich topsoil lost through erosion, explain one syllabus point from Soil.",
+      "answer": "A soil profile contains horizons; humus improves structure and nutrient supply."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "soil = mineral particles + humus + water + air + organisms",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Soil forms through weathering of parent rock and decomposition of organic matter.",
+    "Sandy soil drains quickly; clay retains water and nutrients; loam balances drainage, aeration and fertility.",
+    "A soil profile contains horizons; humus improves structure and nutrient supply.",
+    "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Humus",
+      "Decomposed organic matter in soil."
+    ],
+    [
+      "Leaching",
+      "Downward removal of soluble minerals by water."
+    ],
+    [
+      "Loam",
+      "Balanced mixture of sand, silt and clay."
+    ]
+  ],
+  "glossary": [
+    [
+      "Humus",
+      "Decomposed organic matter in soil."
+    ],
+    [
+      "Leaching",
+      "Downward removal of soluble minerals by water."
+    ],
+    [
+      "Loam",
+      "Balanced mixture of sand, silt and clay."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Soil forms through weathering of parent rock and decomposition of organic matter."
+      ],
+      "answer": 3,
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Sandy soil drains quickly;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Sandy soil drains quickly; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "clay retains water and nutrients;"
+      ],
+      "answer": 3,
+      "explanation": "clay retains water and nutrients; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "loam balances drainage, aeration and fertility.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "loam balances drainage, aeration and fertility. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "A soil profile contains horizons;"
+      ],
+      "answer": 3,
+      "explanation": "A soil profile contains horizons; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "humus improves structure and nutrient supply.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "humus improves structure and nutrient supply. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity."
+      ],
+      "answer": 3,
+      "explanation": "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which definition matches the term being tested? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Soil forms through weathering of parent rock and decomposition of organic matter.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Sandy soil drains quickly;"
+      ],
+      "answer": 3,
+      "explanation": "Sandy soil drains quickly; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Soil — Comparing sandy and clayey farm plots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "clay retains water and nutrients;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "clay retains water and nutrients; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "loam balances drainage, aeration and fertility.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "loam balances drainage, aeration and fertility. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "A soil profile contains horizons;"
+      ],
+      "answer": 3,
+      "explanation": "A soil profile contains horizons; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "humus improves structure and nutrient supply.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "humus improves structure and nutrient supply. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity."
+      ],
+      "answer": 3,
+      "explanation": "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Soil forms through weathering of parent rock and decomposition of organic matter.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Sandy soil drains quickly;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Sandy soil drains quickly; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "clay retains water and nutrients;"
+      ],
+      "answer": 3,
+      "explanation": "clay retains water and nutrients; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which definition matches the term being tested? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "loam balances drainage, aeration and fertility.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "loam balances drainage, aeration and fertility. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "A soil profile contains horizons;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "A soil profile contains horizons; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Soil — Earthworms improving soil aeration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "humus improves structure and nutrient supply."
+      ],
+      "answer": 3,
+      "explanation": "humus improves structure and nutrient supply. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Soil forms through weathering of parent rock and decomposition of organic matter.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Sandy soil drains quickly;"
+      ],
+      "answer": 3,
+      "explanation": "Sandy soil drains quickly; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "clay retains water and nutrients;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "clay retains water and nutrients; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "loam balances drainage, aeration and fertility.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "loam balances drainage, aeration and fertility. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "A soil profile contains horizons;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "A soil profile contains horizons; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "humus improves structure and nutrient supply.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "humus improves structure and nutrient supply. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which definition matches the term being tested? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Soil forms through weathering of parent rock and decomposition of organic matter."
+      ],
+      "answer": 3,
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Soil — Nutrient-rich topsoil lost through erosion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Sandy soil drains quickly;"
+      ],
+      "answer": 3,
+      "explanation": "Sandy soil drains quickly; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "clay retains water and nutrients;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "clay retains water and nutrients; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "loam balances drainage, aeration and fertility."
+      ],
+      "answer": 3,
+      "explanation": "loam balances drainage, aeration and fertility. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "A soil profile contains horizons;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "A soil profile contains horizons; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "humus improves structure and nutrient supply."
+      ],
+      "answer": 3,
+      "explanation": "humus improves structure and nutrient supply. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "pH, texture, water content, aeration and mineral nutrients affect plant distribution and productivity. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "Soil forms through weathering of parent rock and decomposition of organic matter.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Soil forms through weathering of parent rock and decomposition of organic matter. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Sandy soil drains quickly;"
+      ],
+      "answer": 3,
+      "explanation": "Sandy soil drains quickly; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which definition matches the term being tested? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "clay retains water and nutrients;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "clay retains water and nutrients; This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "loam balances drainage, aeration and fertility.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "loam balances drainage, aeration and fertility. This is the syllabus point being tested in Soil."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Soil — when interpreting a JAMB practical or diagram for Soil.",
+      "options": [
+        "A soil profile contains horizons;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "A soil profile contains horizons; This is the syllabus point being tested in Soil."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "id": "B12",
+  "subject": "Biology",
+  "title": "Coordination and Control",
+  "definition": "Coordination and control detect changes and organise responses that help an organism maintain internal conditions and respond to its environment.",
+  "simple": "Coordination helps an organism sense changes and respond to them.",
+  "formal": "Coordination and control detect changes and organise responses that help an organism maintain internal conditions and respond to its environment.",
+  "focus": [
+    "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; reflex arcs give rapid automatic responses.",
+    "Hormones are chemical messengers transported in blood; know gland, hormone and target function (e.g. insulin regulates blood glucose).",
+    "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+    "Homeostasis regulates temperature, water and salts; negative feedback reverses a change from the normal level."
+  ],
+  "points": [
+    "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; reflex arcs give rapid automatic responses.",
+    "Hormones are chemical messengers transported in blood; know gland, hormone and target function (e.g. insulin regulates blood glucose).",
+    "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+    "Homeostasis regulates temperature, water and salts; negative feedback reverses a change from the normal level."
+  ],
+  "steps": [
+    "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; reflex arcs give rapid automatic responses.",
+    "Hormones are chemical messengers transported in blood; know gland, hormone and target function (e.g. insulin regulates blood glucose).",
+    "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+    "Homeostasis regulates temperature, water and salts; negative feedback reverses a change from the normal level."
+  ],
+  "local": "Withdrawing a hand from a hot pot; Insulin response after a carbohydrate-rich meal; Pupil narrowing in bright sunlight.",
+  "examples": [
+    {
+      "title": "Coordination and Control: recognise the concept",
+      "realLife": "Withdrawing a hand from a hot pot",
+      "explanation": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; reflex arcs give rapid automatic responses.",
+      "question": "Using withdrawing a hand from a hot pot, explain one syllabus point from Coordination and Control.",
+      "answer": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; reflex arcs give rapid automatic responses."
+    },
+    {
+      "title": "Coordination and Control: apply the principle",
+      "realLife": "Insulin response after a carbohydrate-rich meal",
+      "explanation": "Hormones are chemical messengers transported in blood; know gland, hormone and target function (e.g. insulin regulates blood glucose).",
+      "question": "Using insulin response after a carbohydrate-rich meal, explain one syllabus point from Coordination and Control.",
+      "answer": "Hormones are chemical messengers transported in blood; know gland, hormone and target function (e.g. insulin regulates blood glucose)."
+    },
+    {
+      "title": "Coordination and Control: JAMB practice",
+      "realLife": "Pupil narrowing in bright sunlight",
+      "explanation": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+      "question": "Using pupil narrowing in bright sunlight, explain one syllabus point from Coordination and Control.",
+      "answer": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "stimulus → receptor → coordinator → effector → response",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; reflex arcs give rapid automatic responses.",
+    "Hormones are chemical messengers transported in blood; know gland, hormone and target function (e.g. insulin regulates blood glucose).",
+    "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+    "Homeostasis regulates temperature, water and salts; negative feedback reverses a change from the normal level.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Reflex action",
+      "Rapid involuntary response to a stimulus."
+    ],
+    [
+      "Hormone",
+      "Chemical messenger released by an endocrine gland."
+    ],
+    [
+      "Homeostasis",
+      "Maintenance of a stable internal environment."
+    ]
+  ],
+  "glossary": [
+    [
+      "Reflex action",
+      "Rapid involuntary response to a stimulus."
+    ],
+    [
+      "Hormone",
+      "Chemical messenger released by an endocrine gland."
+    ],
+    [
+      "Homeostasis",
+      "Maintenance of a stable internal environment."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "reflex arcs give rapid automatic responses."
+      ],
+      "answer": 3,
+      "explanation": "reflex arcs give rapid automatic responses. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "Hormones are chemical messengers transported in blood;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Hormones are chemical messengers transported in blood; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "know gland, hormone and target function (e.g.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "know gland, hormone and target function (e.g. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "insulin regulates blood glucose).",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "insulin regulates blood glucose). This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Homeostasis regulates temperature, water and salts;"
+      ],
+      "answer": 3,
+      "explanation": "Homeostasis regulates temperature, water and salts; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which definition matches the term being tested? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "negative feedback reverses a change from the normal level.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "negative feedback reverses a change from the normal level. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Coordination and Control — Withdrawing a hand from a hot pot.",
+      "options": [
+        "reflex arcs give rapid automatic responses.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "reflex arcs give rapid automatic responses. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "Hormones are chemical messengers transported in blood;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Hormones are chemical messengers transported in blood; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "know gland, hormone and target function (e.g.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "know gland, hormone and target function (e.g. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "insulin regulates blood glucose)."
+      ],
+      "answer": 3,
+      "explanation": "insulin regulates blood glucose). This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Homeostasis regulates temperature, water and salts;"
+      ],
+      "answer": 3,
+      "explanation": "Homeostasis regulates temperature, water and salts; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "negative feedback reverses a change from the normal level."
+      ],
+      "answer": 3,
+      "explanation": "negative feedback reverses a change from the normal level. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which definition matches the term being tested? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "reflex arcs give rapid automatic responses.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "reflex arcs give rapid automatic responses. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Hormones are chemical messengers transported in blood;"
+      ],
+      "answer": 3,
+      "explanation": "Hormones are chemical messengers transported in blood; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Coordination and Control — Insulin response after a carbohydrate-rich meal.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "know gland, hormone and target function (e.g.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "know gland, hormone and target function (e.g. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "insulin regulates blood glucose).",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "insulin regulates blood glucose). This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature."
+      ],
+      "answer": 3,
+      "explanation": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "Homeostasis regulates temperature, water and salts;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Homeostasis regulates temperature, water and salts; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "negative feedback reverses a change from the normal level.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "negative feedback reverses a change from the normal level. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "reflex arcs give rapid automatic responses.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "reflex arcs give rapid automatic responses. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Hormones are chemical messengers transported in blood;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Hormones are chemical messengers transported in blood; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which definition matches the term being tested? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "know gland, hormone and target function (e.g.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "know gland, hormone and target function (e.g. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "insulin regulates blood glucose).",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "insulin regulates blood glucose). This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Coordination and Control — Pupil narrowing in bright sunlight.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature."
+      ],
+      "answer": 3,
+      "explanation": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Homeostasis regulates temperature, water and salts;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Homeostasis regulates temperature, water and salts; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "negative feedback reverses a change from the normal level.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "negative feedback reverses a change from the normal level. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Nervous coordination uses receptors, sensory neurons, CNS, motor neurons and effectors; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "reflex arcs give rapid automatic responses.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "reflex arcs give rapid automatic responses. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Hormones are chemical messengers transported in blood;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Hormones are chemical messengers transported in blood; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "know gland, hormone and target function (e.g.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "know gland, hormone and target function (e.g. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "insulin regulates blood glucose).",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "insulin regulates blood glucose). This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which definition matches the term being tested? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Sense organs detect stimuli: retina/light, cochlea/sound, olfactory receptors/odour, taste buds/chemicals, skin/touch and temperature. This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "Homeostasis regulates temperature, water and salts;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Homeostasis regulates temperature, water and salts; This is the syllabus point being tested in Coordination and Control."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Coordination and Control — when interpreting a JAMB practical or diagram for Coordination and Control.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "negative feedback reverses a change from the normal level.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "negative feedback reverses a change from the normal level. This is the syllabus point being tested in Coordination and Control."
+    }
+  ]
+}

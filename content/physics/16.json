@@ -1,0 +1,532 @@
+{
+  "id": "P16",
+  "subject": "Physics",
+  "title": "Change of State",
+  "definition": "A change of state is a physical change between solid, liquid and gas. During a pure substance’s phase change, latent heat is absorbed or released without a temperature change.",
+  "simple": "A change of state turns a solid, liquid or gas into another form.",
+  "formal": "A change of state is a physical change between solid, liquid and gas. During a pure substance’s phase change, latent heat is absorbed or released without a temperature change.",
+  "focus": [
+    "Melting and boiling absorb heat; freezing and condensation release heat.",
+    "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+    "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+    "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy."
+  ],
+  "points": [
+    "Melting and boiling absorb heat; freezing and condensation release heat.",
+    "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+    "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+    "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy."
+  ],
+  "steps": [
+    "Melting and boiling absorb heat; freezing and condensation release heat.",
+    "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+    "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+    "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy."
+  ],
+  "local": "Ice melting in a cooler at a Nigerian bus park; Sweat evaporating from skin; Water boiling in a covered pot.",
+  "examples": [
+    {
+      "title": "Change of State: recognise the concept",
+      "realLife": "Ice melting in a cooler at a Nigerian bus park",
+      "explanation": "Melting and boiling absorb heat; freezing and condensation release heat.",
+      "question": "Using ice melting in a cooler at a nigerian bus park, explain one syllabus point from Change of State.",
+      "answer": "Melting and boiling absorb heat; freezing and condensation release heat."
+    },
+    {
+      "title": "Change of State: apply the principle",
+      "realLife": "Sweat evaporating from skin",
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+      "question": "Using sweat evaporating from skin, explain one syllabus point from Change of State.",
+      "answer": "Specific latent heat L is energy per unit mass for a change of state: Q = mL."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Water boiling in a covered pot",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "How much energy melts 0.20 kg of ice? Use Lf = 3.34×10⁵ J kg⁻¹.",
+      "answer": "Q=mL=0.20×3.34×10⁵=6.68×10⁴ J."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "Q = mL  |  Q = mcΔT (within a single state)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Melting and boiling absorb heat; freezing and condensation release heat.",
+    "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+    "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+    "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Latent heat",
+      "Heat exchanged during a phase change without temperature change."
+    ],
+    [
+      "Evaporation",
+      "Surface escape of particles below boiling point."
+    ],
+    [
+      "Boiling point",
+      "Temperature at which vapour pressure equals external pressure."
+    ]
+  ],
+  "glossary": [
+    [
+      "Latent heat",
+      "Heat exchanged during a phase change without temperature change."
+    ],
+    [
+      "Evaporation",
+      "Surface escape of particles below boiling point."
+    ],
+    [
+      "Boiling point",
+      "Temperature at which vapour pressure equals external pressure."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Melting and boiling absorb heat;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "freezing and condensation release heat."
+      ],
+      "answer": 3,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL."
+      ],
+      "answer": 3,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling."
+      ],
+      "answer": 3,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy."
+      ],
+      "answer": 3,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "Melting and boiling absorb heat;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "freezing and condensation release heat.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which definition matches the term being tested? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL."
+      ],
+      "answer": 3,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "A scalar always has a direction.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Change of State — Ice melting in a cooler at a Nigerian bus park.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy."
+      ],
+      "answer": 3,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Melting and boiling absorb heat;"
+      ],
+      "answer": 3,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "freezing and condensation release heat.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "A scalar always has a direction.",
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "Melting and boiling absorb heat;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "freezing and condensation release heat.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which definition matches the term being tested? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL."
+      ],
+      "answer": 3,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Change of State — Sweat evaporating from skin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "Melting and boiling absorb heat;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "freezing and condensation release heat.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Melting and boiling absorb heat;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "freezing and condensation release heat.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which definition matches the term being tested? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL."
+      ],
+      "answer": 3,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling."
+      ],
+      "answer": 3,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Change of State — Water boiling in a covered pot.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Melting and boiling absorb heat;"
+      ],
+      "answer": 3,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "freezing and condensation release heat.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A heating curve has flat sections during phase changes because energy changes intermolecular potential energy. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Melting and boiling absorb heat;"
+      ],
+      "answer": 3,
+      "explanation": "Melting and boiling absorb heat; This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "freezing and condensation release heat.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "freezing and condensation release heat. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which definition matches the term being tested? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Specific latent heat L is energy per unit mass for a change of state: Q = mL.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Specific latent heat L is energy per unit mass for a change of state: Q = mL. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Change of State — when interpreting a JAMB practical or diagram for Change of State.",
+      "options": [
+        "A scalar always has a direction.",
+        "Evaporation occurs at the surface at temperatures below boiling and produces cooling.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Evaporation occurs at the surface at temperatures below boiling and produces cooling. This is the syllabus point being tested in Change of State."
+    },
+    {
+      "question": "How much energy melts 0.20 kg of ice? Use Lf = 3.34×10⁵ J kg⁻¹.",
+      "options": [
+        "66,800 J",
+        "132,800 J",
+        "33,800 J",
+        "67,800 J"
+      ],
+      "answer": 0,
+      "explanation": "Q=mL=0.20×3.34×10⁵=6.68×10⁴ J."
+    }
+  ]
+}

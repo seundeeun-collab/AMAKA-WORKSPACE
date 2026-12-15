@@ -1,0 +1,532 @@
+{
+  "id": "P18",
+  "subject": "Physics",
+  "title": "Structure of Matter and Kinetic Theory",
+  "definition": "Kinetic theory explains the macroscopic properties of matter using the motion and interactions of microscopic particles.",
+  "simple": "Matter is made of tiny particles that keep moving.",
+  "formal": "Kinetic theory explains the macroscopic properties of matter using the motion and interactions of microscopic particles.",
+  "focus": [
+    "Solids have closely packed particles vibrating about fixed positions; liquids flow while particles remain close; gases have widely spaced, rapidly moving particles.",
+    "Gas pressure results from particle collisions with container walls.",
+    "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+    "Brownian motion and diffusion provide evidence for particle motion."
+  ],
+  "points": [
+    "Solids have closely packed particles vibrating about fixed positions; liquids flow while particles remain close; gases have widely spaced, rapidly moving particles.",
+    "Gas pressure results from particle collisions with container walls.",
+    "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+    "Brownian motion and diffusion provide evidence for particle motion."
+  ],
+  "steps": [
+    "Solids have closely packed particles vibrating about fixed positions; liquids flow while particles remain close; gases have widely spaced, rapidly moving particles.",
+    "Gas pressure results from particle collisions with container walls.",
+    "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+    "Brownian motion and diffusion provide evidence for particle motion."
+  ],
+  "local": "The smell of suya spreading through a room; A drop of ink spreading in water; Air pressure inside a football.",
+  "examples": [
+    {
+      "title": "Structure of Matter and Kinetic Theory: recognise the concept",
+      "realLife": "The smell of suya spreading through a room",
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; liquids flow while particles remain close; gases have widely spaced, rapidly moving particles.",
+      "question": "Using the smell of suya spreading through a room, explain one syllabus point from Structure of Matter and Kinetic Theory.",
+      "answer": "Solids have closely packed particles vibrating about fixed positions; liquids flow while particles remain close; gases have widely spaced, rapidly moving particles."
+    },
+    {
+      "title": "Structure of Matter and Kinetic Theory: apply the principle",
+      "realLife": "A drop of ink spreading in water",
+      "explanation": "Gas pressure results from particle collisions with container walls.",
+      "question": "Using a drop of ink spreading in water, explain one syllabus point from Structure of Matter and Kinetic Theory.",
+      "answer": "Gas pressure results from particle collisions with container walls."
+    },
+    {
+      "title": "Structure of Matter and Kinetic Theory: JAMB practice",
+      "realLife": "Air pressure inside a football",
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+      "question": "Using air pressure inside a football, explain one syllabus point from Structure of Matter and Kinetic Theory.",
+      "answer": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "mean translational kinetic energy per molecule = 3kT/2",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Solids have closely packed particles vibrating about fixed positions; liquids flow while particles remain close; gases have widely spaced, rapidly moving particles.",
+    "Gas pressure results from particle collisions with container walls.",
+    "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+    "Brownian motion and diffusion provide evidence for particle motion.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Diffusion",
+      "Net movement of particles from higher to lower concentration."
+    ],
+    [
+      "Brownian motion",
+      "Random motion caused by collisions with fluid molecules."
+    ],
+    [
+      "Kinetic theory",
+      "Particle model linking motion to matter properties."
+    ]
+  ],
+  "glossary": [
+    [
+      "Diffusion",
+      "Net movement of particles from higher to lower concentration."
+    ],
+    [
+      "Brownian motion",
+      "Random motion caused by collisions with fluid molecules."
+    ],
+    [
+      "Kinetic theory",
+      "Particle model linking motion to matter properties."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Solids have closely packed particles vibrating about fixed positions;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "liquids flow while particles remain close;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "gases have widely spaced, rapidly moving particles.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Gas pressure results from particle collisions with container walls."
+      ],
+      "answer": 3,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature."
+      ],
+      "answer": 3,
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Brownian motion and diffusion provide evidence for particle motion.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Brownian motion and diffusion provide evidence for particle motion. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Solids have closely packed particles vibrating about fixed positions;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "A scalar always has a direction.",
+        "liquids flow while particles remain close;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "gases have widely spaced, rapidly moving particles."
+      ],
+      "answer": 3,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Structure of Matter and Kinetic Theory — The smell of suya spreading through a room.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Gas pressure results from particle collisions with container walls."
+      ],
+      "answer": 3,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "A scalar always has a direction.",
+        "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Brownian motion and diffusion provide evidence for particle motion.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Brownian motion and diffusion provide evidence for particle motion. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Solids have closely packed particles vibrating about fixed positions;"
+      ],
+      "answer": 3,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "liquids flow while particles remain close;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "gases have widely spaced, rapidly moving particles.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Gas pressure results from particle collisions with container walls.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Brownian motion and diffusion provide evidence for particle motion.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Brownian motion and diffusion provide evidence for particle motion. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Solids have closely packed particles vibrating about fixed positions;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Structure of Matter and Kinetic Theory — A drop of ink spreading in water.",
+      "options": [
+        "liquids flow while particles remain close;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "gases have widely spaced, rapidly moving particles.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "A scalar always has a direction.",
+        "Gas pressure results from particle collisions with container walls.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Brownian motion and diffusion provide evidence for particle motion."
+      ],
+      "answer": 3,
+      "explanation": "Brownian motion and diffusion provide evidence for particle motion. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Solids have closely packed particles vibrating about fixed positions;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "liquids flow while particles remain close;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "gases have widely spaced, rapidly moving particles.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Gas pressure results from particle collisions with container walls."
+      ],
+      "answer": 3,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature."
+      ],
+      "answer": 3,
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Structure of Matter and Kinetic Theory — Air pressure inside a football.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Brownian motion and diffusion provide evidence for particle motion.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Brownian motion and diffusion provide evidence for particle motion. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Solids have closely packed particles vibrating about fixed positions;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "liquids flow while particles remain close;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "gases have widely spaced, rapidly moving particles.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Gas pressure results from particle collisions with container walls."
+      ],
+      "answer": 3,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "At fixed volume, mean kinetic energy of gas molecules is proportional to absolute temperature. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Brownian motion and diffusion provide evidence for particle motion.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Brownian motion and diffusion provide evidence for particle motion. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Solids have closely packed particles vibrating about fixed positions;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Solids have closely packed particles vibrating about fixed positions; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which definition matches the term being tested? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "liquids flow while particles remain close;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "liquids flow while particles remain close; This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "gases have widely spaced, rapidly moving particles.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "gases have widely spaced, rapidly moving particles. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Structure of Matter and Kinetic Theory — when interpreting a JAMB practical or diagram for Structure of Matter and Kinetic Theory.",
+      "options": [
+        "Gas pressure results from particle collisions with container walls.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Gas pressure results from particle collisions with container walls. This is the syllabus point being tested in Structure of Matter and Kinetic Theory."
+    }
+  ]
+}

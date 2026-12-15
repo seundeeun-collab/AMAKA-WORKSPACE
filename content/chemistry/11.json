@@ -1,0 +1,532 @@
+{
+  "id": "C11",
+  "subject": "Chemistry",
+  "title": "Electrolysis",
+  "definition": "Electrolysis uses direct current to drive a non-spontaneous chemical change in a molten ionic compound or electrolyte solution.",
+  "simple": "Electrolysis uses electricity to cause a chemical change.",
+  "formal": "Electrolysis uses direct current to drive a non-spontaneous chemical change in a molten ionic compound or electrolyte solution.",
+  "focus": [
+    "Cations move to the cathode and gain electrons; anions move to the anode and lose electrons.",
+    "Products depend on ion reactivity, concentration and electrode material.",
+    "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; halides may be released at the anode in concentrated solution.",
+    "Faraday’s laws relate amount deposited to charge; Q = It."
+  ],
+  "points": [
+    "Cations move to the cathode and gain electrons; anions move to the anode and lose electrons.",
+    "Products depend on ion reactivity, concentration and electrode material.",
+    "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; halides may be released at the anode in concentrated solution.",
+    "Faraday’s laws relate amount deposited to charge; Q = It."
+  ],
+  "steps": [
+    "Cations move to the cathode and gain electrons; anions move to the anode and lose electrons.",
+    "Products depend on ion reactivity, concentration and electrode material.",
+    "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; halides may be released at the anode in concentrated solution.",
+    "Faraday’s laws relate amount deposited to charge; Q = It."
+  ],
+  "local": "Copper electroplating a spoon; Electrolysis of concentrated brine; Refining impure copper.",
+  "examples": [
+    {
+      "title": "Electrolysis: recognise the concept",
+      "realLife": "Copper electroplating a spoon",
+      "explanation": "Cations move to the cathode and gain electrons; anions move to the anode and lose electrons.",
+      "question": "Using copper electroplating a spoon, explain one syllabus point from Electrolysis.",
+      "answer": "Cations move to the cathode and gain electrons; anions move to the anode and lose electrons."
+    },
+    {
+      "title": "Electrolysis: apply the principle",
+      "realLife": "Electrolysis of concentrated brine",
+      "explanation": "Products depend on ion reactivity, concentration and electrode material.",
+      "question": "Using electrolysis of concentrated brine, explain one syllabus point from Electrolysis.",
+      "answer": "Products depend on ion reactivity, concentration and electrode material."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Refining impure copper",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A current of 2 A passes for 30 min. Find the charge passed.",
+      "answer": "Q=It=2×(30×60)=3600 C."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "Q = It  |  m = (MIt)/(zF)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Cations move to the cathode and gain electrons; anions move to the anode and lose electrons.",
+    "Products depend on ion reactivity, concentration and electrode material.",
+    "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; halides may be released at the anode in concentrated solution.",
+    "Faraday’s laws relate amount deposited to charge; Q = It.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Electrolysis",
+      "Chemical change driven by electric current."
+    ],
+    [
+      "Electrode",
+      "Conductor through which current enters/leaves electrolyte."
+    ],
+    [
+      "Faraday constant",
+      "Charge per mole of electrons (~96,500 C mol⁻¹)."
+    ]
+  ],
+  "glossary": [
+    [
+      "Electrolysis",
+      "Chemical change driven by electric current."
+    ],
+    [
+      "Electrode",
+      "Conductor through which current enters/leaves electrolyte."
+    ],
+    [
+      "Faraday constant",
+      "Charge per mole of electrons (~96,500 C mol⁻¹)."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Cations move to the cathode and gain electrons;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "anions move to the anode and lose electrons."
+      ],
+      "answer": 3,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "Products depend on ion reactivity, concentration and electrode material.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "In aqueous solution, hydrogen may be discharged instead of reactive metal ions;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "halides may be released at the anode in concentrated solution.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "halides may be released at the anode in concentrated solution. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Faraday’s laws relate amount deposited to charge;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Faraday’s laws relate amount deposited to charge; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Cations move to the cathode and gain electrons;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "anions move to the anode and lose electrons.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Products depend on ion reactivity, concentration and electrode material."
+      ],
+      "answer": 3,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electrolysis — Copper electroplating a spoon.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "In aqueous solution, hydrogen may be discharged instead of reactive metal ions;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "halides may be released at the anode in concentrated solution.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "halides may be released at the anode in concentrated solution. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Faraday’s laws relate amount deposited to charge;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s laws relate amount deposited to charge; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Cations move to the cathode and gain electrons;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "anions move to the anode and lose electrons.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Products depend on ion reactivity, concentration and electrode material."
+      ],
+      "answer": 3,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "In aqueous solution, hydrogen may be discharged instead of reactive metal ions;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "halides may be released at the anode in concentrated solution.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "halides may be released at the anode in concentrated solution. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Faraday’s laws relate amount deposited to charge;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Faraday’s laws relate amount deposited to charge; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Cations move to the cathode and gain electrons;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electrolysis — Electrolysis of concentrated brine.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "anions move to the anode and lose electrons.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electrolysis — Refining impure copper.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Products depend on ion reactivity, concentration and electrode material."
+      ],
+      "answer": 3,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electrolysis — Refining impure copper.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "In aqueous solution, hydrogen may be discharged instead of reactive metal ions;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electrolysis — Refining impure copper.",
+      "options": [
+        "halides may be released at the anode in concentrated solution.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "halides may be released at the anode in concentrated solution. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electrolysis — Refining impure copper.",
+      "options": [
+        "Faraday’s laws relate amount deposited to charge;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s laws relate amount deposited to charge; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electrolysis — Refining impure copper.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Cations move to the cathode and gain electrons;"
+      ],
+      "answer": 3,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electrolysis — Refining impure copper.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "anions move to the anode and lose electrons."
+      ],
+      "answer": 3,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electrolysis — Refining impure copper.",
+      "options": [
+        "Products depend on ion reactivity, concentration and electrode material.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electrolysis — Refining impure copper.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "In aqueous solution, hydrogen may be discharged instead of reactive metal ions;"
+      ],
+      "answer": 3,
+      "explanation": "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electrolysis — Refining impure copper.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "halides may be released at the anode in concentrated solution.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "halides may be released at the anode in concentrated solution. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electrolysis — Refining impure copper.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Faraday’s laws relate amount deposited to charge;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Faraday’s laws relate amount deposited to charge; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Cations move to the cathode and gain electrons;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "anions move to the anode and lose electrons.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "Products depend on ion reactivity, concentration and electrode material.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "In aqueous solution, hydrogen may be discharged instead of reactive metal ions;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "In aqueous solution, hydrogen may be discharged instead of reactive metal ions; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "halides may be released at the anode in concentrated solution.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "halides may be released at the anode in concentrated solution. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Faraday’s laws relate amount deposited to charge;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Faraday’s laws relate amount deposited to charge; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "Cations move to the cathode and gain electrons;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Cations move to the cathode and gain electrons; This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "anions move to the anode and lose electrons.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "anions move to the anode and lose electrons. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electrolysis — when interpreting a JAMB practical or diagram for Electrolysis.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Products depend on ion reactivity, concentration and electrode material."
+      ],
+      "answer": 3,
+      "explanation": "Products depend on ion reactivity, concentration and electrode material. This is the syllabus point being tested in Electrolysis."
+    },
+    {
+      "question": "A current of 2 A passes for 30 min. Find the charge passed.",
+      "options": [
+        "3600 C",
+        "7200 C",
+        "1800 C",
+        "3601 C"
+      ],
+      "answer": 0,
+      "explanation": "Q=It=2×(30×60)=3600 C."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "id": "P1",
+  "subject": "Physics",
+  "title": "Measurements and Units",
+  "definition": "Measurement is the comparison of a physical quantity with an agreed standard unit. JAMB expects candidates to select and use measuring instruments, determine dimensions, and report readings with appropriate precision.",
+  "simple": "It means comparing a measurement with a known unit.",
+  "formal": "Measurement is the comparison of a physical quantity with an agreed standard unit. JAMB expects candidates to select and use measuring instruments, determine dimensions, and report readings with appropriate precision.",
+  "focus": [
+    "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+    "A metre rule reads to about 1 mm; vernier calipers measure internal/external diameter and depth; a micrometer screw gauge measures small thicknesses.",
+    "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); correct zero error before reporting.",
+    "For a cylinder V = πr²l; for an irregular solid, use water displacement. Area and volume carry squared and cubed units."
+  ],
+  "points": [
+    "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+    "A metre rule reads to about 1 mm; vernier calipers measure internal/external diameter and depth; a micrometer screw gauge measures small thicknesses.",
+    "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); correct zero error before reporting.",
+    "For a cylinder V = πr²l; for an irregular solid, use water displacement. Area and volume carry squared and cubed units."
+  ],
+  "steps": [
+    "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+    "A metre rule reads to about 1 mm; vernier calipers measure internal/external diameter and depth; a micrometer screw gauge measures small thicknesses.",
+    "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); correct zero error before reporting.",
+    "For a cylinder V = πr²l; for an irregular solid, use water displacement. Area and volume carry squared and cubed units."
+  ],
+  "local": "Measuring the diameter of a small nail with vernier calipers; Finding the volume of a stone by water displacement; Comparing a beam-balance mass with the SI kilogram.",
+  "examples": [
+    {
+      "title": "Measurements and Units: recognise the concept",
+      "realLife": "Measuring the diameter of a small nail with vernier calipers",
+      "explanation": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+      "question": "Using measuring the diameter of a small nail with vernier calipers, explain one syllabus point from Measurements and Units.",
+      "answer": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd)."
+    },
+    {
+      "title": "Measurements and Units: apply the principle",
+      "realLife": "Finding the volume of a stone by water displacement",
+      "explanation": "A metre rule reads to about 1 mm; vernier calipers measure internal/external diameter and depth; a micrometer screw gauge measures small thicknesses.",
+      "question": "Using finding the volume of a stone by water displacement, explain one syllabus point from Measurements and Units.",
+      "answer": "A metre rule reads to about 1 mm; vernier calipers measure internal/external diameter and depth; a micrometer screw gauge measures small thicknesses."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Comparing a beam-balance mass with the SI kilogram",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A vernier caliper has a main-scale reading of 2.30 cm. Its 6th vernier division coincides and the least count is 0.01 cm. Find the diameter.",
+      "answer": "2.30 + (6 × 0.01) = 2.36 cm."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "V = πr²h  |  density ρ = m/V  |  vernier reading = MSR + (VSR × LC)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+    "A metre rule reads to about 1 mm; vernier calipers measure internal/external diameter and depth; a micrometer screw gauge measures small thicknesses.",
+    "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); correct zero error before reporting.",
+    "For a cylinder V = πr²l; for an irregular solid, use water displacement. Area and volume carry squared and cubed units.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Least count",
+      "Smallest scale interval an instrument can resolve."
+    ],
+    [
+      "Zero error",
+      "Non-zero reading when the instrument should read zero."
+    ],
+    [
+      "Parallax",
+      "Reading error caused by viewing a scale from an angle."
+    ]
+  ],
+  "glossary": [
+    [
+      "Least count",
+      "Smallest scale interval an instrument can resolve."
+    ],
+    [
+      "Zero error",
+      "Non-zero reading when the instrument should read zero."
+    ],
+    [
+      "Parallax",
+      "Reading error caused by viewing a scale from an angle."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd). This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A metre rule reads to about 1 mm;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "A metre rule reads to about 1 mm; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "vernier calipers measure internal/external diameter and depth;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "vernier calipers measure internal/external diameter and depth; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "a micrometer screw gauge measures small thicknesses.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "a micrometer screw gauge measures small thicknesses. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "A scalar always has a direction.",
+        "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count);",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "correct zero error before reporting."
+      ],
+      "answer": 3,
+      "explanation": "correct zero error before reporting. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "For a cylinder V = πr²l;"
+      ],
+      "answer": 3,
+      "explanation": "For a cylinder V = πr²l; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which definition matches the term being tested? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "A scalar always has a direction.",
+        "for an irregular solid, use water displacement.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "for an irregular solid, use water displacement. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Area and volume carry squared and cubed units."
+      ],
+      "answer": 3,
+      "explanation": "Area and volume carry squared and cubed units. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Measurements and Units — Measuring the diameter of a small nail with vernier calipers.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd)."
+      ],
+      "answer": 3,
+      "explanation": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd). This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A metre rule reads to about 1 mm;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "A metre rule reads to about 1 mm; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "vernier calipers measure internal/external diameter and depth;"
+      ],
+      "answer": 3,
+      "explanation": "vernier calipers measure internal/external diameter and depth; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "a micrometer screw gauge measures small thicknesses.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "a micrometer screw gauge measures small thicknesses. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count);",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "correct zero error before reporting.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "correct zero error before reporting. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "For a cylinder V = πr²l;"
+      ],
+      "answer": 3,
+      "explanation": "For a cylinder V = πr²l; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "for an irregular solid, use water displacement.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "for an irregular solid, use water displacement. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which definition matches the term being tested? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Area and volume carry squared and cubed units.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Area and volume carry squared and cubed units. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd). This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Measurements and Units — Finding the volume of a stone by water displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "A metre rule reads to about 1 mm;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A metre rule reads to about 1 mm; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "vernier calipers measure internal/external diameter and depth;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "vernier calipers measure internal/external diameter and depth; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "A scalar always has a direction.",
+        "a micrometer screw gauge measures small thicknesses.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "a micrometer screw gauge measures small thicknesses. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count);",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "correct zero error before reporting.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "correct zero error before reporting. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "For a cylinder V = πr²l;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "For a cylinder V = πr²l; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "for an irregular solid, use water displacement.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "for an irregular solid, use water displacement. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Area and volume carry squared and cubed units.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Area and volume carry squared and cubed units. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which definition matches the term being tested? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd). This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "A metre rule reads to about 1 mm;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A metre rule reads to about 1 mm; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Measurements and Units — Comparing a beam-balance mass with the SI kilogram.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "vernier calipers measure internal/external diameter and depth;"
+      ],
+      "answer": 3,
+      "explanation": "vernier calipers measure internal/external diameter and depth; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "a micrometer screw gauge measures small thicknesses.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "a micrometer screw gauge measures small thicknesses. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count);",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For a vernier instrument, reading = main-scale reading + (coinciding vernier division × least count); This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "correct zero error before reporting.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "correct zero error before reporting. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "For a cylinder V = πr²l;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "For a cylinder V = πr²l; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "for an irregular solid, use water displacement.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "for an irregular solid, use water displacement. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Area and volume carry squared and cubed units."
+      ],
+      "answer": 3,
+      "explanation": "Area and volume carry squared and cubed units. This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Base quantities include length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd). This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which definition matches the term being tested? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "A metre rule reads to about 1 mm;"
+      ],
+      "answer": 3,
+      "explanation": "A metre rule reads to about 1 mm; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Measurements and Units — when interpreting a JAMB practical or diagram for Measurements and Units.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "vernier calipers measure internal/external diameter and depth;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "vernier calipers measure internal/external diameter and depth; This is the syllabus point being tested in Measurements and Units."
+    },
+    {
+      "question": "A vernier caliper has a main-scale reading of 2.30 cm. Its 6th vernier division coincides and the least count is 0.01 cm. Find the diameter.",
+      "options": [
+        "2.36 cm",
+        "4.72 cm",
+        "1.18 cm",
+        "3.36 cm"
+      ],
+      "answer": 0,
+      "explanation": "2.30 + (6 × 0.01) = 2.36 cm."
+    }
+  ]
+}

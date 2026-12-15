@@ -1,0 +1,532 @@
+{
+  "id": "P33",
+  "subject": "Physics",
+  "title": "Magnets and Magnetic Fields",
+  "definition": "A magnet produces a magnetic field, a region where magnetic materials and moving charges experience magnetic force.",
+  "simple": "A magnet makes a region where magnetic materials feel a force.",
+  "formal": "A magnet produces a magnetic field, a region where magnetic materials and moving charges experience magnetic force.",
+  "focus": [
+    "Every magnet has north and south poles; like poles repel and unlike poles attract.",
+    "Magnetic field lines outside a magnet run from north to south; closer lines indicate a stronger field.",
+    "Ferromagnetic materials include iron, cobalt and nickel; soft iron is easily magnetised and demagnetised.",
+    "The Earth has a magnetic field; a compass needle aligns approximately north–south."
+  ],
+  "points": [
+    "Every magnet has north and south poles; like poles repel and unlike poles attract.",
+    "Magnetic field lines outside a magnet run from north to south; closer lines indicate a stronger field.",
+    "Ferromagnetic materials include iron, cobalt and nickel; soft iron is easily magnetised and demagnetised.",
+    "The Earth has a magnetic field; a compass needle aligns approximately north–south."
+  ],
+  "steps": [
+    "Every magnet has north and south poles; like poles repel and unlike poles attract.",
+    "Magnetic field lines outside a magnet run from north to south; closer lines indicate a stronger field.",
+    "Ferromagnetic materials include iron, cobalt and nickel; soft iron is easily magnetised and demagnetised.",
+    "The Earth has a magnetic field; a compass needle aligns approximately north–south."
+  ],
+  "local": "A compass used on a journey; An iron nail temporarily magnetised by a bar magnet; Sorting steel scraps with an electromagnet.",
+  "examples": [
+    {
+      "title": "Magnets and Magnetic Fields: recognise the concept",
+      "realLife": "A compass used on a journey",
+      "explanation": "Every magnet has north and south poles; like poles repel and unlike poles attract.",
+      "question": "Using a compass used on a journey, explain one syllabus point from Magnets and Magnetic Fields.",
+      "answer": "Every magnet has north and south poles; like poles repel and unlike poles attract."
+    },
+    {
+      "title": "Magnets and Magnetic Fields: apply the principle",
+      "realLife": "An iron nail temporarily magnetised by a bar magnet",
+      "explanation": "Magnetic field lines outside a magnet run from north to south; closer lines indicate a stronger field.",
+      "question": "Using an iron nail temporarily magnetised by a bar magnet, explain one syllabus point from Magnets and Magnetic Fields.",
+      "answer": "Magnetic field lines outside a magnet run from north to south; closer lines indicate a stronger field."
+    },
+    {
+      "title": "Magnets and Magnetic Fields: JAMB practice",
+      "realLife": "Sorting steel scraps with an electromagnet",
+      "explanation": "Ferromagnetic materials include iron, cobalt and nickel; soft iron is easily magnetised and demagnetised.",
+      "question": "Using sorting steel scraps with an electromagnet, explain one syllabus point from Magnets and Magnetic Fields.",
+      "answer": "Ferromagnetic materials include iron, cobalt and nickel; soft iron is easily magnetised and demagnetised."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "field direction: N → S outside magnet  |  B measured in tesla (T)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Every magnet has north and south poles; like poles repel and unlike poles attract.",
+    "Magnetic field lines outside a magnet run from north to south; closer lines indicate a stronger field.",
+    "Ferromagnetic materials include iron, cobalt and nickel; soft iron is easily magnetised and demagnetised.",
+    "The Earth has a magnetic field; a compass needle aligns approximately north–south.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Magnetic flux density",
+      "Strength of magnetic field, measured in tesla."
+    ],
+    [
+      "Ferromagnetic",
+      "Strongly attracted and readily magnetised."
+    ],
+    [
+      "Induced magnetism",
+      "Magnetism produced by an external field."
+    ]
+  ],
+  "glossary": [
+    [
+      "Magnetic flux density",
+      "Strength of magnetic field, measured in tesla."
+    ],
+    [
+      "Ferromagnetic",
+      "Strongly attracted and readily magnetised."
+    ],
+    [
+      "Induced magnetism",
+      "Magnetism produced by an external field."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "Every magnet has north and south poles;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Every magnet has north and south poles; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "like poles repel and unlike poles attract.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "like poles repel and unlike poles attract. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "A scalar always has a direction.",
+        "Magnetic field lines outside a magnet run from north to south;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Magnetic field lines outside a magnet run from north to south; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "closer lines indicate a stronger field."
+      ],
+      "answer": 3,
+      "explanation": "closer lines indicate a stronger field. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Ferromagnetic materials include iron, cobalt and nickel;"
+      ],
+      "answer": 3,
+      "explanation": "Ferromagnetic materials include iron, cobalt and nickel; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "soft iron is easily magnetised and demagnetised.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "soft iron is easily magnetised and demagnetised. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "The Earth has a magnetic field;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The Earth has a magnetic field; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which definition matches the term being tested? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "a compass needle aligns approximately north–south."
+      ],
+      "answer": 3,
+      "explanation": "a compass needle aligns approximately north–south. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Every magnet has north and south poles;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Every magnet has north and south poles; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Magnets and Magnetic Fields — A compass used on a journey.",
+      "options": [
+        "A scalar always has a direction.",
+        "like poles repel and unlike poles attract.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "like poles repel and unlike poles attract. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Magnetic field lines outside a magnet run from north to south;"
+      ],
+      "answer": 3,
+      "explanation": "Magnetic field lines outside a magnet run from north to south; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "closer lines indicate a stronger field.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "closer lines indicate a stronger field. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Ferromagnetic materials include iron, cobalt and nickel;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Ferromagnetic materials include iron, cobalt and nickel; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "soft iron is easily magnetised and demagnetised.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "soft iron is easily magnetised and demagnetised. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "The Earth has a magnetic field;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "The Earth has a magnetic field; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "a compass needle aligns approximately north–south.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "a compass needle aligns approximately north–south. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Every magnet has north and south poles;"
+      ],
+      "answer": 3,
+      "explanation": "Every magnet has north and south poles; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which definition matches the term being tested? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "like poles repel and unlike poles attract.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "like poles repel and unlike poles attract. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Magnetic field lines outside a magnet run from north to south;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Magnetic field lines outside a magnet run from north to south; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Magnets and Magnetic Fields — An iron nail temporarily magnetised by a bar magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "closer lines indicate a stronger field."
+      ],
+      "answer": 3,
+      "explanation": "closer lines indicate a stronger field. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Ferromagnetic materials include iron, cobalt and nickel;"
+      ],
+      "answer": 3,
+      "explanation": "Ferromagnetic materials include iron, cobalt and nickel; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "soft iron is easily magnetised and demagnetised.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "soft iron is easily magnetised and demagnetised. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "The Earth has a magnetic field;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "The Earth has a magnetic field; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "a compass needle aligns approximately north–south.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "a compass needle aligns approximately north–south. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Every magnet has north and south poles;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Every magnet has north and south poles; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "like poles repel and unlike poles attract."
+      ],
+      "answer": 3,
+      "explanation": "like poles repel and unlike poles attract. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Magnetic field lines outside a magnet run from north to south;"
+      ],
+      "answer": 3,
+      "explanation": "Magnetic field lines outside a magnet run from north to south; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which definition matches the term being tested? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "closer lines indicate a stronger field.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "closer lines indicate a stronger field. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Ferromagnetic materials include iron, cobalt and nickel;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Ferromagnetic materials include iron, cobalt and nickel; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Magnets and Magnetic Fields — Sorting steel scraps with an electromagnet.",
+      "options": [
+        "soft iron is easily magnetised and demagnetised.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "soft iron is easily magnetised and demagnetised. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "The Earth has a magnetic field;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The Earth has a magnetic field; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "a compass needle aligns approximately north–south.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "a compass needle aligns approximately north–south. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "Every magnet has north and south poles;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Every magnet has north and south poles; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "like poles repel and unlike poles attract.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "like poles repel and unlike poles attract. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "Magnetic field lines outside a magnet run from north to south;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Magnetic field lines outside a magnet run from north to south; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "A scalar always has a direction.",
+        "closer lines indicate a stronger field.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "closer lines indicate a stronger field. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Ferromagnetic materials include iron, cobalt and nickel;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Ferromagnetic materials include iron, cobalt and nickel; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which definition matches the term being tested? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "A scalar always has a direction.",
+        "soft iron is easily magnetised and demagnetised.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "soft iron is easily magnetised and demagnetised. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "A scalar always has a direction.",
+        "The Earth has a magnetic field;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "The Earth has a magnetic field; This is the syllabus point being tested in Magnets and Magnetic Fields."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Magnets and Magnetic Fields — when interpreting a JAMB practical or diagram for Magnets and Magnetic Fields.",
+      "options": [
+        "a compass needle aligns approximately north–south.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "a compass needle aligns approximately north–south. This is the syllabus point being tested in Magnets and Magnetic Fields."
+    }
+  ]
+}

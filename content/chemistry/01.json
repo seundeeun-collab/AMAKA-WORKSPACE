@@ -1,0 +1,532 @@
+{
+  "id": "C1",
+  "subject": "Chemistry",
+  "title": "Separation of Mixtures and Purification",
+  "definition": "Separation of mixtures uses differences in physical properties to recover components without changing their chemical identities.",
+  "simple": "Mixtures can be separated by using differences such as particle size or boiling point.",
+  "formal": "Separation of mixtures uses differences in physical properties to recover components without changing their chemical identities.",
+  "focus": [
+    "Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid.",
+    "Simple distillation separates a solvent from a solution; fractional distillation separates miscible liquids with different boiling points.",
+    "A separating funnel handles immiscible liquids; chromatography separates components by different partition/adsorption.",
+    "Purity can be checked by a sharp melting point or a single chromatographic spot."
+  ],
+  "points": [
+    "Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid.",
+    "Simple distillation separates a solvent from a solution; fractional distillation separates miscible liquids with different boiling points.",
+    "A separating funnel handles immiscible liquids; chromatography separates components by different partition/adsorption.",
+    "Purity can be checked by a sharp melting point or a single chromatographic spot."
+  ],
+  "steps": [
+    "Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid.",
+    "Simple distillation separates a solvent from a solution; fractional distillation separates miscible liquids with different boiling points.",
+    "A separating funnel handles immiscible liquids; chromatography separates components by different partition/adsorption.",
+    "Purity can be checked by a sharp melting point or a single chromatographic spot."
+  ],
+  "local": "Recovering salt from seawater; Separating kerosene fractions from crude oil; Removing sand from muddy water.",
+  "examples": [
+    {
+      "title": "Separation of Mixtures and Purification: recognise the concept",
+      "realLife": "Recovering salt from seawater",
+      "explanation": "Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid.",
+      "question": "Using recovering salt from seawater, explain one syllabus point from Separation of Mixtures and Purification.",
+      "answer": "Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid."
+    },
+    {
+      "title": "Separation of Mixtures and Purification: apply the principle",
+      "realLife": "Separating kerosene fractions from crude oil",
+      "explanation": "Simple distillation separates a solvent from a solution; fractional distillation separates miscible liquids with different boiling points.",
+      "question": "Using separating kerosene fractions from crude oil, explain one syllabus point from Separation of Mixtures and Purification.",
+      "answer": "Simple distillation separates a solvent from a solution; fractional distillation separates miscible liquids with different boiling points."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Removing sand from muddy water",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A dye travels 3.0 cm while the solvent front travels 5.0 cm. Calculate Rf.",
+      "answer": "Rf = 3.0/5.0 = 0.60."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "Rf = distance travelled by solute / distance travelled by solvent front",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid.",
+    "Simple distillation separates a solvent from a solution; fractional distillation separates miscible liquids with different boiling points.",
+    "A separating funnel handles immiscible liquids; chromatography separates components by different partition/adsorption.",
+    "Purity can be checked by a sharp melting point or a single chromatographic spot.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Filtrate",
+      "Liquid passing through a filter."
+    ],
+    [
+      "Distillate",
+      "Vapour condensed and collected during distillation."
+    ],
+    [
+      "Rf value",
+      "Relative distance in chromatography."
+    ]
+  ],
+  "glossary": [
+    [
+      "Filtrate",
+      "Liquid passing through a filter."
+    ],
+    [
+      "Distillate",
+      "Vapour condensed and collected during distillation."
+    ],
+    [
+      "Rf value",
+      "Relative distance in chromatography."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Filtration separates an insoluble solid from a liquid;"
+      ],
+      "answer": 3,
+      "explanation": "Filtration separates an insoluble solid from a liquid; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "crystallisation recovers a dissolved solid."
+      ],
+      "answer": 3,
+      "explanation": "crystallisation recovers a dissolved solid. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Simple distillation separates a solvent from a solution;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Simple distillation separates a solvent from a solution; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "fractional distillation separates miscible liquids with different boiling points.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "fractional distillation separates miscible liquids with different boiling points. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A separating funnel handles immiscible liquids;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "A separating funnel handles immiscible liquids; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "chromatography separates components by different partition/adsorption.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "chromatography separates components by different partition/adsorption. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Purity can be checked by a sharp melting point or a single chromatographic spot.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Purity can be checked by a sharp melting point or a single chromatographic spot. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which definition matches the term being tested? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Filtration separates an insoluble solid from a liquid;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Filtration separates an insoluble solid from a liquid; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "crystallisation recovers a dissolved solid."
+      ],
+      "answer": 3,
+      "explanation": "crystallisation recovers a dissolved solid. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Separation of Mixtures and Purification — Recovering salt from seawater.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Simple distillation separates a solvent from a solution;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Simple distillation separates a solvent from a solution; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "fractional distillation separates miscible liquids with different boiling points.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "fractional distillation separates miscible liquids with different boiling points. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "A separating funnel handles immiscible liquids;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "A separating funnel handles immiscible liquids; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "chromatography separates components by different partition/adsorption.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "chromatography separates components by different partition/adsorption. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Purity can be checked by a sharp melting point or a single chromatographic spot."
+      ],
+      "answer": 3,
+      "explanation": "Purity can be checked by a sharp melting point or a single chromatographic spot. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Filtration separates an insoluble solid from a liquid;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Filtration separates an insoluble solid from a liquid; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "crystallisation recovers a dissolved solid."
+      ],
+      "answer": 3,
+      "explanation": "crystallisation recovers a dissolved solid. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Simple distillation separates a solvent from a solution;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Simple distillation separates a solvent from a solution; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which definition matches the term being tested? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "fractional distillation separates miscible liquids with different boiling points."
+      ],
+      "answer": 3,
+      "explanation": "fractional distillation separates miscible liquids with different boiling points. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "A separating funnel handles immiscible liquids;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "A separating funnel handles immiscible liquids; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Separation of Mixtures and Purification — Separating kerosene fractions from crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "chromatography separates components by different partition/adsorption.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "chromatography separates components by different partition/adsorption. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "Purity can be checked by a sharp melting point or a single chromatographic spot.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Purity can be checked by a sharp melting point or a single chromatographic spot. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Filtration separates an insoluble solid from a liquid;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Filtration separates an insoluble solid from a liquid; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "crystallisation recovers a dissolved solid.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "crystallisation recovers a dissolved solid. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Simple distillation separates a solvent from a solution;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Simple distillation separates a solvent from a solution; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "fractional distillation separates miscible liquids with different boiling points.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "fractional distillation separates miscible liquids with different boiling points. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A separating funnel handles immiscible liquids;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "A separating funnel handles immiscible liquids; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "chromatography separates components by different partition/adsorption.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "chromatography separates components by different partition/adsorption. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which definition matches the term being tested? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Purity can be checked by a sharp melting point or a single chromatographic spot.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Purity can be checked by a sharp melting point or a single chromatographic spot. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "Filtration separates an insoluble solid from a liquid;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Filtration separates an insoluble solid from a liquid; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Separation of Mixtures and Purification — Removing sand from muddy water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "crystallisation recovers a dissolved solid.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "crystallisation recovers a dissolved solid. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Simple distillation separates a solvent from a solution;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Simple distillation separates a solvent from a solution; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "fractional distillation separates miscible liquids with different boiling points.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "fractional distillation separates miscible liquids with different boiling points. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "A separating funnel handles immiscible liquids;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "A separating funnel handles immiscible liquids; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "chromatography separates components by different partition/adsorption."
+      ],
+      "answer": 3,
+      "explanation": "chromatography separates components by different partition/adsorption. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Purity can be checked by a sharp melting point or a single chromatographic spot."
+      ],
+      "answer": 3,
+      "explanation": "Purity can be checked by a sharp melting point or a single chromatographic spot. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Filtration separates an insoluble solid from a liquid;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Filtration separates an insoluble solid from a liquid; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "crystallisation recovers a dissolved solid.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "crystallisation recovers a dissolved solid. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which definition matches the term being tested? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Simple distillation separates a solvent from a solution;"
+      ],
+      "answer": 3,
+      "explanation": "Simple distillation separates a solvent from a solution; This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Separation of Mixtures and Purification — when interpreting a JAMB practical or diagram for Separation of Mixtures and Purification.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "fractional distillation separates miscible liquids with different boiling points."
+      ],
+      "answer": 3,
+      "explanation": "fractional distillation separates miscible liquids with different boiling points. This is the syllabus point being tested in Separation of Mixtures and Purification."
+    },
+    {
+      "question": "A dye travels 3.0 cm while the solvent front travels 5.0 cm. Calculate Rf.",
+      "options": [
+        "0.60",
+        "1.2",
+        "0.3",
+        "1.6"
+      ],
+      "answer": 0,
+      "explanation": "Rf = 3.0/5.0 = 0.60."
+    }
+  ]
+}

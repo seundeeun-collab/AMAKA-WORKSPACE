@@ -1,0 +1,532 @@
+{
+  "id": "C10",
+  "subject": "Chemistry",
+  "title": "Oxidation and Reduction - Redox",
+  "definition": "Oxidation and reduction are paired electron-transfer or oxidation-number changes occurring in redox reactions.",
+  "simple": "Redox reactions move electrons: one substance loses them while another gains them.",
+  "formal": "Oxidation and reduction are paired electron-transfer or oxidation-number changes occurring in redox reactions.",
+  "focus": [
+    "Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).",
+    "Oxidation can also be gain of oxygen or loss of hydrogen; reduction can be loss of oxygen or gain of hydrogen.",
+    "An oxidising agent accepts electrons and is reduced; a reducing agent donates electrons and is oxidised.",
+    "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations."
+  ],
+  "points": [
+    "Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).",
+    "Oxidation can also be gain of oxygen or loss of hydrogen; reduction can be loss of oxygen or gain of hydrogen.",
+    "An oxidising agent accepts electrons and is reduced; a reducing agent donates electrons and is oxidised.",
+    "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations."
+  ],
+  "steps": [
+    "Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).",
+    "Oxidation can also be gain of oxygen or loss of hydrogen; reduction can be loss of oxygen or gain of hydrogen.",
+    "An oxidising agent accepts electrons and is reduced; a reducing agent donates electrons and is oxidised.",
+    "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations."
+  ],
+  "local": "Rusting of an iron roofing sheet; Displacement of copper by zinc; Combustion of cooking gas.",
+  "examples": [
+    {
+      "title": "Oxidation and Reduction - Redox: recognise the concept",
+      "realLife": "Rusting of an iron roofing sheet",
+      "explanation": "Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).",
+      "question": "Using rusting of an iron roofing sheet, explain one syllabus point from Oxidation and Reduction - Redox.",
+      "answer": "Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG)."
+    },
+    {
+      "title": "Oxidation and Reduction - Redox: apply the principle",
+      "realLife": "Displacement of copper by zinc",
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; reduction can be loss of oxygen or gain of hydrogen.",
+      "question": "Using displacement of copper by zinc, explain one syllabus point from Oxidation and Reduction - Redox.",
+      "answer": "Oxidation can also be gain of oxygen or loss of hydrogen; reduction can be loss of oxygen or gain of hydrogen."
+    },
+    {
+      "title": "Oxidation and Reduction - Redox: JAMB practice",
+      "realLife": "Combustion of cooking gas",
+      "explanation": "An oxidising agent accepts electrons and is reduced; a reducing agent donates electrons and is oxidised.",
+      "question": "Using combustion of cooking gas, explain one syllabus point from Oxidation and Reduction - Redox.",
+      "answer": "An oxidising agent accepts electrons and is reduced; a reducing agent donates electrons and is oxidised."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "oxidation: loss of e⁻  |  reduction: gain of e⁻  |  total oxidation-number change balances",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).",
+    "Oxidation can also be gain of oxygen or loss of hydrogen; reduction can be loss of oxygen or gain of hydrogen.",
+    "An oxidising agent accepts electrons and is reduced; a reducing agent donates electrons and is oxidised.",
+    "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Oxidising agent",
+      "Species that causes oxidation and is itself reduced."
+    ],
+    [
+      "Reducing agent",
+      "Species that causes reduction and is itself oxidised."
+    ],
+    [
+      "Oxidation number",
+      "Bookkeeping charge assigned to an atom."
+    ]
+  ],
+  "glossary": [
+    [
+      "Oxidising agent",
+      "Species that causes oxidation and is itself reduced."
+    ],
+    [
+      "Reducing agent",
+      "Species that causes reduction and is itself oxidised."
+    ],
+    [
+      "Oxidation number",
+      "Bookkeeping charge assigned to an atom."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Oxidation is loss of electrons;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Oxidation is loss of electrons; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "reduction is gain of electrons (OIL RIG)."
+      ],
+      "answer": 3,
+      "explanation": "reduction is gain of electrons (OIL RIG). This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "Oxidation can also be gain of oxygen or loss of hydrogen;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "reduction can be loss of oxygen or gain of hydrogen."
+      ],
+      "answer": 3,
+      "explanation": "reduction can be loss of oxygen or gain of hydrogen. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "An oxidising agent accepts electrons and is reduced;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "An oxidising agent accepts electrons and is reduced; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "a reducing agent donates electrons and is oxidised.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "a reducing agent donates electrons and is oxidised. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations."
+      ],
+      "answer": 3,
+      "explanation": "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which definition matches the term being tested? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Oxidation is loss of electrons;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Oxidation is loss of electrons; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "reduction is gain of electrons (OIL RIG).",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "reduction is gain of electrons (OIL RIG). This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Oxidation and Reduction - Redox — Rusting of an iron roofing sheet.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Oxidation can also be gain of oxygen or loss of hydrogen;"
+      ],
+      "answer": 3,
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "reduction can be loss of oxygen or gain of hydrogen.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "reduction can be loss of oxygen or gain of hydrogen. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "An oxidising agent accepts electrons and is reduced;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "An oxidising agent accepts electrons and is reduced; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "a reducing agent donates electrons and is oxidised.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "a reducing agent donates electrons and is oxidised. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Oxidation is loss of electrons;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Oxidation is loss of electrons; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "reduction is gain of electrons (OIL RIG)."
+      ],
+      "answer": 3,
+      "explanation": "reduction is gain of electrons (OIL RIG). This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "Oxidation can also be gain of oxygen or loss of hydrogen;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which definition matches the term being tested? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "reduction can be loss of oxygen or gain of hydrogen.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "reduction can be loss of oxygen or gain of hydrogen. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "An oxidising agent accepts electrons and is reduced;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "An oxidising agent accepts electrons and is reduced; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Oxidation and Reduction - Redox — Displacement of copper by zinc.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "a reducing agent donates electrons and is oxidised."
+      ],
+      "answer": 3,
+      "explanation": "a reducing agent donates electrons and is oxidised. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Oxidation is loss of electrons;"
+      ],
+      "answer": 3,
+      "explanation": "Oxidation is loss of electrons; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "reduction is gain of electrons (OIL RIG)."
+      ],
+      "answer": 3,
+      "explanation": "reduction is gain of electrons (OIL RIG). This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Oxidation can also be gain of oxygen or loss of hydrogen;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "reduction can be loss of oxygen or gain of hydrogen.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "reduction can be loss of oxygen or gain of hydrogen. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "An oxidising agent accepts electrons and is reduced;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "An oxidising agent accepts electrons and is reduced; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "a reducing agent donates electrons and is oxidised."
+      ],
+      "answer": 3,
+      "explanation": "a reducing agent donates electrons and is oxidised. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which definition matches the term being tested? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Oxidation is loss of electrons;"
+      ],
+      "answer": 3,
+      "explanation": "Oxidation is loss of electrons; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Oxidation and Reduction - Redox — Combustion of cooking gas.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "reduction is gain of electrons (OIL RIG).",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "reduction is gain of electrons (OIL RIG). This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "Oxidation can also be gain of oxygen or loss of hydrogen;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "reduction can be loss of oxygen or gain of hydrogen."
+      ],
+      "answer": 3,
+      "explanation": "reduction can be loss of oxygen or gain of hydrogen. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "An oxidising agent accepts electrons and is reduced;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "An oxidising agent accepts electrons and is reduced; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "a reducing agent donates electrons and is oxidised."
+      ],
+      "answer": 3,
+      "explanation": "a reducing agent donates electrons and is oxidised. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations."
+      ],
+      "answer": 3,
+      "explanation": "Assign oxidation numbers to identify what is oxidised/reduced and balance redox equations. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Oxidation is loss of electrons;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Oxidation is loss of electrons; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "reduction is gain of electrons (OIL RIG)."
+      ],
+      "answer": 3,
+      "explanation": "reduction is gain of electrons (OIL RIG). This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which definition matches the term being tested? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Oxidation can also be gain of oxygen or loss of hydrogen;"
+      ],
+      "answer": 3,
+      "explanation": "Oxidation can also be gain of oxygen or loss of hydrogen; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "reduction can be loss of oxygen or gain of hydrogen."
+      ],
+      "answer": 3,
+      "explanation": "reduction can be loss of oxygen or gain of hydrogen. This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Oxidation and Reduction - Redox — when interpreting a JAMB practical or diagram for Oxidation and Reduction - Redox.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "An oxidising agent accepts electrons and is reduced;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "An oxidising agent accepts electrons and is reduced; This is the syllabus point being tested in Oxidation and Reduction - Redox."
+    }
+  ]
+}

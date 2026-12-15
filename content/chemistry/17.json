@@ -1,0 +1,532 @@
+{
+  "id": "C17",
+  "subject": "Chemistry",
+  "title": "Organic Compounds",
+  "definition": "Organic chemistry studies carbon compounds, especially hydrocarbons and their derivatives, including their structures, reactions and uses.",
+  "simple": "Organic chemistry studies carbon compounds and how they react.",
+  "formal": "Organic chemistry studies carbon compounds, especially hydrocarbons and their derivatives, including their structures, reactions and uses.",
+  "focus": [
+    "Alkanes are saturated (CₙH₂ₙ₊₂); alkenes contain C=C and undergo addition reactions.",
+    "Homologous series members share a functional group and general formula; successive members differ by CH₂.",
+    "Ethanol can be oxidised; ethanoic acid is a carboxylic acid; esters form from alcohol plus carboxylic acid.",
+    "Crude-oil fractions separate by boiling range; cracking converts larger hydrocarbons to smaller useful molecules."
+  ],
+  "points": [
+    "Alkanes are saturated (CₙH₂ₙ₊₂); alkenes contain C=C and undergo addition reactions.",
+    "Homologous series members share a functional group and general formula; successive members differ by CH₂.",
+    "Ethanol can be oxidised; ethanoic acid is a carboxylic acid; esters form from alcohol plus carboxylic acid.",
+    "Crude-oil fractions separate by boiling range; cracking converts larger hydrocarbons to smaller useful molecules."
+  ],
+  "steps": [
+    "Alkanes are saturated (CₙH₂ₙ₊₂); alkenes contain C=C and undergo addition reactions.",
+    "Homologous series members share a functional group and general formula; successive members differ by CH₂.",
+    "Ethanol can be oxidised; ethanoic acid is a carboxylic acid; esters form from alcohol plus carboxylic acid.",
+    "Crude-oil fractions separate by boiling range; cracking converts larger hydrocarbons to smaller useful molecules."
+  ],
+  "local": "Ethanol in hand sanitiser; Ethene used to make polythene; Fractional distillation of crude oil.",
+  "examples": [
+    {
+      "title": "Organic Compounds: recognise the concept",
+      "realLife": "Ethanol in hand sanitiser",
+      "explanation": "Alkanes are saturated (CₙH₂ₙ₊₂); alkenes contain C=C and undergo addition reactions.",
+      "question": "Using ethanol in hand sanitiser, explain one syllabus point from Organic Compounds.",
+      "answer": "Alkanes are saturated (CₙH₂ₙ₊₂); alkenes contain C=C and undergo addition reactions."
+    },
+    {
+      "title": "Organic Compounds: apply the principle",
+      "realLife": "Ethene used to make polythene",
+      "explanation": "Homologous series members share a functional group and general formula; successive members differ by CH₂.",
+      "question": "Using ethene used to make polythene, explain one syllabus point from Organic Compounds.",
+      "answer": "Homologous series members share a functional group and general formula; successive members differ by CH₂."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Fractional distillation of crude oil",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "Complete combustion of 1 mol ethanol produces how many moles of CO₂?",
+      "answer": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O; 1 mol ethanol gives 2 mol CO₂."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "alkane CₙH₂ₙ₊₂  |  alkene CₙH₂ₙ  |  combustion: CₓHᵧ + O₂ → CO₂ + H₂O",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Alkanes are saturated (CₙH₂ₙ₊₂); alkenes contain C=C and undergo addition reactions.",
+    "Homologous series members share a functional group and general formula; successive members differ by CH₂.",
+    "Ethanol can be oxidised; ethanoic acid is a carboxylic acid; esters form from alcohol plus carboxylic acid.",
+    "Crude-oil fractions separate by boiling range; cracking converts larger hydrocarbons to smaller useful molecules.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Functional group",
+      "Atom/group determining characteristic reactions."
+    ],
+    [
+      "Homologous series",
+      "Family with same functional group/general formula."
+    ],
+    [
+      "Isomer",
+      "Same molecular formula, different structure."
+    ]
+  ],
+  "glossary": [
+    [
+      "Functional group",
+      "Atom/group determining characteristic reactions."
+    ],
+    [
+      "Homologous series",
+      "Family with same functional group/general formula."
+    ],
+    [
+      "Isomer",
+      "Same molecular formula, different structure."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "Alkanes are saturated (CₙH₂ₙ₊₂);",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Alkanes are saturated (CₙH₂ₙ₊₂); This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "alkenes contain C=C and undergo addition reactions."
+      ],
+      "answer": 3,
+      "explanation": "alkenes contain C=C and undergo addition reactions. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Homologous series members share a functional group and general formula;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Homologous series members share a functional group and general formula; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "successive members differ by CH₂.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "successive members differ by CH₂. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Ethanol can be oxidised;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Ethanol can be oxidised; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "ethanoic acid is a carboxylic acid;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "ethanoic acid is a carboxylic acid; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "esters form from alcohol plus carboxylic acid.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "esters form from alcohol plus carboxylic acid. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Crude-oil fractions separate by boiling range;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Crude-oil fractions separate by boiling range; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "cracking converts larger hydrocarbons to smaller useful molecules."
+      ],
+      "answer": 3,
+      "explanation": "cracking converts larger hydrocarbons to smaller useful molecules. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Organic Compounds — Ethanol in hand sanitiser.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Alkanes are saturated (CₙH₂ₙ₊₂);",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Alkanes are saturated (CₙH₂ₙ₊₂); This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "alkenes contain C=C and undergo addition reactions."
+      ],
+      "answer": 3,
+      "explanation": "alkenes contain C=C and undergo addition reactions. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Homologous series members share a functional group and general formula;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Homologous series members share a functional group and general formula; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "successive members differ by CH₂.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "successive members differ by CH₂. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Ethanol can be oxidised;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Ethanol can be oxidised; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "ethanoic acid is a carboxylic acid;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "ethanoic acid is a carboxylic acid; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "esters form from alcohol plus carboxylic acid.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "esters form from alcohol plus carboxylic acid. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Crude-oil fractions separate by boiling range;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Crude-oil fractions separate by boiling range; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "cracking converts larger hydrocarbons to smaller useful molecules.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "cracking converts larger hydrocarbons to smaller useful molecules. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Alkanes are saturated (CₙH₂ₙ₊₂);",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Alkanes are saturated (CₙH₂ₙ₊₂); This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Organic Compounds — Ethene used to make polythene.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "alkenes contain C=C and undergo addition reactions."
+      ],
+      "answer": 3,
+      "explanation": "alkenes contain C=C and undergo addition reactions. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Homologous series members share a functional group and general formula;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Homologous series members share a functional group and general formula; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "successive members differ by CH₂."
+      ],
+      "answer": 3,
+      "explanation": "successive members differ by CH₂. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "Ethanol can be oxidised;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Ethanol can be oxidised; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "ethanoic acid is a carboxylic acid;"
+      ],
+      "answer": 3,
+      "explanation": "ethanoic acid is a carboxylic acid; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "esters form from alcohol plus carboxylic acid."
+      ],
+      "answer": 3,
+      "explanation": "esters form from alcohol plus carboxylic acid. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "Crude-oil fractions separate by boiling range;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Crude-oil fractions separate by boiling range; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "cracking converts larger hydrocarbons to smaller useful molecules.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "cracking converts larger hydrocarbons to smaller useful molecules. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Alkanes are saturated (CₙH₂ₙ₊₂);",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Alkanes are saturated (CₙH₂ₙ₊₂); This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "alkenes contain C=C and undergo addition reactions.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "alkenes contain C=C and undergo addition reactions. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Organic Compounds — Fractional distillation of crude oil.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Homologous series members share a functional group and general formula;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Homologous series members share a functional group and general formula; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "successive members differ by CH₂."
+      ],
+      "answer": 3,
+      "explanation": "successive members differ by CH₂. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "Ethanol can be oxidised;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Ethanol can be oxidised; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "ethanoic acid is a carboxylic acid;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "ethanoic acid is a carboxylic acid; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "esters form from alcohol plus carboxylic acid.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "esters form from alcohol plus carboxylic acid. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Crude-oil fractions separate by boiling range;"
+      ],
+      "answer": 3,
+      "explanation": "Crude-oil fractions separate by boiling range; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "cracking converts larger hydrocarbons to smaller useful molecules.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "cracking converts larger hydrocarbons to smaller useful molecules. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Alkanes are saturated (CₙH₂ₙ₊₂);"
+      ],
+      "answer": 3,
+      "explanation": "Alkanes are saturated (CₙH₂ₙ₊₂); This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "alkenes contain C=C and undergo addition reactions.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "alkenes contain C=C and undergo addition reactions. This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Organic Compounds — when interpreting a JAMB practical or diagram for Organic Compounds.",
+      "options": [
+        "Homologous series members share a functional group and general formula;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Homologous series members share a functional group and general formula; This is the syllabus point being tested in Organic Compounds."
+    },
+    {
+      "question": "Complete combustion of 1 mol ethanol produces how many moles of CO₂?",
+      "options": [
+        "2 mol CO₂",
+        "4 mol CO₂",
+        "1 mol CO₂",
+        "3 mol CO₂"
+      ],
+      "answer": 0,
+      "explanation": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O; 1 mol ethanol gives 2 mol CO₂."
+    }
+  ]
+}

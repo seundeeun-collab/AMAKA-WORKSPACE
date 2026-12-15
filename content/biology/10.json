@@ -1,0 +1,532 @@
+{
+  "id": "B10",
+  "subject": "Biology",
+  "title": "Reproduction",
+  "definition": "Reproduction produces offspring and ensures continuity of a species; it may be sexual or asexual.",
+  "simple": "Reproduction makes offspring and continues a species.",
+  "formal": "Reproduction produces offspring and ensures continuity of a species; it may be sexual or asexual.",
+  "focus": [
+    "Asexual reproduction uses one parent and no gamete fusion; offspring are usually genetically similar.",
+    "Sexual reproduction involves gametes and fertilisation; variation can result from meiosis and random fertilisation.",
+    "Flower parts: anther produces pollen; stigma receives pollen; ovary contains ovules. Pollination precedes fertilisation.",
+    "In mammals, fertilisation forms a zygote; embryonic development depends on maternal health and placental exchange."
+  ],
+  "points": [
+    "Asexual reproduction uses one parent and no gamete fusion; offspring are usually genetically similar.",
+    "Sexual reproduction involves gametes and fertilisation; variation can result from meiosis and random fertilisation.",
+    "Flower parts: anther produces pollen; stigma receives pollen; ovary contains ovules. Pollination precedes fertilisation.",
+    "In mammals, fertilisation forms a zygote; embryonic development depends on maternal health and placental exchange."
+  ],
+  "steps": [
+    "Asexual reproduction uses one parent and no gamete fusion; offspring are usually genetically similar.",
+    "Sexual reproduction involves gametes and fertilisation; variation can result from meiosis and random fertilisation.",
+    "Flower parts: anther produces pollen; stigma receives pollen; ovary contains ovules. Pollination precedes fertilisation.",
+    "In mammals, fertilisation forms a zygote; embryonic development depends on maternal health and placental exchange."
+  ],
+  "local": "Cassava propagated from stem cuttings; Maize pollen reaching a silk/stigma; Human embryo developing in the uterus.",
+  "examples": [
+    {
+      "title": "Reproduction: recognise the concept",
+      "realLife": "Cassava propagated from stem cuttings",
+      "explanation": "Asexual reproduction uses one parent and no gamete fusion; offspring are usually genetically similar.",
+      "question": "Using cassava propagated from stem cuttings, explain one syllabus point from Reproduction.",
+      "answer": "Asexual reproduction uses one parent and no gamete fusion; offspring are usually genetically similar."
+    },
+    {
+      "title": "Reproduction: apply the principle",
+      "realLife": "Maize pollen reaching a silk/stigma",
+      "explanation": "Sexual reproduction involves gametes and fertilisation; variation can result from meiosis and random fertilisation.",
+      "question": "Using maize pollen reaching a silk/stigma, explain one syllabus point from Reproduction.",
+      "answer": "Sexual reproduction involves gametes and fertilisation; variation can result from meiosis and random fertilisation."
+    },
+    {
+      "title": "Reproduction: JAMB practice",
+      "realLife": "Human embryo developing in the uterus",
+      "explanation": "Flower parts: anther produces pollen; stigma receives pollen; ovary contains ovules. Pollination precedes fertilisation.",
+      "question": "Using human embryo developing in the uterus, explain one syllabus point from Reproduction.",
+      "answer": "Flower parts: anther produces pollen; stigma receives pollen; ovary contains ovules. Pollination precedes fertilisation."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "fertilisation: haploid gamete + haploid gamete → diploid zygote",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Asexual reproduction uses one parent and no gamete fusion; offspring are usually genetically similar.",
+    "Sexual reproduction involves gametes and fertilisation; variation can result from meiosis and random fertilisation.",
+    "Flower parts: anther produces pollen; stigma receives pollen; ovary contains ovules. Pollination precedes fertilisation.",
+    "In mammals, fertilisation forms a zygote; embryonic development depends on maternal health and placental exchange.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Pollination",
+      "Pollen transfer from anther to stigma."
+    ],
+    [
+      "Fertilisation",
+      "Fusion of male and female gamete nuclei."
+    ],
+    [
+      "Zygote",
+      "Diploid cell formed at fertilisation."
+    ]
+  ],
+  "glossary": [
+    [
+      "Pollination",
+      "Pollen transfer from anther to stigma."
+    ],
+    [
+      "Fertilisation",
+      "Fusion of male and female gamete nuclei."
+    ],
+    [
+      "Zygote",
+      "Diploid cell formed at fertilisation."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Asexual reproduction uses one parent and no gamete fusion;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Asexual reproduction uses one parent and no gamete fusion; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "offspring are usually genetically similar."
+      ],
+      "answer": 3,
+      "explanation": "offspring are usually genetically similar. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Sexual reproduction involves gametes and fertilisation;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Sexual reproduction involves gametes and fertilisation; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "variation can result from meiosis and random fertilisation.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "variation can result from meiosis and random fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Flower parts: anther produces pollen;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Flower parts: anther produces pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "stigma receives pollen;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "stigma receives pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "ovary contains ovules.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "ovary contains ovules. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Pollination precedes fertilisation."
+      ],
+      "answer": 3,
+      "explanation": "Pollination precedes fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "In mammals, fertilisation forms a zygote;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "In mammals, fertilisation forms a zygote; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reproduction — Cassava propagated from stem cuttings.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "embryonic development depends on maternal health and placental exchange.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "embryonic development depends on maternal health and placental exchange. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "Asexual reproduction uses one parent and no gamete fusion;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Asexual reproduction uses one parent and no gamete fusion; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "offspring are usually genetically similar.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "offspring are usually genetically similar. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Sexual reproduction involves gametes and fertilisation;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Sexual reproduction involves gametes and fertilisation; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "variation can result from meiosis and random fertilisation."
+      ],
+      "answer": 3,
+      "explanation": "variation can result from meiosis and random fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Flower parts: anther produces pollen;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Flower parts: anther produces pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "stigma receives pollen;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "stigma receives pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "ovary contains ovules.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "ovary contains ovules. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "Pollination precedes fertilisation.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Pollination precedes fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "In mammals, fertilisation forms a zygote;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "In mammals, fertilisation forms a zygote; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reproduction — Maize pollen reaching a silk/stigma.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "embryonic development depends on maternal health and placental exchange.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "embryonic development depends on maternal health and placental exchange. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Asexual reproduction uses one parent and no gamete fusion;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Asexual reproduction uses one parent and no gamete fusion; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "offspring are usually genetically similar.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "offspring are usually genetically similar. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Sexual reproduction involves gametes and fertilisation;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Sexual reproduction involves gametes and fertilisation; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "variation can result from meiosis and random fertilisation.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "variation can result from meiosis and random fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Flower parts: anther produces pollen;"
+      ],
+      "answer": 3,
+      "explanation": "Flower parts: anther produces pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "stigma receives pollen;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "stigma receives pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "ovary contains ovules.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "ovary contains ovules. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Pollination precedes fertilisation."
+      ],
+      "answer": 3,
+      "explanation": "Pollination precedes fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "In mammals, fertilisation forms a zygote;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "In mammals, fertilisation forms a zygote; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reproduction — Human embryo developing in the uterus.",
+      "options": [
+        "embryonic development depends on maternal health and placental exchange.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "embryonic development depends on maternal health and placental exchange. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Asexual reproduction uses one parent and no gamete fusion;"
+      ],
+      "answer": 3,
+      "explanation": "Asexual reproduction uses one parent and no gamete fusion; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "offspring are usually genetically similar.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "offspring are usually genetically similar. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "Sexual reproduction involves gametes and fertilisation;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Sexual reproduction involves gametes and fertilisation; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "variation can result from meiosis and random fertilisation.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "variation can result from meiosis and random fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Flower parts: anther produces pollen;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Flower parts: anther produces pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "stigma receives pollen;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "stigma receives pollen; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "ovary contains ovules.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "ovary contains ovules. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Pollination precedes fertilisation.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Pollination precedes fertilisation. This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "In mammals, fertilisation forms a zygote;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "In mammals, fertilisation forms a zygote; This is the syllabus point being tested in Reproduction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reproduction — when interpreting a JAMB practical or diagram for Reproduction.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "embryonic development depends on maternal health and placental exchange.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "embryonic development depends on maternal health and placental exchange. This is the syllabus point being tested in Reproduction."
+    }
+  ]
+}

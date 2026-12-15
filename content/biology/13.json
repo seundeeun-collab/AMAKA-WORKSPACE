@@ -1,0 +1,532 @@
+{
+  "id": "B13",
+  "subject": "Biology",
+  "title": "Factors Affecting Distribution",
+  "definition": "Distribution of organisms is shaped by abiotic physical conditions and biotic interactions that determine where a species can survive and reproduce.",
+  "simple": "Where organisms live depends on living and non-living conditions.",
+  "formal": "Distribution of organisms is shaped by abiotic physical conditions and biotic interactions that determine where a species can survive and reproduce.",
+  "focus": [
+    "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+    "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+    "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+    "Explain distribution by linking the factor to an organism’s tolerance and adaptation."
+  ],
+  "points": [
+    "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+    "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+    "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+    "Explain distribution by linking the factor to an organism’s tolerance and adaptation."
+  ],
+  "steps": [
+    "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+    "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+    "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+    "Explain distribution by linking the factor to an organism’s tolerance and adaptation."
+  ],
+  "local": "Rainfall limiting grass growth in the Sahel; Turbidity affecting fish in a muddy river; Shade changing plant distribution under forest canopy.",
+  "examples": [
+    {
+      "title": "Factors Affecting Distribution: recognise the concept",
+      "realLife": "Rainfall limiting grass growth in the Sahel",
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+      "question": "Using rainfall limiting grass growth in the sahel, explain one syllabus point from Factors Affecting Distribution.",
+      "answer": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil."
+    },
+    {
+      "title": "Factors Affecting Distribution: apply the principle",
+      "realLife": "Turbidity affecting fish in a muddy river",
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+      "question": "Using turbidity affecting fish in a muddy river, explain one syllabus point from Factors Affecting Distribution.",
+      "answer": "Biotic factors include food, predators, parasites, pathogens, competition and human activity."
+    },
+    {
+      "title": "Factors Affecting Distribution: JAMB practice",
+      "realLife": "Shade changing plant distribution under forest canopy",
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+      "question": "Using shade changing plant distribution under forest canopy, explain one syllabus point from Factors Affecting Distribution.",
+      "answer": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "distribution = interaction of abiotic conditions + biotic relationships",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+    "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+    "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+    "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Abiotic",
+      "Non-living environmental factor."
+    ],
+    [
+      "Biotic",
+      "Living factor affecting organisms."
+    ],
+    [
+      "Tolerance range",
+      "Range of conditions within which a species can survive."
+    ]
+  ],
+  "glossary": [
+    [
+      "Abiotic",
+      "Non-living environmental factor."
+    ],
+    [
+      "Biotic",
+      "Living factor affecting organisms."
+    ],
+    [
+      "Tolerance range",
+      "Range of conditions within which a species can survive."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity."
+      ],
+      "answer": 3,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation."
+      ],
+      "answer": 3,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Factors Affecting Distribution — Rainfall limiting grass growth in the Sahel.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation."
+      ],
+      "answer": 3,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Factors Affecting Distribution — Turbidity affecting fish in a muddy river.",
+      "options": [
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Factors Affecting Distribution — Shade changing plant distribution under forest canopy.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc."
+      ],
+      "answer": 3,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation."
+      ],
+      "answer": 3,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil."
+      ],
+      "answer": 3,
+      "explanation": "Abiotic factors include temperature, rainfall, light, humidity, wind, pH, salinity, turbidity and soil. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Biotic factors include food, predators, parasites, pathogens, competition and human activity.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Biotic factors include food, predators, parasites, pathogens, competition and human activity. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Use instruments appropriately: thermometer, rain gauge, hygrometer, pH meter and Secchi disc. This is the syllabus point being tested in Factors Affecting Distribution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Factors Affecting Distribution — when interpreting a JAMB practical or diagram for Factors Affecting Distribution.",
+      "options": [
+        "Explain distribution by linking the factor to an organism’s tolerance and adaptation.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Explain distribution by linking the factor to an organism’s tolerance and adaptation. This is the syllabus point being tested in Factors Affecting Distribution."
+    }
+  ]
+}

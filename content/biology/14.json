@@ -1,0 +1,532 @@
+{
+  "id": "B14",
+  "subject": "Biology",
+  "title": "Symbiotic Interactions",
+  "definition": "Symbiotic interactions describe close ecological relationships; ecosystem interactions also include competition, predation and cooperation.",
+  "simple": "Organisms interact through relationships such as mutualism, feeding and competition.",
+  "formal": "Symbiotic interactions describe close ecological relationships; ecosystem interactions also include competition, predation and cooperation.",
+  "focus": [
+    "Mutualism benefits both partners; commensalism benefits one without significant effect on the other; parasitism benefits parasite at host’s expense.",
+    "Saprophytism feeds on dead organic matter; predation involves one organism killing and eating another.",
+    "Food chains show energy transfer; arrows point from food to consumer. Food webs link chains.",
+    "Energy decreases between trophic levels; decomposers recycle nutrients, not energy."
+  ],
+  "points": [
+    "Mutualism benefits both partners; commensalism benefits one without significant effect on the other; parasitism benefits parasite at host’s expense.",
+    "Saprophytism feeds on dead organic matter; predation involves one organism killing and eating another.",
+    "Food chains show energy transfer; arrows point from food to consumer. Food webs link chains.",
+    "Energy decreases between trophic levels; decomposers recycle nutrients, not energy."
+  ],
+  "steps": [
+    "Mutualism benefits both partners; commensalism benefits one without significant effect on the other; parasitism benefits parasite at host’s expense.",
+    "Saprophytism feeds on dead organic matter; predation involves one organism killing and eating another.",
+    "Food chains show energy transfer; arrows point from food to consumer. Food webs link chains.",
+    "Energy decreases between trophic levels; decomposers recycle nutrients, not energy."
+  ],
+  "local": "Rhizobium bacteria and legume roots; Tapeworm living in a human intestine; A hawk feeding on a rat in a farm ecosystem.",
+  "examples": [
+    {
+      "title": "Symbiotic Interactions: recognise the concept",
+      "realLife": "Rhizobium bacteria and legume roots",
+      "explanation": "Mutualism benefits both partners; commensalism benefits one without significant effect on the other; parasitism benefits parasite at host’s expense.",
+      "question": "Using rhizobium bacteria and legume roots, explain one syllabus point from Symbiotic Interactions.",
+      "answer": "Mutualism benefits both partners; commensalism benefits one without significant effect on the other; parasitism benefits parasite at host’s expense."
+    },
+    {
+      "title": "Symbiotic Interactions: apply the principle",
+      "realLife": "Tapeworm living in a human intestine",
+      "explanation": "Saprophytism feeds on dead organic matter; predation involves one organism killing and eating another.",
+      "question": "Using tapeworm living in a human intestine, explain one syllabus point from Symbiotic Interactions.",
+      "answer": "Saprophytism feeds on dead organic matter; predation involves one organism killing and eating another."
+    },
+    {
+      "title": "Symbiotic Interactions: JAMB practice",
+      "realLife": "A hawk feeding on a rat in a farm ecosystem",
+      "explanation": "Food chains show energy transfer; arrows point from food to consumer. Food webs link chains.",
+      "question": "Using a hawk feeding on a rat in a farm ecosystem, explain one syllabus point from Symbiotic Interactions.",
+      "answer": "Food chains show energy transfer; arrows point from food to consumer. Food webs link chains."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "producer → primary consumer → secondary consumer → decomposer",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Mutualism benefits both partners; commensalism benefits one without significant effect on the other; parasitism benefits parasite at host’s expense.",
+    "Saprophytism feeds on dead organic matter; predation involves one organism killing and eating another.",
+    "Food chains show energy transfer; arrows point from food to consumer. Food webs link chains.",
+    "Energy decreases between trophic levels; decomposers recycle nutrients, not energy.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Mutualism",
+      "Both partners benefit."
+    ],
+    [
+      "Parasitism",
+      "Parasite benefits while host is harmed."
+    ],
+    [
+      "Trophic level",
+      "Feeding position in a food chain."
+    ]
+  ],
+  "glossary": [
+    [
+      "Mutualism",
+      "Both partners benefit."
+    ],
+    [
+      "Parasitism",
+      "Parasite benefits while host is harmed."
+    ],
+    [
+      "Trophic level",
+      "Feeding position in a food chain."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Mutualism benefits both partners;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Mutualism benefits both partners; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "commensalism benefits one without significant effect on the other;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "commensalism benefits one without significant effect on the other; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "parasitism benefits parasite at host’s expense.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "parasitism benefits parasite at host’s expense. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Saprophytism feeds on dead organic matter;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Saprophytism feeds on dead organic matter; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "predation involves one organism killing and eating another."
+      ],
+      "answer": 3,
+      "explanation": "predation involves one organism killing and eating another. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Food chains show energy transfer;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Food chains show energy transfer; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "arrows point from food to consumer.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "arrows point from food to consumer. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which definition matches the term being tested? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Food webs link chains.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Food webs link chains. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Energy decreases between trophic levels;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Energy decreases between trophic levels; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Symbiotic Interactions — Rhizobium bacteria and legume roots.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "decomposers recycle nutrients, not energy.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "decomposers recycle nutrients, not energy. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Mutualism benefits both partners;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Mutualism benefits both partners; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "commensalism benefits one without significant effect on the other;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "commensalism benefits one without significant effect on the other; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "parasitism benefits parasite at host’s expense.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "parasitism benefits parasite at host’s expense. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Saprophytism feeds on dead organic matter;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Saprophytism feeds on dead organic matter; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "predation involves one organism killing and eating another.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "predation involves one organism killing and eating another. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Food chains show energy transfer;"
+      ],
+      "answer": 3,
+      "explanation": "Food chains show energy transfer; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "arrows point from food to consumer.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "arrows point from food to consumer. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which definition matches the term being tested? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Food webs link chains.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Food webs link chains. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Energy decreases between trophic levels;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Energy decreases between trophic levels; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Symbiotic Interactions — Tapeworm living in a human intestine.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "decomposers recycle nutrients, not energy.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "decomposers recycle nutrients, not energy. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "Mutualism benefits both partners;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Mutualism benefits both partners; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "commensalism benefits one without significant effect on the other;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "commensalism benefits one without significant effect on the other; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "parasitism benefits parasite at host’s expense.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "parasitism benefits parasite at host’s expense. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Saprophytism feeds on dead organic matter;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Saprophytism feeds on dead organic matter; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "predation involves one organism killing and eating another."
+      ],
+      "answer": 3,
+      "explanation": "predation involves one organism killing and eating another. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Food chains show energy transfer;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Food chains show energy transfer; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "arrows point from food to consumer."
+      ],
+      "answer": 3,
+      "explanation": "arrows point from food to consumer. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which definition matches the term being tested? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Food webs link chains.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Food webs link chains. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "Energy decreases between trophic levels;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Energy decreases between trophic levels; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Symbiotic Interactions — A hawk feeding on a rat in a farm ecosystem.",
+      "options": [
+        "decomposers recycle nutrients, not energy.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "decomposers recycle nutrients, not energy. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Mutualism benefits both partners;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Mutualism benefits both partners; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "commensalism benefits one without significant effect on the other;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "commensalism benefits one without significant effect on the other; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "parasitism benefits parasite at host’s expense.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "parasitism benefits parasite at host’s expense. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Saprophytism feeds on dead organic matter;"
+      ],
+      "answer": 3,
+      "explanation": "Saprophytism feeds on dead organic matter; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "predation involves one organism killing and eating another."
+      ],
+      "answer": 3,
+      "explanation": "predation involves one organism killing and eating another. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Food chains show energy transfer;"
+      ],
+      "answer": 3,
+      "explanation": "Food chains show energy transfer; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "arrows point from food to consumer.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "arrows point from food to consumer. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which definition matches the term being tested? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Food webs link chains.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Food webs link chains. This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Energy decreases between trophic levels;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Energy decreases between trophic levels; This is the syllabus point being tested in Symbiotic Interactions."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Symbiotic Interactions — when interpreting a JAMB practical or diagram for Symbiotic Interactions.",
+      "options": [
+        "decomposers recycle nutrients, not energy.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "decomposers recycle nutrients, not energy. This is the syllabus point being tested in Symbiotic Interactions."
+    }
+  ]
+}

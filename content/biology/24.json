@@ -1,0 +1,532 @@
+{
+  "id": "B24",
+  "subject": "Biology",
+  "title": "Evidence of Evolution",
+  "definition": "Evidence of evolution comes from preserved organisms, similarities in structures and development, and genetic patterns that indicate common ancestry and change over time.",
+  "simple": "Fossils, body structures and genetic similarities provide evidence for evolution.",
+  "formal": "Evidence of evolution comes from preserved organisms, similarities in structures and development, and genetic patterns that indicate common ancestry and change over time.",
+  "focus": [
+    "Fossils in rock strata document past life and chronological change; the fossil record is incomplete.",
+    "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+    "Analogous structures have similar function but different evolutionary origin.",
+    "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+  ],
+  "points": [
+    "Fossils in rock strata document past life and chronological change; the fossil record is incomplete.",
+    "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+    "Analogous structures have similar function but different evolutionary origin.",
+    "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+  ],
+  "steps": [
+    "Fossils in rock strata document past life and chronological change; the fossil record is incomplete.",
+    "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+    "Analogous structures have similar function but different evolutionary origin.",
+    "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+  ],
+  "local": "Comparing forelimbs of human, bat and whale; Fossil succession in sedimentary rock layers; DNA similarity among related primates.",
+  "examples": [
+    {
+      "title": "Evidence of Evolution: recognise the concept",
+      "realLife": "Comparing forelimbs of human, bat and whale",
+      "explanation": "Fossils in rock strata document past life and chronological change; the fossil record is incomplete.",
+      "question": "Using comparing forelimbs of human, bat and whale, explain one syllabus point from Evidence of Evolution.",
+      "answer": "Fossils in rock strata document past life and chronological change; the fossil record is incomplete."
+    },
+    {
+      "title": "Evidence of Evolution: apply the principle",
+      "realLife": "Fossil succession in sedimentary rock layers",
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+      "question": "Using fossil succession in sedimentary rock layers, explain one syllabus point from Evidence of Evolution.",
+      "answer": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry."
+    },
+    {
+      "title": "Evidence of Evolution: JAMB practice",
+      "realLife": "DNA similarity among related primates",
+      "explanation": "Analogous structures have similar function but different evolutionary origin.",
+      "question": "Using dna similarity among related primates, explain one syllabus point from Evidence of Evolution.",
+      "answer": "Analogous structures have similar function but different evolutionary origin."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "converging independent evidence → stronger inference of common ancestry/change",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Fossils in rock strata document past life and chronological change; the fossil record is incomplete.",
+    "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+    "Analogous structures have similar function but different evolutionary origin.",
+    "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Fossil",
+      "Preserved evidence or trace of past life."
+    ],
+    [
+      "Homologous structures",
+      "Similar underlying anatomy, possibly different functions."
+    ],
+    [
+      "Vestigial structure",
+      "Reduced remnant with diminished ancestral function."
+    ]
+  ],
+  "glossary": [
+    [
+      "Fossil",
+      "Preserved evidence or trace of past life."
+    ],
+    [
+      "Homologous structures",
+      "Similar underlying anatomy, possibly different functions."
+    ],
+    [
+      "Vestigial structure",
+      "Reduced remnant with diminished ancestral function."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Fossils in rock strata document past life and chronological change;"
+      ],
+      "answer": 3,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "the fossil record is incomplete.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry."
+      ],
+      "answer": 3,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Analogous structures have similar function but different evolutionary origin."
+      ],
+      "answer": 3,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Fossils in rock strata document past life and chronological change;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "the fossil record is incomplete.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Analogous structures have similar function but different evolutionary origin.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Evidence of Evolution — Comparing forelimbs of human, bat and whale.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+      ],
+      "answer": 3,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Fossils in rock strata document past life and chronological change;"
+      ],
+      "answer": 3,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "the fossil record is incomplete.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry."
+      ],
+      "answer": 3,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "Analogous structures have similar function but different evolutionary origin.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+      ],
+      "answer": 3,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Fossils in rock strata document past life and chronological change;"
+      ],
+      "answer": 3,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "the fossil record is incomplete.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Analogous structures have similar function but different evolutionary origin.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Evidence of Evolution — Fossil succession in sedimentary rock layers.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Fossils in rock strata document past life and chronological change;"
+      ],
+      "answer": 3,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "the fossil record is incomplete.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry."
+      ],
+      "answer": 3,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "Analogous structures have similar function but different evolutionary origin.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Fossils in rock strata document past life and chronological change;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "the fossil record is incomplete.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Analogous structures have similar function but different evolutionary origin."
+      ],
+      "answer": 3,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Evidence of Evolution — DNA similarity among related primates.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+      ],
+      "answer": 3,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Fossils in rock strata document past life and chronological change;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "the fossil record is incomplete."
+      ],
+      "answer": 3,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Analogous structures have similar function but different evolutionary origin."
+      ],
+      "answer": 3,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence."
+      ],
+      "answer": 3,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Fossils in rock strata document past life and chronological change;"
+      ],
+      "answer": 3,
+      "explanation": "Fossils in rock strata document past life and chronological change; This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "the fossil record is incomplete.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "the fossil record is incomplete. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which definition matches the term being tested? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Homologous structures share an underlying plan but may perform different functions, supporting common ancestry. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Analogous structures have similar function but different evolutionary origin.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Analogous structures have similar function but different evolutionary origin. This is the syllabus point being tested in Evidence of Evolution."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Evidence of Evolution — when interpreting a JAMB practical or diagram for Evidence of Evolution.",
+      "options": [
+        "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Comparative embryology, vestigial structures, biogeography and molecular similarities provide additional evidence. This is the syllabus point being tested in Evidence of Evolution."
+    }
+  ]
+}

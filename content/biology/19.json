@@ -1,0 +1,532 @@
+{
+  "id": "B19",
+  "subject": "Biology",
+  "title": "Humans and Environment",
+  "definition": "Humans affect the environment through resource use, settlement, agriculture and industry; environmental management reduces harmful impacts.",
+  "simple": "Human activities can damage or protect the environment.",
+  "formal": "Humans affect the environment through resource use, settlement, agriculture and industry; environmental management reduces harmful impacts.",
+  "focus": [
+    "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+    "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+    "Human population growth increases demand for land, water, food and energy.",
+    "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation."
+  ],
+  "points": [
+    "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+    "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+    "Human population growth increases demand for land, water, food and energy.",
+    "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation."
+  ],
+  "steps": [
+    "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+    "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+    "Human population growth increases demand for land, water, food and energy.",
+    "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation."
+  ],
+  "local": "Mangrove restoration after oil pollution; Terracing to reduce erosion on farmland; Urban waste blocking drainage during Lagos rains.",
+  "examples": [
+    {
+      "title": "Humans and Environment: recognise the concept",
+      "realLife": "Mangrove restoration after oil pollution",
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+      "question": "Using mangrove restoration after oil pollution, explain one syllabus point from Humans and Environment.",
+      "answer": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems."
+    },
+    {
+      "title": "Humans and Environment: apply the principle",
+      "realLife": "Terracing to reduce erosion on farmland",
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+      "question": "Using terracing to reduce erosion on farmland, explain one syllabus point from Humans and Environment.",
+      "answer": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection."
+    },
+    {
+      "title": "Humans and Environment: JAMB practice",
+      "realLife": "Urban waste blocking drainage during Lagos rains",
+      "explanation": "Human population growth increases demand for land, water, food and energy.",
+      "question": "Using urban waste blocking drainage during lagos rains, explain one syllabus point from Humans and Environment.",
+      "answer": "Human population growth increases demand for land, water, food and energy."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "sustainable use = meet current needs while conserving future ecosystem capacity",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+    "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+    "Human population growth increases demand for land, water, food and energy.",
+    "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Conservation",
+      "Protection and wise management of natural resources."
+    ],
+    [
+      "Desertification",
+      "Land degradation in arid/semi-arid regions."
+    ],
+    [
+      "Biodiversity",
+      "Variety of genes, species and ecosystems."
+    ]
+  ],
+  "glossary": [
+    [
+      "Conservation",
+      "Protection and wise management of natural resources."
+    ],
+    [
+      "Desertification",
+      "Land degradation in arid/semi-arid regions."
+    ],
+    [
+      "Biodiversity",
+      "Variety of genes, species and ecosystems."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Human population growth increases demand for land, water, food and energy.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Human population growth increases demand for land, water, food and energy.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which definition matches the term being tested? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Humans and Environment — Mangrove restoration after oil pollution.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "Human population growth increases demand for land, water, food and energy.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Human population growth increases demand for land, water, food and energy.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation."
+      ],
+      "answer": 3,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems."
+      ],
+      "answer": 3,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which definition matches the term being tested? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection."
+      ],
+      "answer": 3,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "Human population growth increases demand for land, water, food and energy.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Humans and Environment — Terracing to reduce erosion on farmland.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems."
+      ],
+      "answer": 3,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection."
+      ],
+      "answer": 3,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Human population growth increases demand for land, water, food and energy.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Human population growth increases demand for land, water, food and energy.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which definition matches the term being tested? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Humans and Environment — Urban waste blocking drainage during Lagos rains.",
+      "options": [
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Human population growth increases demand for land, water, food and energy.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Human population growth increases demand for land, water, food and energy.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Deforestation, erosion, desertification, pollution, flooding, overgrazing and biodiversity loss are linked environmental problems. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which definition matches the term being tested? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Conservation includes protected areas, reforestation, sustainable harvesting, waste treatment and soil protection. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Human population growth increases demand for land, water, food and energy.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Human population growth increases demand for land, water, food and energy. This is the syllabus point being tested in Humans and Environment."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Humans and Environment — when interpreting a JAMB practical or diagram for Humans and Environment.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation."
+      ],
+      "answer": 3,
+      "explanation": "Assess both benefits and costs of activities such as dam construction, mining, farming and urbanisation. This is the syllabus point being tested in Humans and Environment."
+    }
+  ]
+}

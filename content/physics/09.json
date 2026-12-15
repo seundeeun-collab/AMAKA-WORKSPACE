@@ -1,0 +1,532 @@
+{
+  "id": "P9",
+  "subject": "Physics",
+  "title": "Elasticity Hooke's Law and Young's Modulus",
+  "definition": "Elasticity is the ability of a material to regain its original dimensions after a deforming force is removed, provided its elastic limit is not exceeded.",
+  "simple": "An elastic material returns to its former shape after a small pull.",
+  "formal": "Elasticity is the ability of a material to regain its original dimensions after a deforming force is removed, provided its elastic limit is not exceeded.",
+  "focus": [
+    "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+    "Spring constant k = F/x; greater k means a stiffer spring.",
+    "Stress = force/area; strain = extension/original length. Young’s modulus = stress/strain.",
+    "Elastic limit is the greatest deformation from which a material fully recovers; beyond it, permanent deformation occurs."
+  ],
+  "points": [
+    "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+    "Spring constant k = F/x; greater k means a stiffer spring.",
+    "Stress = force/area; strain = extension/original length. Young’s modulus = stress/strain.",
+    "Elastic limit is the greatest deformation from which a material fully recovers; beyond it, permanent deformation occurs."
+  ],
+  "steps": [
+    "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+    "Spring constant k = F/x; greater k means a stiffer spring.",
+    "Stress = force/area; strain = extension/original length. Young’s modulus = stress/strain.",
+    "Elastic limit is the greatest deformation from which a material fully recovers; beyond it, permanent deformation occurs."
+  ],
+  "local": "A spring scale weighing a basket of tomatoes; A rubber band returning after a small stretch; A steel wire supporting a signboard.",
+  "examples": [
+    {
+      "title": "Elasticity Hooke's Law and Young's Modulus: recognise the concept",
+      "realLife": "A spring scale weighing a basket of tomatoes",
+      "explanation": "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+      "question": "Using a spring scale weighing a basket of tomatoes, explain one syllabus point from Elasticity Hooke's Law and Young's Modulus.",
+      "answer": "Hooke’s law: extension is proportional to force for an elastic material within its limit."
+    },
+    {
+      "title": "Elasticity Hooke's Law and Young's Modulus: apply the principle",
+      "realLife": "A rubber band returning after a small stretch",
+      "explanation": "Spring constant k = F/x; greater k means a stiffer spring.",
+      "question": "Using a rubber band returning after a small stretch, explain one syllabus point from Elasticity Hooke's Law and Young's Modulus.",
+      "answer": "Spring constant k = F/x; greater k means a stiffer spring."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A steel wire supporting a signboard",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A spring extends 0.04 m under a 12 N force. Find its spring constant.",
+      "answer": "k = F/x = 12/0.04 = 300 N m⁻¹."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "F = kx  |  stress = F/A  |  strain = ΔL/L  |  Y = stress/strain",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+    "Spring constant k = F/x; greater k means a stiffer spring.",
+    "Stress = force/area; strain = extension/original length. Young’s modulus = stress/strain.",
+    "Elastic limit is the greatest deformation from which a material fully recovers; beyond it, permanent deformation occurs.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Elastic limit",
+      "Limit beyond which permanent deformation begins."
+    ],
+    [
+      "Stress",
+      "Force per unit cross-sectional area."
+    ],
+    [
+      "Strain",
+      "Fractional change in length."
+    ]
+  ],
+  "glossary": [
+    [
+      "Elastic limit",
+      "Limit beyond which permanent deformation begins."
+    ],
+    [
+      "Stress",
+      "Force per unit cross-sectional area."
+    ],
+    [
+      "Strain",
+      "Fractional change in length."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Hooke’s law: extension is proportional to force for an elastic material within its limit. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Spring constant k = F/x;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Spring constant k = F/x; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "greater k means a stiffer spring.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "greater k means a stiffer spring. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Stress = force/area;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Stress = force/area; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "strain = extension/original length.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "strain = extension/original length. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Young’s modulus = stress/strain.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Young’s modulus = stress/strain. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Elastic limit is the greatest deformation from which a material fully recovers;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Elastic limit is the greatest deformation from which a material fully recovers; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "beyond it, permanent deformation occurs."
+      ],
+      "answer": 3,
+      "explanation": "beyond it, permanent deformation occurs. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Hooke’s law: extension is proportional to force for an elastic material within its limit. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Elasticity Hooke's Law and Young's Modulus — A spring scale weighing a basket of tomatoes.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Spring constant k = F/x;"
+      ],
+      "answer": 3,
+      "explanation": "Spring constant k = F/x; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "greater k means a stiffer spring."
+      ],
+      "answer": 3,
+      "explanation": "greater k means a stiffer spring. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "Stress = force/area;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Stress = force/area; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "strain = extension/original length.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "strain = extension/original length. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Young’s modulus = stress/strain."
+      ],
+      "answer": 3,
+      "explanation": "Young’s modulus = stress/strain. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Elastic limit is the greatest deformation from which a material fully recovers;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Elastic limit is the greatest deformation from which a material fully recovers; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "beyond it, permanent deformation occurs."
+      ],
+      "answer": 3,
+      "explanation": "beyond it, permanent deformation occurs. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Hooke’s law: extension is proportional to force for an elastic material within its limit. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Spring constant k = F/x;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Spring constant k = F/x; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "greater k means a stiffer spring.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "greater k means a stiffer spring. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Elasticity Hooke's Law and Young's Modulus — A rubber band returning after a small stretch.",
+      "options": [
+        "Stress = force/area;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Stress = force/area; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "strain = extension/original length."
+      ],
+      "answer": 3,
+      "explanation": "strain = extension/original length. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Young’s modulus = stress/strain.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Young’s modulus = stress/strain. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Elastic limit is the greatest deformation from which a material fully recovers;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Elastic limit is the greatest deformation from which a material fully recovers; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "beyond it, permanent deformation occurs.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "beyond it, permanent deformation occurs. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Hooke’s law: extension is proportional to force for an elastic material within its limit.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Hooke’s law: extension is proportional to force for an elastic material within its limit. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Spring constant k = F/x;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Spring constant k = F/x; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "greater k means a stiffer spring."
+      ],
+      "answer": 3,
+      "explanation": "greater k means a stiffer spring. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Stress = force/area;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Stress = force/area; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "strain = extension/original length.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "strain = extension/original length. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Elasticity Hooke's Law and Young's Modulus — A steel wire supporting a signboard.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Young’s modulus = stress/strain."
+      ],
+      "answer": 3,
+      "explanation": "Young’s modulus = stress/strain. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Elastic limit is the greatest deformation from which a material fully recovers;"
+      ],
+      "answer": 3,
+      "explanation": "Elastic limit is the greatest deformation from which a material fully recovers; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "beyond it, permanent deformation occurs.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "beyond it, permanent deformation occurs. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Hooke’s law: extension is proportional to force for an elastic material within its limit."
+      ],
+      "answer": 3,
+      "explanation": "Hooke’s law: extension is proportional to force for an elastic material within its limit. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "Spring constant k = F/x;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Spring constant k = F/x; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "A scalar always has a direction.",
+        "greater k means a stiffer spring.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "greater k means a stiffer spring. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "A scalar always has a direction.",
+        "Stress = force/area;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Stress = force/area; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "strain = extension/original length.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "strain = extension/original length. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which definition matches the term being tested? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Young’s modulus = stress/strain."
+      ],
+      "answer": 3,
+      "explanation": "Young’s modulus = stress/strain. This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Elasticity Hooke's Law and Young's Modulus — when interpreting a JAMB practical or diagram for Elasticity Hooke's Law and Young's Modulus.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Elastic limit is the greatest deformation from which a material fully recovers;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Elastic limit is the greatest deformation from which a material fully recovers; This is the syllabus point being tested in Elasticity Hooke's Law and Young's Modulus."
+    },
+    {
+      "question": "A spring extends 0.04 m under a 12 N force. Find its spring constant.",
+      "options": [
+        "300 N m⁻¹",
+        "600 N m⁻¹",
+        "150 N m⁻¹",
+        "301 N m⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "k = F/x = 12/0.04 = 300 N m⁻¹."
+    }
+  ]
+}

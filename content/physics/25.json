@@ -1,0 +1,532 @@
+{
+  "id": "P25",
+  "subject": "Physics",
+  "title": "Refraction of Light",
+  "definition": "Refraction is the change in direction of light when it passes obliquely between media because its speed changes.",
+  "simple": "Refraction happens when light bends as it enters a different material.",
+  "formal": "Refraction is the change in direction of light when it passes obliquely between media because its speed changes.",
+  "focus": [
+    "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+    "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+    "At the critical angle, refracted light travels along the boundary; beyond it, total internal reflection occurs.",
+    "A water-filled basin appears shallower because rays bend as they emerge into air."
+  ],
+  "points": [
+    "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+    "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+    "At the critical angle, refracted light travels along the boundary; beyond it, total internal reflection occurs.",
+    "A water-filled basin appears shallower because rays bend as they emerge into air."
+  ],
+  "steps": [
+    "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+    "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+    "At the critical angle, refracted light travels along the boundary; beyond it, total internal reflection occurs.",
+    "A water-filled basin appears shallower because rays bend as they emerge into air."
+  ],
+  "local": "A pencil appearing bent in a glass of water; Fibre-optic communication cables; A coin appearing raised in a basin.",
+  "examples": [
+    {
+      "title": "Refraction of Light: recognise the concept",
+      "realLife": "A pencil appearing bent in a glass of water",
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+      "question": "Using a pencil appearing bent in a glass of water, explain one syllabus point from Refraction of Light.",
+      "answer": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium."
+    },
+    {
+      "title": "Refraction of Light: apply the principle",
+      "realLife": "Fibre-optic communication cables",
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+      "question": "Using fibre-optic communication cables, explain one syllabus point from Refraction of Light.",
+      "answer": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A coin appearing raised in a basin",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A ray enters glass (n=1.5) from air at 30°. Find sin r.",
+      "answer": "n=sin i/sin r; sin r=sin30°/1.5=0.333."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "n = sin i/sin r = c/v  |  sin C = 1/n (to air)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+    "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+    "At the critical angle, refracted light travels along the boundary; beyond it, total internal reflection occurs.",
+    "A water-filled basin appears shallower because rays bend as they emerge into air.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Refractive index",
+      "Ratio of light speed in vacuum to speed in medium."
+    ],
+    [
+      "Critical angle",
+      "Incidence angle giving a 90° refracted ray."
+    ],
+    [
+      "Total internal reflection",
+      "Complete reflection in a denser medium above critical angle."
+    ]
+  ],
+  "glossary": [
+    [
+      "Refractive index",
+      "Ratio of light speed in vacuum to speed in medium."
+    ],
+    [
+      "Critical angle",
+      "Incidence angle giving a 90° refracted ray."
+    ],
+    [
+      "Total internal reflection",
+      "Complete reflection in a denser medium above critical angle."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r."
+      ],
+      "answer": 3,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "At the critical angle, refracted light travels along the boundary;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "A scalar always has a direction.",
+        "beyond it, total internal reflection occurs.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "A water-filled basin appears shallower because rays bend as they emerge into air.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "At the critical angle, refracted light travels along the boundary;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "beyond it, total internal reflection occurs.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Refraction of Light — A pencil appearing bent in a glass of water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A water-filled basin appears shallower because rays bend as they emerge into air.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "At the critical angle, refracted light travels along the boundary;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "beyond it, total internal reflection occurs.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A water-filled basin appears shallower because rays bend as they emerge into air.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium."
+      ],
+      "answer": 3,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r."
+      ],
+      "answer": 3,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "At the critical angle, refracted light travels along the boundary;"
+      ],
+      "answer": 3,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "beyond it, total internal reflection occurs."
+      ],
+      "answer": 3,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Refraction of Light — Fibre-optic communication cables.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A water-filled basin appears shallower because rays bend as they emerge into air."
+      ],
+      "answer": 3,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r."
+      ],
+      "answer": 3,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "At the critical angle, refracted light travels along the boundary;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "beyond it, total internal reflection occurs.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "A water-filled basin appears shallower because rays bend as they emerge into air.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium."
+      ],
+      "answer": 3,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "A scalar always has a direction.",
+        "At the critical angle, refracted light travels along the boundary;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "beyond it, total internal reflection occurs.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Refraction of Light — A coin appearing raised in a basin.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A water-filled basin appears shallower because rays bend as they emerge into air.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "At the critical angle, refracted light travels along the boundary;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "beyond it, total internal reflection occurs.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "A water-filled basin appears shallower because rays bend as they emerge into air.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A water-filled basin appears shallower because rays bend as they emerge into air. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Light bends toward the normal when it enters a slower, optically denser medium and away when it enters a faster medium. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Refractive index n = c/v and Snell’s law n₁ sin i = n₂ sin r. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "At the critical angle, refracted light travels along the boundary;"
+      ],
+      "answer": 3,
+      "explanation": "At the critical angle, refracted light travels along the boundary; This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Refraction of Light — when interpreting a JAMB practical or diagram for Refraction of Light.",
+      "options": [
+        "beyond it, total internal reflection occurs.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "beyond it, total internal reflection occurs. This is the syllabus point being tested in Refraction of Light."
+    },
+    {
+      "question": "A ray enters glass (n=1.5) from air at 30°. Find sin r.",
+      "options": [
+        "sin r = 0.333",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "n=sin i/sin r; sin r=sin30°/1.5=0.333."
+    }
+  ]
+}

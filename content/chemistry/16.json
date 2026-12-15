@@ -1,0 +1,532 @@
+{
+  "id": "C16",
+  "subject": "Chemistry",
+  "title": "Metals and Their Compounds",
+  "definition": "Metals are elements that tend to lose electrons, conduct heat and electricity, and form positive ions and often basic oxides.",
+  "simple": "Metals tend to lose electrons, conduct electricity and form positive ions.",
+  "formal": "Metals are elements that tend to lose electrons, conduct heat and electricity, and form positive ions and often basic oxides.",
+  "focus": [
+    "Reactivity series predicts displacement and extraction methods; more reactive metals are harder to reduce from ores.",
+    "Metals react with oxygen, water or dilute acids according to their reactivity.",
+    "Iron rusting requires oxygen and water; painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+    "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals."
+  ],
+  "points": [
+    "Reactivity series predicts displacement and extraction methods; more reactive metals are harder to reduce from ores.",
+    "Metals react with oxygen, water or dilute acids according to their reactivity.",
+    "Iron rusting requires oxygen and water; painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+    "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals."
+  ],
+  "steps": [
+    "Reactivity series predicts displacement and extraction methods; more reactive metals are harder to reduce from ores.",
+    "Metals react with oxygen, water or dilute acids according to their reactivity.",
+    "Iron rusting requires oxygen and water; painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+    "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals."
+  ],
+  "local": "Galvanised roofing sheets resisting rust; Iron nail displacing copper from solution; Aluminium extraction by electrolysis.",
+  "examples": [
+    {
+      "title": "Metals and Their Compounds: recognise the concept",
+      "realLife": "Galvanised roofing sheets resisting rust",
+      "explanation": "Reactivity series predicts displacement and extraction methods; more reactive metals are harder to reduce from ores.",
+      "question": "Using galvanised roofing sheets resisting rust, explain one syllabus point from Metals and Their Compounds.",
+      "answer": "Reactivity series predicts displacement and extraction methods; more reactive metals are harder to reduce from ores."
+    },
+    {
+      "title": "Metals and Their Compounds: apply the principle",
+      "realLife": "Iron nail displacing copper from solution",
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity.",
+      "question": "Using iron nail displacing copper from solution, explain one syllabus point from Metals and Their Compounds.",
+      "answer": "Metals react with oxygen, water or dilute acids according to their reactivity."
+    },
+    {
+      "title": "Metals and Their Compounds: JAMB practice",
+      "realLife": "Aluminium extraction by electrolysis",
+      "explanation": "Iron rusting requires oxygen and water; painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+      "question": "Using aluminium extraction by electrolysis, explain one syllabus point from Metals and Their Compounds.",
+      "answer": "Iron rusting requires oxygen and water; painting, oiling, galvanising and sacrificial protection reduce corrosion."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "metal + acid → salt + H₂  |  Fe + O₂ + H₂O → hydrated iron(III) oxide",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Reactivity series predicts displacement and extraction methods; more reactive metals are harder to reduce from ores.",
+    "Metals react with oxygen, water or dilute acids according to their reactivity.",
+    "Iron rusting requires oxygen and water; painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+    "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Ore",
+      "Mineral from which a metal can be extracted economically."
+    ],
+    [
+      "Galvanising",
+      "Coating iron/steel with zinc."
+    ],
+    [
+      "Displacement",
+      "More reactive metal replaces less reactive metal ion."
+    ]
+  ],
+  "glossary": [
+    [
+      "Ore",
+      "Mineral from which a metal can be extracted economically."
+    ],
+    [
+      "Galvanising",
+      "Coating iron/steel with zinc."
+    ],
+    [
+      "Displacement",
+      "More reactive metal replaces less reactive metal ion."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "more reactive metals are harder to reduce from ores.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Metals react with oxygen, water or dilute acids according to their reactivity."
+      ],
+      "answer": 3,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Iron rusting requires oxygen and water;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "painting, oiling, galvanising and sacrificial protection reduce corrosion. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "more reactive metals are harder to reduce from ores."
+      ],
+      "answer": 3,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Metals react with oxygen, water or dilute acids according to their reactivity.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Metals and Their Compounds — Galvanised roofing sheets resisting rust.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Iron rusting requires oxygen and water;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "painting, oiling, galvanising and sacrificial protection reduce corrosion. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "more reactive metals are harder to reduce from ores."
+      ],
+      "answer": 3,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "Metals react with oxygen, water or dilute acids according to their reactivity.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Iron rusting requires oxygen and water;"
+      ],
+      "answer": 3,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "painting, oiling, galvanising and sacrificial protection reduce corrosion. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals."
+      ],
+      "answer": 3,
+      "explanation": "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Metals and Their Compounds — Iron nail displacing copper from solution.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "more reactive metals are harder to reduce from ores."
+      ],
+      "answer": 3,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Metals react with oxygen, water or dilute acids according to their reactivity."
+      ],
+      "answer": 3,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Iron rusting requires oxygen and water;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "painting, oiling, galvanising and sacrificial protection reduce corrosion. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals."
+      ],
+      "answer": 3,
+      "explanation": "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "more reactive metals are harder to reduce from ores.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Metals react with oxygen, water or dilute acids according to their reactivity.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Iron rusting requires oxygen and water;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "painting, oiling, galvanising and sacrificial protection reduce corrosion."
+      ],
+      "answer": 3,
+      "explanation": "painting, oiling, galvanising and sacrificial protection reduce corrosion. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Metals and Their Compounds — Aluminium extraction by electrolysis.",
+      "options": [
+        "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "more reactive metals are harder to reduce from ores."
+      ],
+      "answer": 3,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Metals react with oxygen, water or dilute acids according to their reactivity.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Iron rusting requires oxygen and water;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "painting, oiling, galvanising and sacrificial protection reduce corrosion.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "painting, oiling, galvanising and sacrificial protection reduce corrosion. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Extraction depends on position in the reactivity series: carbon reduction for moderately reactive metals, electrolysis for very reactive metals. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Reactivity series predicts displacement and extraction methods;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Reactivity series predicts displacement and extraction methods; This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which definition matches the term being tested? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "more reactive metals are harder to reduce from ores.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "more reactive metals are harder to reduce from ores. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Metals react with oxygen, water or dilute acids according to their reactivity.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Metals react with oxygen, water or dilute acids according to their reactivity. This is the syllabus point being tested in Metals and Their Compounds."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Metals and Their Compounds — when interpreting a JAMB practical or diagram for Metals and Their Compounds.",
+      "options": [
+        "Iron rusting requires oxygen and water;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Iron rusting requires oxygen and water; This is the syllabus point being tested in Metals and Their Compounds."
+    }
+  ]
+}

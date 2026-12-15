@@ -1,0 +1,532 @@
+{
+  "id": "B7",
+  "subject": "Biology",
+  "title": "Respiration",
+  "definition": "Respiration releases energy from food in cells; it is distinct from breathing, which exchanges gases between an organism and its environment.",
+  "simple": "Respiration releases usable energy from food inside cells.",
+  "formal": "Respiration releases energy from food in cells; it is distinct from breathing, which exchanges gases between an organism and its environment.",
+  "focus": [
+    "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+    "Anaerobic respiration releases less energy; yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+    "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+    "Compare respiration with photosynthesis: respiration occurs in living cells day and night; photosynthesis requires light and chlorophyll."
+  ],
+  "points": [
+    "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+    "Anaerobic respiration releases less energy; yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+    "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+    "Compare respiration with photosynthesis: respiration occurs in living cells day and night; photosynthesis requires light and chlorophyll."
+  ],
+  "steps": [
+    "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+    "Anaerobic respiration releases less energy; yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+    "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+    "Compare respiration with photosynthesis: respiration occurs in living cells day and night; photosynthesis requires light and chlorophyll."
+  ],
+  "local": "Yeast fermenting sugar dough; A runner breathing faster during a race; Gas exchange in a leaf through stomata.",
+  "examples": [
+    {
+      "title": "Respiration: recognise the concept",
+      "realLife": "Yeast fermenting sugar dough",
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+      "question": "Using yeast fermenting sugar dough, explain one syllabus point from Respiration.",
+      "answer": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water."
+    },
+    {
+      "title": "Respiration: apply the principle",
+      "realLife": "A runner breathing faster during a race",
+      "explanation": "Anaerobic respiration releases less energy; yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+      "question": "Using a runner breathing faster during a race, explain one syllabus point from Respiration.",
+      "answer": "Anaerobic respiration releases less energy; yeast forms ethanol and carbon dioxide, while muscles may form lactic acid."
+    },
+    {
+      "title": "Respiration: JAMB practice",
+      "realLife": "Gas exchange in a leaf through stomata",
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+      "question": "Using gas exchange in a leaf through stomata, explain one syllabus point from Respiration.",
+      "answer": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "aerobic: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+    "Anaerobic respiration releases less energy; yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+    "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+    "Compare respiration with photosynthesis: respiration occurs in living cells day and night; photosynthesis requires light and chlorophyll.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Respiration",
+      "Cellular chemical release of energy from food."
+    ],
+    [
+      "Aerobic",
+      "Involving oxygen."
+    ],
+    [
+      "Anaerobic",
+      "Without oxygen."
+    ]
+  ],
+  "glossary": [
+    [
+      "Respiration",
+      "Cellular chemical release of energy from food."
+    ],
+    [
+      "Aerobic",
+      "Involving oxygen."
+    ],
+    [
+      "Anaerobic",
+      "Without oxygen."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water."
+      ],
+      "answer": 3,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Anaerobic respiration releases less energy;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid."
+      ],
+      "answer": 3,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Compare respiration with photosynthesis: respiration occurs in living cells day and night;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Compare respiration with photosynthesis: respiration occurs in living cells day and night; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "photosynthesis requires light and chlorophyll."
+      ],
+      "answer": 3,
+      "explanation": "photosynthesis requires light and chlorophyll. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water."
+      ],
+      "answer": 3,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which definition matches the term being tested? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "Anaerobic respiration releases less energy;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Respiration — Yeast fermenting sugar dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Compare respiration with photosynthesis: respiration occurs in living cells day and night;"
+      ],
+      "answer": 3,
+      "explanation": "Compare respiration with photosynthesis: respiration occurs in living cells day and night; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "photosynthesis requires light and chlorophyll.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "photosynthesis requires light and chlorophyll. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water."
+      ],
+      "answer": 3,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "Anaerobic respiration releases less energy;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Compare respiration with photosynthesis: respiration occurs in living cells day and night;"
+      ],
+      "answer": 3,
+      "explanation": "Compare respiration with photosynthesis: respiration occurs in living cells day and night; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which definition matches the term being tested? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "photosynthesis requires light and chlorophyll.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "photosynthesis requires light and chlorophyll. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Respiration — A runner breathing faster during a race.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Anaerobic respiration releases less energy;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves."
+      ],
+      "answer": 3,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "Compare respiration with photosynthesis: respiration occurs in living cells day and night;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Compare respiration with photosynthesis: respiration occurs in living cells day and night; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "photosynthesis requires light and chlorophyll.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "photosynthesis requires light and chlorophyll. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water."
+      ],
+      "answer": 3,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Anaerobic respiration releases less energy;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which definition matches the term being tested? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves."
+      ],
+      "answer": 3,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Compare respiration with photosynthesis: respiration occurs in living cells day and night;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Compare respiration with photosynthesis: respiration occurs in living cells day and night; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Respiration — Gas exchange in a leaf through stomata.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "photosynthesis requires light and chlorophyll.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "photosynthesis requires light and chlorophyll. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Anaerobic respiration releases less energy;"
+      ],
+      "answer": 3,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves."
+      ],
+      "answer": 3,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "Compare respiration with photosynthesis: respiration occurs in living cells day and night;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Compare respiration with photosynthesis: respiration occurs in living cells day and night; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "photosynthesis requires light and chlorophyll."
+      ],
+      "answer": 3,
+      "explanation": "photosynthesis requires light and chlorophyll. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water."
+      ],
+      "answer": 3,
+      "explanation": "Aerobic respiration uses oxygen and releases more energy: glucose + oxygen → carbon dioxide + water. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which definition matches the term being tested? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "Anaerobic respiration releases less energy;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Anaerobic respiration releases less energy; This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid."
+      ],
+      "answer": 3,
+      "explanation": "yeast forms ethanol and carbon dioxide, while muscles may form lactic acid. This is the syllabus point being tested in Respiration."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Respiration — when interpreting a JAMB practical or diagram for Respiration.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves."
+      ],
+      "answer": 3,
+      "explanation": "Gas exchange occurs across thin, moist surfaces: alveoli in mammals and stomata in leaves. This is the syllabus point being tested in Respiration."
+    }
+  ]
+}

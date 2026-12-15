@@ -1,0 +1,532 @@
+{
+  "id": "B16",
+  "subject": "Biology",
+  "title": "Local Nigerian Biomes",
+  "definition": "Nigerian biomes are large ecological regions characterised by climate, dominant vegetation and associated animal communities.",
+  "simple": "Nigeria has regions with different climates, plants and animals.",
+  "formal": "Nigerian biomes are large ecological regions characterised by climate, dominant vegetation and associated animal communities.",
+  "focus": [
+    "Southern rainforest has high rainfall and dense layered vegetation; Guinea savanna has grasses with scattered trees.",
+    "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+    "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+    "Relate latitude, rainfall and dry-season length to plant structure and animal distribution."
+  ],
+  "points": [
+    "Southern rainforest has high rainfall and dense layered vegetation; Guinea savanna has grasses with scattered trees.",
+    "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+    "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+    "Relate latitude, rainfall and dry-season length to plant structure and animal distribution."
+  ],
+  "steps": [
+    "Southern rainforest has high rainfall and dense layered vegetation; Guinea savanna has grasses with scattered trees.",
+    "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+    "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+    "Relate latitude, rainfall and dry-season length to plant structure and animal distribution."
+  ],
+  "local": "Oil-palm rainforest in southern Nigeria; Guinea savanna around the Middle Belt; Sahel vegetation near the Lake Chad basin.",
+  "examples": [
+    {
+      "title": "Local Nigerian Biomes: recognise the concept",
+      "realLife": "Oil-palm rainforest in southern Nigeria",
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; Guinea savanna has grasses with scattered trees.",
+      "question": "Using oil-palm rainforest in southern nigeria, explain one syllabus point from Local Nigerian Biomes.",
+      "answer": "Southern rainforest has high rainfall and dense layered vegetation; Guinea savanna has grasses with scattered trees."
+    },
+    {
+      "title": "Local Nigerian Biomes: apply the principle",
+      "realLife": "Guinea savanna around the Middle Belt",
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+      "question": "Using guinea savanna around the middle belt, explain one syllabus point from Local Nigerian Biomes.",
+      "answer": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants."
+    },
+    {
+      "title": "Local Nigerian Biomes: JAMB practice",
+      "realLife": "Sahel vegetation near the Lake Chad basin",
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+      "question": "Using sahel vegetation near the lake chad basin, explain one syllabus point from Local Nigerian Biomes.",
+      "answer": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "rainfall gradient south → north generally decreases; vegetation changes accordingly",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Southern rainforest has high rainfall and dense layered vegetation; Guinea savanna has grasses with scattered trees.",
+    "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+    "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+    "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Biome",
+      "Large region defined by climate and characteristic communities."
+    ],
+    [
+      "Savanna",
+      "Tropical grassland with scattered trees."
+    ],
+    [
+      "Mangrove swamp",
+      "Tidal coastal wetland with salt-tolerant trees."
+    ]
+  ],
+  "glossary": [
+    [
+      "Biome",
+      "Large region defined by climate and characteristic communities."
+    ],
+    [
+      "Savanna",
+      "Tropical grassland with scattered trees."
+    ],
+    [
+      "Mangrove swamp",
+      "Tidal coastal wetland with salt-tolerant trees."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Southern rainforest has high rainfall and dense layered vegetation;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Guinea savanna has grasses with scattered trees.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Southern rainforest has high rainfall and dense layered vegetation;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Guinea savanna has grasses with scattered trees."
+      ],
+      "answer": 3,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns."
+      ],
+      "answer": 3,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Local Nigerian Biomes — Oil-palm rainforest in southern Nigeria.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Southern rainforest has high rainfall and dense layered vegetation;"
+      ],
+      "answer": 3,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "Guinea savanna has grasses with scattered trees.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Southern rainforest has high rainfall and dense layered vegetation;"
+      ],
+      "answer": 3,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Guinea savanna has grasses with scattered trees.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Local Nigerian Biomes — Guinea savanna around the Middle Belt.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution."
+      ],
+      "answer": 3,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Southern rainforest has high rainfall and dense layered vegetation;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Guinea savanna has grasses with scattered trees.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns."
+      ],
+      "answer": 3,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Southern rainforest has high rainfall and dense layered vegetation;"
+      ],
+      "answer": 3,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "Guinea savanna has grasses with scattered trees.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Local Nigerian Biomes — Sahel vegetation near the Lake Chad basin.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Southern rainforest has high rainfall and dense layered vegetation;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Guinea savanna has grasses with scattered trees.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants."
+      ],
+      "answer": 3,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Southern rainforest has high rainfall and dense layered vegetation;"
+      ],
+      "answer": 3,
+      "explanation": "Southern rainforest has high rainfall and dense layered vegetation; This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "Guinea savanna has grasses with scattered trees.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Guinea savanna has grasses with scattered trees. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Sudan and Sahel savannas become progressively drier northward, with shorter grasses and drought-tolerant plants. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Freshwater wetlands, mangroves and coastal ecosystems have distinct salinity, flooding and vegetation patterns. This is the syllabus point being tested in Local Nigerian Biomes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Local Nigerian Biomes — when interpreting a JAMB practical or diagram for Local Nigerian Biomes.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Relate latitude, rainfall and dry-season length to plant structure and animal distribution.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Relate latitude, rainfall and dry-season length to plant structure and animal distribution. This is the syllabus point being tested in Local Nigerian Biomes."
+    }
+  ]
+}

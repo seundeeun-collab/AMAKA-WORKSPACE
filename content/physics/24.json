@@ -1,0 +1,532 @@
+{
+  "id": "P24",
+  "subject": "Physics",
+  "title": "Reflection of Light",
+  "definition": "Reflection is the return of light into the original medium after it strikes a surface.",
+  "simple": "Reflection happens when light bounces off a surface.",
+  "formal": "Reflection is the return of light into the original medium after it strikes a surface.",
+  "focus": [
+    "The angle of incidence equals the angle of reflection, measured from the normal.",
+    "Incident ray, reflected ray and normal lie in one plane.",
+    "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+    "Concave and convex mirrors form different images; ray diagrams locate images and show their nature."
+  ],
+  "points": [
+    "The angle of incidence equals the angle of reflection, measured from the normal.",
+    "Incident ray, reflected ray and normal lie in one plane.",
+    "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+    "Concave and convex mirrors form different images; ray diagrams locate images and show their nature."
+  ],
+  "steps": [
+    "The angle of incidence equals the angle of reflection, measured from the normal.",
+    "Incident ray, reflected ray and normal lie in one plane.",
+    "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+    "Concave and convex mirrors form different images; ray diagrams locate images and show their nature."
+  ],
+  "local": "Seeing your face in a bathroom mirror; A convex mirror at a shop corner; A concave mirror used by a barber.",
+  "examples": [
+    {
+      "title": "Reflection of Light: recognise the concept",
+      "realLife": "Seeing your face in a bathroom mirror",
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal.",
+      "question": "Using seeing your face in a bathroom mirror, explain one syllabus point from Reflection of Light.",
+      "answer": "The angle of incidence equals the angle of reflection, measured from the normal."
+    },
+    {
+      "title": "Reflection of Light: apply the principle",
+      "realLife": "A convex mirror at a shop corner",
+      "explanation": "Incident ray, reflected ray and normal lie in one plane.",
+      "question": "Using a convex mirror at a shop corner, explain one syllabus point from Reflection of Light.",
+      "answer": "Incident ray, reflected ray and normal lie in one plane."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A concave mirror used by a barber",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A ray strikes a plane mirror at 35° to the normal. Find the angle of reflection.",
+      "answer": "By the law of reflection, r=i=35°."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "i = r  |  plane mirror: image distance = object distance",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "The angle of incidence equals the angle of reflection, measured from the normal.",
+    "Incident ray, reflected ray and normal lie in one plane.",
+    "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+    "Concave and convex mirrors form different images; ray diagrams locate images and show their nature.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Normal",
+      "Line perpendicular to a surface at the point of incidence."
+    ],
+    [
+      "Virtual image",
+      "Image rays appear to come from but do not meet at the image."
+    ],
+    [
+      "Lateral inversion",
+      "Left-right reversal in a plane mirror."
+    ]
+  ],
+  "glossary": [
+    [
+      "Normal",
+      "Line perpendicular to a surface at the point of incidence."
+    ],
+    [
+      "Virtual image",
+      "Image rays appear to come from but do not meet at the image."
+    ],
+    [
+      "Lateral inversion",
+      "Left-right reversal in a plane mirror."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The angle of incidence equals the angle of reflection, measured from the normal.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "Incident ray, reflected ray and normal lie in one plane.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Concave and convex mirrors form different images;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "ray diagrams locate images and show their nature."
+      ],
+      "answer": 3,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "The angle of incidence equals the angle of reflection, measured from the normal.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Incident ray, reflected ray and normal lie in one plane.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "A scalar always has a direction.",
+        "Concave and convex mirrors form different images;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reflection of Light — Seeing your face in a bathroom mirror.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "ray diagrams locate images and show their nature."
+      ],
+      "answer": 3,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "The angle of incidence equals the angle of reflection, measured from the normal.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Incident ray, reflected ray and normal lie in one plane.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "Concave and convex mirrors form different images;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "ray diagrams locate images and show their nature.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The angle of incidence equals the angle of reflection, measured from the normal.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "A scalar always has a direction.",
+        "Incident ray, reflected ray and normal lie in one plane.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "Concave and convex mirrors form different images;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reflection of Light — A convex mirror at a shop corner.",
+      "options": [
+        "A scalar always has a direction.",
+        "ray diagrams locate images and show their nature.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "The angle of incidence equals the angle of reflection, measured from the normal."
+      ],
+      "answer": 3,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Incident ray, reflected ray and normal lie in one plane."
+      ],
+      "answer": 3,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Concave and convex mirrors form different images;"
+      ],
+      "answer": 3,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "A scalar always has a direction.",
+        "ray diagrams locate images and show their nature.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "A scalar always has a direction.",
+        "The angle of incidence equals the angle of reflection, measured from the normal.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Incident ray, reflected ray and normal lie in one plane."
+      ],
+      "answer": 3,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "Concave and convex mirrors form different images;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Reflection of Light — A concave mirror used by a barber.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "ray diagrams locate images and show their nature."
+      ],
+      "answer": 3,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "The angle of incidence equals the angle of reflection, measured from the normal."
+      ],
+      "answer": 3,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Incident ray, reflected ray and normal lie in one plane.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Concave and convex mirrors form different images;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "ray diagrams locate images and show their nature.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "ray diagrams locate images and show their nature. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "The angle of incidence equals the angle of reflection, measured from the normal.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "The angle of incidence equals the angle of reflection, measured from the normal. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Incident ray, reflected ray and normal lie in one plane.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Incident ray, reflected ray and normal lie in one plane. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which definition matches the term being tested? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror."
+      ],
+      "answer": 3,
+      "explanation": "Plane mirrors form virtual, upright, laterally inverted images equal in size and equally distant behind the mirror. This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Reflection of Light — when interpreting a JAMB practical or diagram for Reflection of Light.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Concave and convex mirrors form different images;"
+      ],
+      "answer": 3,
+      "explanation": "Concave and convex mirrors form different images; This is the syllabus point being tested in Reflection of Light."
+    },
+    {
+      "question": "A ray strikes a plane mirror at 35° to the normal. Find the angle of reflection.",
+      "options": [
+        "35°",
+        "70°",
+        "17.5°",
+        "36°"
+      ],
+      "answer": 0,
+      "explanation": "By the law of reflection, r=i=35°."
+    }
+  ]
+}

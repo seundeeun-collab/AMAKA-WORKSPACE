@@ -1,0 +1,532 @@
+{
+  "id": "P3",
+  "subject": "Physics",
+  "title": "Motion",
+  "definition": "Motion is a change in position with time relative to a chosen reference point. JAMB tests distance and displacement, speed and velocity, acceleration, graphs, and uniformly accelerated motion.",
+  "simple": "Motion means an object changes position as time passes.",
+  "formal": "Motion is a change in position with time relative to a chosen reference point. JAMB tests distance and displacement, speed and velocity, acceleration, graphs, and uniformly accelerated motion.",
+  "focus": [
+    "Speed = distance/time; velocity = displacement/time and includes direction. Acceleration is change in velocity per unit time.",
+    "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+    "On a displacement–time graph, gradient is velocity; on a velocity–time graph, gradient is acceleration and area is displacement.",
+    "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; identify the reference frame and sign convention."
+  ],
+  "points": [
+    "Speed = distance/time; velocity = displacement/time and includes direction. Acceleration is change in velocity per unit time.",
+    "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+    "On a displacement–time graph, gradient is velocity; on a velocity–time graph, gradient is acceleration and area is displacement.",
+    "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; identify the reference frame and sign convention."
+  ],
+  "steps": [
+    "Speed = distance/time; velocity = displacement/time and includes direction. Acceleration is change in velocity per unit time.",
+    "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+    "On a displacement–time graph, gradient is velocity; on a velocity–time graph, gradient is acceleration and area is displacement.",
+    "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; identify the reference frame and sign convention."
+  ],
+  "local": "A keke accelerates away from a bus stop; A ball dropped from a balcony falls under gravity; Reading a speed-time graph for a Lagos bus.",
+  "examples": [
+    {
+      "title": "Motion: recognise the concept",
+      "realLife": "A keke accelerates away from a bus stop",
+      "explanation": "Speed = distance/time; velocity = displacement/time and includes direction. Acceleration is change in velocity per unit time.",
+      "question": "Using a keke accelerates away from a bus stop, explain one syllabus point from Motion.",
+      "answer": "Speed = distance/time; velocity = displacement/time and includes direction. Acceleration is change in velocity per unit time."
+    },
+    {
+      "title": "Motion: apply the principle",
+      "realLife": "A ball dropped from a balcony falls under gravity",
+      "explanation": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+      "question": "Using a ball dropped from a balcony falls under gravity, explain one syllabus point from Motion.",
+      "answer": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Reading a speed-time graph for a Lagos bus",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A car speeds up uniformly from 5 m s⁻¹ to 25 m s⁻¹ in 4 s. Find acceleration and distance travelled.",
+      "answer": "a = (25−5)/4 = 5 m s⁻²; s = ½(5+25)×4 = 60 m."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "v = u + at  |  s = ut + ½at²  |  v² = u² + 2as",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Speed = distance/time; velocity = displacement/time and includes direction. Acceleration is change in velocity per unit time.",
+    "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+    "On a displacement–time graph, gradient is velocity; on a velocity–time graph, gradient is acceleration and area is displacement.",
+    "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; identify the reference frame and sign convention.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Displacement",
+      "Directed change in position."
+    ],
+    [
+      "Acceleration",
+      "Rate of change of velocity."
+    ],
+    [
+      "Uniform motion",
+      "Motion with constant velocity."
+    ]
+  ],
+  "glossary": [
+    [
+      "Displacement",
+      "Directed change in position."
+    ],
+    [
+      "Acceleration",
+      "Rate of change of velocity."
+    ],
+    [
+      "Uniform motion",
+      "Motion with constant velocity."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Speed = distance/time;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Speed = distance/time; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "A scalar always has a direction.",
+        "velocity = displacement/time and includes direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "velocity = displacement/time and includes direction. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Acceleration is change in velocity per unit time.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Acceleration is change in velocity per unit time. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "On a displacement–time graph, gradient is velocity;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "On a displacement–time graph, gradient is velocity; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "on a velocity–time graph, gradient is acceleration and area is displacement.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "on a velocity–time graph, gradient is acceleration and area is displacement. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "identify the reference frame and sign convention.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "identify the reference frame and sign convention. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Speed = distance/time;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Speed = distance/time; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Motion — A keke accelerates away from a bus stop.",
+      "options": [
+        "A scalar always has a direction.",
+        "velocity = displacement/time and includes direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "velocity = displacement/time and includes direction. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Acceleration is change in velocity per unit time."
+      ],
+      "answer": 3,
+      "explanation": "Acceleration is change in velocity per unit time. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t."
+      ],
+      "answer": 3,
+      "explanation": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "On a displacement–time graph, gradient is velocity;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "On a displacement–time graph, gradient is velocity; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "on a velocity–time graph, gradient is acceleration and area is displacement.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "on a velocity–time graph, gradient is acceleration and area is displacement. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "identify the reference frame and sign convention.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "identify the reference frame and sign convention. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Speed = distance/time;"
+      ],
+      "answer": 3,
+      "explanation": "Speed = distance/time; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "velocity = displacement/time and includes direction."
+      ],
+      "answer": 3,
+      "explanation": "velocity = displacement/time and includes direction. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Acceleration is change in velocity per unit time.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Acceleration is change in velocity per unit time. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Motion — A ball dropped from a balcony falls under gravity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "On a displacement–time graph, gradient is velocity;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "On a displacement–time graph, gradient is velocity; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "on a velocity–time graph, gradient is acceleration and area is displacement.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "on a velocity–time graph, gradient is acceleration and area is displacement. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "A scalar always has a direction.",
+        "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "identify the reference frame and sign convention.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "identify the reference frame and sign convention. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "Speed = distance/time;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Speed = distance/time; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "velocity = displacement/time and includes direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "velocity = displacement/time and includes direction. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "A scalar always has a direction.",
+        "Acceleration is change in velocity per unit time.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Acceleration is change in velocity per unit time. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "A scalar always has a direction.",
+        "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "On a displacement–time graph, gradient is velocity;"
+      ],
+      "answer": 3,
+      "explanation": "On a displacement–time graph, gradient is velocity; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Motion — Reading a speed-time graph for a Lagos bus.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "on a velocity–time graph, gradient is acceleration and area is displacement."
+      ],
+      "answer": 3,
+      "explanation": "on a velocity–time graph, gradient is acceleration and area is displacement. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "identify the reference frame and sign convention."
+      ],
+      "answer": 3,
+      "explanation": "identify the reference frame and sign convention. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Speed = distance/time;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Speed = distance/time; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "velocity = displacement/time and includes direction.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "velocity = displacement/time and includes direction. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Acceleration is change in velocity per unit time.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Acceleration is change in velocity per unit time. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For constant acceleration, use v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u+v)t. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "On a displacement–time graph, gradient is velocity;"
+      ],
+      "answer": 3,
+      "explanation": "On a displacement–time graph, gradient is velocity; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "on a velocity–time graph, gradient is acceleration and area is displacement.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "on a velocity–time graph, gradient is acceleration and area is displacement. This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Motion — when interpreting a JAMB practical or diagram for Motion.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Convert km h⁻¹ to m s⁻¹ by dividing by 3.6; This is the syllabus point being tested in Motion."
+    },
+    {
+      "question": "A car speeds up uniformly from 5 m s⁻¹ to 25 m s⁻¹ in 4 s. Find acceleration and distance travelled.",
+      "options": [
+        "a = 5 m s⁻²; s = 60 m",
+        "a = 5 m s⁻²; s = 100 m",
+        "a = 4 m s⁻²; s = 60 m",
+        "a = 6 m s⁻²; s = 50 m"
+      ],
+      "answer": 0,
+      "explanation": "a = (25−5)/4 = 5 m s⁻²; s = ½(5+25)×4 = 60 m."
+    }
+  ]
+}

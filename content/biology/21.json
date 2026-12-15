@@ -1,0 +1,532 @@
+{
+  "id": "B21",
+  "subject": "Biology",
+  "title": "Heredity",
+  "definition": "Heredity is the transmission of genetic information from parents to offspring through genes carried on chromosomes.",
+  "simple": "Heredity passes genetic information from parents to offspring.",
+  "formal": "Heredity is the transmission of genetic information from parents to offspring through genes carried on chromosomes.",
+  "focus": [
+    "Alleles are alternative forms of a gene; homozygous individuals have identical alleles, heterozygous individuals differ.",
+    "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+    "Dominant alleles are expressed in heterozygotes; recessive traits require appropriate allele combinations.",
+    "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; distinguish genotype from phenotype."
+  ],
+  "points": [
+    "Alleles are alternative forms of a gene; homozygous individuals have identical alleles, heterozygous individuals differ.",
+    "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+    "Dominant alleles are expressed in heterozygotes; recessive traits require appropriate allele combinations.",
+    "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; distinguish genotype from phenotype."
+  ],
+  "steps": [
+    "Alleles are alternative forms of a gene; homozygous individuals have identical alleles, heterozygous individuals differ.",
+    "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+    "Dominant alleles are expressed in heterozygotes; recessive traits require appropriate allele combinations.",
+    "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; distinguish genotype from phenotype."
+  ],
+  "local": "Predicting offspring from two heterozygous parents; Inheritance of sickle-cell allele; A blood-group compatibility discussion.",
+  "examples": [
+    {
+      "title": "Heredity: recognise the concept",
+      "realLife": "Predicting offspring from two heterozygous parents",
+      "explanation": "Alleles are alternative forms of a gene; homozygous individuals have identical alleles, heterozygous individuals differ.",
+      "question": "Using predicting offspring from two heterozygous parents, explain one syllabus point from Heredity.",
+      "answer": "Alleles are alternative forms of a gene; homozygous individuals have identical alleles, heterozygous individuals differ."
+    },
+    {
+      "title": "Heredity: apply the principle",
+      "realLife": "Inheritance of sickle-cell allele",
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+      "question": "Using inheritance of sickle-cell allele, explain one syllabus point from Heredity.",
+      "answer": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A blood-group compatibility discussion",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "In a cross Aa × Aa, what fraction of offspring is expected to be aa?",
+      "answer": "Punnett outcomes AA, Aa, Aa, aa; probability aa = 1/4."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "monohybrid Aa × Aa → genotype 1 AA : 2 Aa : 1 aa",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Alleles are alternative forms of a gene; homozygous individuals have identical alleles, heterozygous individuals differ.",
+    "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+    "Dominant alleles are expressed in heterozygotes; recessive traits require appropriate allele combinations.",
+    "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; distinguish genotype from phenotype.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Gene",
+      "DNA unit influencing an inherited characteristic."
+    ],
+    [
+      "Allele",
+      "Alternative form of a gene."
+    ],
+    [
+      "Heterozygous",
+      "Having two different alleles at a locus."
+    ]
+  ],
+  "glossary": [
+    [
+      "Gene",
+      "DNA unit influencing an inherited characteristic."
+    ],
+    [
+      "Allele",
+      "Alternative form of a gene."
+    ],
+    [
+      "Heterozygous",
+      "Having two different alleles at a locus."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Alleles are alternative forms of a gene;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Alleles are alternative forms of a gene; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "homozygous individuals have identical alleles, heterozygous individuals differ."
+      ],
+      "answer": 3,
+      "explanation": "homozygous individuals have identical alleles, heterozygous individuals differ. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "Dominant alleles are expressed in heterozygotes;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Dominant alleles are expressed in heterozygotes; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "recessive traits require appropriate allele combinations.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "recessive traits require appropriate allele combinations. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "distinguish genotype from phenotype.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "distinguish genotype from phenotype. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which definition matches the term being tested? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Alleles are alternative forms of a gene;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Alleles are alternative forms of a gene; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "homozygous individuals have identical alleles, heterozygous individuals differ."
+      ],
+      "answer": 3,
+      "explanation": "homozygous individuals have identical alleles, heterozygous individuals differ. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Heredity — Predicting offspring from two heterozygous parents.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses."
+      ],
+      "answer": 3,
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Dominant alleles are expressed in heterozygotes;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Dominant alleles are expressed in heterozygotes; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "recessive traits require appropriate allele combinations.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "recessive traits require appropriate allele combinations. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish genotype from phenotype.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "distinguish genotype from phenotype. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Alleles are alternative forms of a gene;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Alleles are alternative forms of a gene; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "homozygous individuals have identical alleles, heterozygous individuals differ."
+      ],
+      "answer": 3,
+      "explanation": "homozygous individuals have identical alleles, heterozygous individuals differ. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which definition matches the term being tested? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Dominant alleles are expressed in heterozygotes;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Dominant alleles are expressed in heterozygotes; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "recessive traits require appropriate allele combinations.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "recessive traits require appropriate allele combinations. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Heredity — Inheritance of sickle-cell allele.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "distinguish genotype from phenotype.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "distinguish genotype from phenotype. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Alleles are alternative forms of a gene;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Alleles are alternative forms of a gene; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "homozygous individuals have identical alleles, heterozygous individuals differ.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "homozygous individuals have identical alleles, heterozygous individuals differ. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses."
+      ],
+      "answer": 3,
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Dominant alleles are expressed in heterozygotes;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Dominant alleles are expressed in heterozygotes; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "recessive traits require appropriate allele combinations.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "recessive traits require appropriate allele combinations. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which definition matches the term being tested? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish genotype from phenotype.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "distinguish genotype from phenotype. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Alleles are alternative forms of a gene;"
+      ],
+      "answer": 3,
+      "explanation": "Alleles are alternative forms of a gene; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Heredity — A blood-group compatibility discussion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "homozygous individuals have identical alleles, heterozygous individuals differ."
+      ],
+      "answer": 3,
+      "explanation": "homozygous individuals have identical alleles, heterozygous individuals differ. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Dominant alleles are expressed in heterozygotes;"
+      ],
+      "answer": 3,
+      "explanation": "Dominant alleles are expressed in heterozygotes; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "recessive traits require appropriate allele combinations."
+      ],
+      "answer": 3,
+      "explanation": "recessive traits require appropriate allele combinations. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Sex-linked inheritance, blood groups, sickle-cell genotype and Rhesus factor are syllabus applications; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "distinguish genotype from phenotype.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "distinguish genotype from phenotype. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Alleles are alternative forms of a gene;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Alleles are alternative forms of a gene; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "homozygous individuals have identical alleles, heterozygous individuals differ.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "homozygous individuals have identical alleles, heterozygous individuals differ. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which definition matches the term being tested? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Use Punnett squares to predict genotype and phenotype ratios for monohybrid crosses. This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Heredity — when interpreting a JAMB practical or diagram for Heredity.",
+      "options": [
+        "Dominant alleles are expressed in heterozygotes;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Dominant alleles are expressed in heterozygotes; This is the syllabus point being tested in Heredity."
+    },
+    {
+      "question": "In a cross Aa × Aa, what fraction of offspring is expected to be aa?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Punnett outcomes AA, Aa, Aa, aa; probability aa = 1/4."
+    }
+  ]
+}

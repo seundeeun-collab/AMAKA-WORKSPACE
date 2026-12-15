@@ -1,0 +1,532 @@
+{
+  "id": "B15",
+  "subject": "Biology",
+  "title": "Natural Habitats",
+  "definition": "A natural habitat is the place and environmental setting where an organism lives and obtains resources.",
+  "simple": "A habitat is the natural place where an organism lives.",
+  "formal": "A natural habitat is the place and environmental setting where an organism lives and obtains resources.",
+  "focus": [
+    "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; terrestrial habitats include forest, grassland and desert.",
+    "Arboreal organisms live on trees; burrowing organisms occupy soil or underground spaces.",
+    "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+    "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions."
+  ],
+  "points": [
+    "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; terrestrial habitats include forest, grassland and desert.",
+    "Arboreal organisms live on trees; burrowing organisms occupy soil or underground spaces.",
+    "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+    "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions."
+  ],
+  "steps": [
+    "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; terrestrial habitats include forest, grassland and desert.",
+    "Arboreal organisms live on trees; burrowing organisms occupy soil or underground spaces.",
+    "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+    "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions."
+  ],
+  "local": "Mangrove roots sheltering juvenile fish in the Niger Delta; Frogs living around a freshwater pond; Termites occupying soil mounds in savanna.",
+  "examples": [
+    {
+      "title": "Natural Habitats: recognise the concept",
+      "realLife": "Mangrove roots sheltering juvenile fish in the Niger Delta",
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; terrestrial habitats include forest, grassland and desert.",
+      "question": "Using mangrove roots sheltering juvenile fish in the niger delta, explain one syllabus point from Natural Habitats.",
+      "answer": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; terrestrial habitats include forest, grassland and desert."
+    },
+    {
+      "title": "Natural Habitats: apply the principle",
+      "realLife": "Frogs living around a freshwater pond",
+      "explanation": "Arboreal organisms live on trees; burrowing organisms occupy soil or underground spaces.",
+      "question": "Using frogs living around a freshwater pond, explain one syllabus point from Natural Habitats.",
+      "answer": "Arboreal organisms live on trees; burrowing organisms occupy soil or underground spaces."
+    },
+    {
+      "title": "Natural Habitats: JAMB practice",
+      "realLife": "Termites occupying soil mounds in savanna",
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+      "question": "Using termites occupying soil mounds in savanna, explain one syllabus point from Natural Habitats.",
+      "answer": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "habitat resources + conditions → niches occupied by organisms",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; terrestrial habitats include forest, grassland and desert.",
+    "Arboreal organisms live on trees; burrowing organisms occupy soil or underground spaces.",
+    "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+    "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Habitat",
+      "Place where an organism lives."
+    ],
+    [
+      "Niche",
+      "Role and resource use of an organism."
+    ],
+    [
+      "Mangrove",
+      "Salt-tolerant tree community in tidal coasts."
+    ]
+  ],
+  "glossary": [
+    [
+      "Habitat",
+      "Place where an organism lives."
+    ],
+    [
+      "Niche",
+      "Role and resource use of an organism."
+    ],
+    [
+      "Mangrove",
+      "Salt-tolerant tree community in tidal coasts."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "terrestrial habitats include forest, grassland and desert.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Arboreal organisms live on trees;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "burrowing organisms occupy soil or underground spaces.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions."
+      ],
+      "answer": 3,
+      "explanation": "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;"
+      ],
+      "answer": 3,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which definition matches the term being tested? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "terrestrial habitats include forest, grassland and desert.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Arboreal organisms live on trees;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Natural Habitats — Mangrove roots sheltering juvenile fish in the Niger Delta.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "burrowing organisms occupy soil or underground spaces.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen."
+      ],
+      "answer": 3,
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "terrestrial habitats include forest, grassland and desert.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Arboreal organisms live on trees;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "burrowing organisms occupy soil or underground spaces.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen."
+      ],
+      "answer": 3,
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which definition matches the term being tested? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Natural Habitats — Frogs living around a freshwater pond.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "terrestrial habitats include forest, grassland and desert."
+      ],
+      "answer": 3,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Arboreal organisms live on trees;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "burrowing organisms occupy soil or underground spaces.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen."
+      ],
+      "answer": 3,
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "terrestrial habitats include forest, grassland and desert."
+      ],
+      "answer": 3,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Arboreal organisms live on trees;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which definition matches the term being tested? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "burrowing organisms occupy soil or underground spaces.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen."
+      ],
+      "answer": 3,
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Natural Habitats — Termites occupying soil mounds in savanna.",
+      "options": [
+        "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "terrestrial habitats include forest, grassland and desert."
+      ],
+      "answer": 3,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Arboreal organisms live on trees;"
+      ],
+      "answer": 3,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "burrowing organisms occupy soil or underground spaces.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Match organisms to habitat conditions and adaptations, including water availability, salinity, light and oxygen. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Habitats provide food, water, shelter, breeding sites and suitable abiotic conditions. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps;"
+      ],
+      "answer": 3,
+      "explanation": "Aquatic habitats include ponds, streams, lakes, seashores and mangrove swamps; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which definition matches the term being tested? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "terrestrial habitats include forest, grassland and desert."
+      ],
+      "answer": 3,
+      "explanation": "terrestrial habitats include forest, grassland and desert. This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Arboreal organisms live on trees;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Arboreal organisms live on trees; This is the syllabus point being tested in Natural Habitats."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Natural Habitats — when interpreting a JAMB practical or diagram for Natural Habitats.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "burrowing organisms occupy soil or underground spaces.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "burrowing organisms occupy soil or underground spaces. This is the syllabus point being tested in Natural Habitats."
+    }
+  ]
+}

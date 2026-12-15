@@ -1,0 +1,532 @@
+{
+  "id": "B22",
+  "subject": "Biology",
+  "title": "Biotechnology",
+  "definition": "Biotechnology applies organisms, cells or biological molecules to make useful products or solve practical problems.",
+  "simple": "Biotechnology uses organisms or cells to make useful products.",
+  "formal": "Biotechnology applies organisms, cells or biological molecules to make useful products or solve practical problems.",
+  "focus": [
+    "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+    "Genetic engineering changes DNA deliberately; recombinant DNA can enable microbes to produce human insulin.",
+    "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+    "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology."
+  ],
+  "points": [
+    "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+    "Genetic engineering changes DNA deliberately; recombinant DNA can enable microbes to produce human insulin.",
+    "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+    "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology."
+  ],
+  "steps": [
+    "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+    "Genetic engineering changes DNA deliberately; recombinant DNA can enable microbes to produce human insulin.",
+    "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+    "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology."
+  ],
+  "local": "Yeast raising bread dough; Tissue-cultured disease-free banana seedlings; Bacteria producing human insulin.",
+  "examples": [
+    {
+      "title": "Biotechnology: recognise the concept",
+      "realLife": "Yeast raising bread dough",
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+      "question": "Using yeast raising bread dough, explain one syllabus point from Biotechnology.",
+      "answer": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production."
+    },
+    {
+      "title": "Biotechnology: apply the principle",
+      "realLife": "Tissue-cultured disease-free banana seedlings",
+      "explanation": "Genetic engineering changes DNA deliberately; recombinant DNA can enable microbes to produce human insulin.",
+      "question": "Using tissue-cultured disease-free banana seedlings, explain one syllabus point from Biotechnology.",
+      "answer": "Genetic engineering changes DNA deliberately; recombinant DNA can enable microbes to produce human insulin."
+    },
+    {
+      "title": "Biotechnology: JAMB practice",
+      "realLife": "Bacteria producing human insulin",
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+      "question": "Using bacteria producing human insulin, explain one syllabus point from Biotechnology.",
+      "answer": "Tissue culture rapidly propagates plants from small explants under sterile conditions."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "gene of interest + vector → host cell → product",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+    "Genetic engineering changes DNA deliberately; recombinant DNA can enable microbes to produce human insulin.",
+    "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+    "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Fermentation",
+      "Microbial conversion of substrates, often without oxygen."
+    ],
+    [
+      "Tissue culture",
+      "Growth of cells/tissues under controlled sterile conditions."
+    ],
+    [
+      "Recombinant DNA",
+      "DNA formed by joining sequences from different sources."
+    ]
+  ],
+  "glossary": [
+    [
+      "Fermentation",
+      "Microbial conversion of substrates, often without oxygen."
+    ],
+    [
+      "Tissue culture",
+      "Growth of cells/tissues under controlled sterile conditions."
+    ],
+    [
+      "Recombinant DNA",
+      "DNA formed by joining sequences from different sources."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Genetic engineering changes DNA deliberately;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "recombinant DNA can enable microbes to produce human insulin.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Genetic engineering changes DNA deliberately;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which definition matches the term being tested? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "recombinant DNA can enable microbes to produce human insulin."
+      ],
+      "answer": 3,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Biotechnology — Yeast raising bread dough.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology."
+      ],
+      "answer": 3,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Genetic engineering changes DNA deliberately;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "recombinant DNA can enable microbes to produce human insulin.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions."
+      ],
+      "answer": 3,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology."
+      ],
+      "answer": 3,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Genetic engineering changes DNA deliberately;"
+      ],
+      "answer": 3,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which definition matches the term being tested? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "recombinant DNA can enable microbes to produce human insulin.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Biotechnology — Tissue-cultured disease-free banana seedlings.",
+      "options": [
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Genetic engineering changes DNA deliberately;"
+      ],
+      "answer": 3,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "recombinant DNA can enable microbes to produce human insulin."
+      ],
+      "answer": 3,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Genetic engineering changes DNA deliberately;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which definition matches the term being tested? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "recombinant DNA can enable microbes to produce human insulin.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions."
+      ],
+      "answer": 3,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Biotechnology — Bacteria producing human insulin.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production."
+      ],
+      "answer": 3,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Genetic engineering changes DNA deliberately;"
+      ],
+      "answer": 3,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "recombinant DNA can enable microbes to produce human insulin.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Traditional biotechnology includes fermentation in bread, yoghurt and local food production."
+      ],
+      "answer": 3,
+      "explanation": "Traditional biotechnology includes fermentation in bread, yoghurt and local food production. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Genetic engineering changes DNA deliberately;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Genetic engineering changes DNA deliberately; This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which definition matches the term being tested? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "recombinant DNA can enable microbes to produce human insulin.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "recombinant DNA can enable microbes to produce human insulin. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Tissue culture rapidly propagates plants from small explants under sterile conditions.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Tissue culture rapidly propagates plants from small explants under sterile conditions. This is the syllabus point being tested in Biotechnology."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Biotechnology — when interpreting a JAMB practical or diagram for Biotechnology.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Evaluate benefits, limitations, safety, ethics and environmental effects of biotechnology. This is the syllabus point being tested in Biotechnology."
+    }
+  ]
+}

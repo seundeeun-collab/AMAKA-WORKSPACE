@@ -1,0 +1,532 @@
+{
+  "id": "P34",
+  "subject": "Physics",
+  "title": "Force on Current-Carrying Conductor",
+  "definition": "A current-carrying conductor in a magnetic field experiences a force when the current has a component perpendicular to the field.",
+  "simple": "A wire carrying current can feel a push in a magnetic field.",
+  "formal": "A current-carrying conductor in a magnetic field experiences a force when the current has a component perpendicular to the field.",
+  "focus": [
+    "For a straight conductor, F = BIL sin θ; maximum force occurs at 90° and zero force when parallel.",
+    "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+    "The motor effect converts electrical energy to mechanical motion.",
+    "Force increases with field strength, current and active conductor length."
+  ],
+  "points": [
+    "For a straight conductor, F = BIL sin θ; maximum force occurs at 90° and zero force when parallel.",
+    "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+    "The motor effect converts electrical energy to mechanical motion.",
+    "Force increases with field strength, current and active conductor length."
+  ],
+  "steps": [
+    "For a straight conductor, F = BIL sin θ; maximum force occurs at 90° and zero force when parallel.",
+    "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+    "The motor effect converts electrical energy to mechanical motion.",
+    "Force increases with field strength, current and active conductor length."
+  ],
+  "local": "An electric fan motor; A loudspeaker coil moving in a magnetic field; A current-carrying wire deflecting beside a magnet.",
+  "examples": [
+    {
+      "title": "Force on Current-Carrying Conductor: recognise the concept",
+      "realLife": "An electric fan motor",
+      "explanation": "For a straight conductor, F = BIL sin θ; maximum force occurs at 90° and zero force when parallel.",
+      "question": "Using an electric fan motor, explain one syllabus point from Force on Current-Carrying Conductor.",
+      "answer": "For a straight conductor, F = BIL sin θ; maximum force occurs at 90° and zero force when parallel."
+    },
+    {
+      "title": "Force on Current-Carrying Conductor: apply the principle",
+      "realLife": "A loudspeaker coil moving in a magnetic field",
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+      "question": "Using a loudspeaker coil moving in a magnetic field, explain one syllabus point from Force on Current-Carrying Conductor.",
+      "answer": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A current-carrying wire deflecting beside a magnet",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A 0.5 m wire carries 4 A perpendicular to a 0.2 T field. Find the force.",
+      "answer": "F=BIL=0.2×4×0.5=0.40 N."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "F = BIL sin θ  |  maximum: F = BIL",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "For a straight conductor, F = BIL sin θ; maximum force occurs at 90° and zero force when parallel.",
+    "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+    "The motor effect converts electrical energy to mechanical motion.",
+    "Force increases with field strength, current and active conductor length.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Motor effect",
+      "Force on a current-carrying conductor in a magnetic field."
+    ],
+    [
+      "Fleming’s left-hand rule",
+      "Rule for force direction in motor effect."
+    ],
+    [
+      "Tesla",
+      "SI unit of magnetic flux density."
+    ]
+  ],
+  "glossary": [
+    [
+      "Motor effect",
+      "Force on a current-carrying conductor in a magnetic field."
+    ],
+    [
+      "Fleming’s left-hand rule",
+      "Rule for force direction in motor effect."
+    ],
+    [
+      "Tesla",
+      "SI unit of magnetic flux density."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "For a straight conductor, F = BIL sin θ;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "maximum force occurs at 90° and zero force when parallel.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "The motor effect converts electrical energy to mechanical motion.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Force increases with field strength, current and active conductor length.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "For a straight conductor, F = BIL sin θ;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "maximum force occurs at 90° and zero force when parallel.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which definition matches the term being tested? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular."
+      ],
+      "answer": 3,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "A scalar always has a direction.",
+        "The motor effect converts electrical energy to mechanical motion.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Force on Current-Carrying Conductor — An electric fan motor.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Force increases with field strength, current and active conductor length.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For a straight conductor, F = BIL sin θ;"
+      ],
+      "answer": 3,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "maximum force occurs at 90° and zero force when parallel.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "The motor effect converts electrical energy to mechanical motion.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Force increases with field strength, current and active conductor length."
+      ],
+      "answer": 3,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "For a straight conductor, F = BIL sin θ;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "maximum force occurs at 90° and zero force when parallel.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which definition matches the term being tested? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular."
+      ],
+      "answer": 3,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The motor effect converts electrical energy to mechanical motion."
+      ],
+      "answer": 3,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Force on Current-Carrying Conductor — A loudspeaker coil moving in a magnetic field.",
+      "options": [
+        "Force increases with field strength, current and active conductor length.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "For a straight conductor, F = BIL sin θ;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "maximum force occurs at 90° and zero force when parallel."
+      ],
+      "answer": 3,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular."
+      ],
+      "answer": 3,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The motor effect converts electrical energy to mechanical motion."
+      ],
+      "answer": 3,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Force increases with field strength, current and active conductor length.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "For a straight conductor, F = BIL sin θ;"
+      ],
+      "answer": 3,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "maximum force occurs at 90° and zero force when parallel.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which definition matches the term being tested? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "The motor effect converts electrical energy to mechanical motion.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Force on Current-Carrying Conductor — A current-carrying wire deflecting beside a magnet.",
+      "options": [
+        "A scalar always has a direction.",
+        "Force increases with field strength, current and active conductor length.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "For a straight conductor, F = BIL sin θ;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "maximum force occurs at 90° and zero force when parallel."
+      ],
+      "answer": 3,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "The motor effect converts electrical energy to mechanical motion."
+      ],
+      "answer": 3,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "A scalar always has a direction.",
+        "Force increases with field strength, current and active conductor length.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Force increases with field strength, current and active conductor length. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "For a straight conductor, F = BIL sin θ;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "For a straight conductor, F = BIL sin θ; This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "maximum force occurs at 90° and zero force when parallel."
+      ],
+      "answer": 3,
+      "explanation": "maximum force occurs at 90° and zero force when parallel. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which definition matches the term being tested? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "The force direction is found with Fleming’s left-hand rule: field, conventional current and force are mutually perpendicular. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Force on Current-Carrying Conductor — when interpreting a JAMB practical or diagram for Force on Current-Carrying Conductor.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "The motor effect converts electrical energy to mechanical motion.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "The motor effect converts electrical energy to mechanical motion. This is the syllabus point being tested in Force on Current-Carrying Conductor."
+    },
+    {
+      "question": "A 0.5 m wire carries 4 A perpendicular to a 0.2 T field. Find the force.",
+      "options": [
+        "0.40 N",
+        "0.8 N",
+        "0.2 N",
+        "1.4 N"
+      ],
+      "answer": 0,
+      "explanation": "F=BIL=0.2×4×0.5=0.40 N."
+    }
+  ]
+}

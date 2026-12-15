@@ -1,0 +1,532 @@
+{
+  "id": "P10",
+  "subject": "Physics",
+  "title": "Pressure",
+  "definition": "Pressure is the normal force acting per unit area. In a fluid at rest, pressure increases with depth.",
+  "simple": "Pressure tells how much force acts on each area.",
+  "formal": "Pressure is the normal force acting per unit area. In a fluid at rest, pressure increases with depth.",
+  "focus": [
+    "P = F/A; the SI unit is pascal (Pa), equivalent to N m⁻².",
+    "For a liquid of density ρ at depth h, gauge pressure p = ρgh; include atmospheric pressure only when absolute pressure is required.",
+    "A smaller contact area gives greater pressure for the same force. Hydraulic devices transmit pressure through an enclosed liquid.",
+    "Pressure at the same depth in the same connected liquid is equal, regardless of container shape."
+  ],
+  "points": [
+    "P = F/A; the SI unit is pascal (Pa), equivalent to N m⁻².",
+    "For a liquid of density ρ at depth h, gauge pressure p = ρgh; include atmospheric pressure only when absolute pressure is required.",
+    "A smaller contact area gives greater pressure for the same force. Hydraulic devices transmit pressure through an enclosed liquid.",
+    "Pressure at the same depth in the same connected liquid is equal, regardless of container shape."
+  ],
+  "steps": [
+    "P = F/A; the SI unit is pascal (Pa), equivalent to N m⁻².",
+    "For a liquid of density ρ at depth h, gauge pressure p = ρgh; include atmospheric pressure only when absolute pressure is required.",
+    "A smaller contact area gives greater pressure for the same force. Hydraulic devices transmit pressure through an enclosed liquid.",
+    "Pressure at the same depth in the same connected liquid is equal, regardless of container shape."
+  ],
+  "local": "A sharp cutlass entering soil; A water tank exerting pressure at its base; A hydraulic jack raising a vehicle.",
+  "examples": [
+    {
+      "title": "Pressure: recognise the concept",
+      "realLife": "A sharp cutlass entering soil",
+      "explanation": "P = F/A; the SI unit is pascal (Pa), equivalent to N m⁻².",
+      "question": "Using a sharp cutlass entering soil, explain one syllabus point from Pressure.",
+      "answer": "P = F/A; the SI unit is pascal (Pa), equivalent to N m⁻²."
+    },
+    {
+      "title": "Pressure: apply the principle",
+      "realLife": "A water tank exerting pressure at its base",
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; include atmospheric pressure only when absolute pressure is required.",
+      "question": "Using a water tank exerting pressure at its base, explain one syllabus point from Pressure.",
+      "answer": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; include atmospheric pressure only when absolute pressure is required."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A hydraulic jack raising a vehicle",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A 200 N force acts on an area of 0.5 m². Find the pressure.",
+      "answer": "P = F/A = 200/0.5 = 400 Pa."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "P = F/A  |  p = ρgh  |  hydraulic principle: F₁/A₁ = F₂/A₂",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "P = F/A; the SI unit is pascal (Pa), equivalent to N m⁻².",
+    "For a liquid of density ρ at depth h, gauge pressure p = ρgh; include atmospheric pressure only when absolute pressure is required.",
+    "A smaller contact area gives greater pressure for the same force. Hydraulic devices transmit pressure through an enclosed liquid.",
+    "Pressure at the same depth in the same connected liquid is equal, regardless of container shape.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Pascal",
+      "Pressure from one newton acting on one square metre."
+    ],
+    [
+      "Gauge pressure",
+      "Pressure above atmospheric pressure."
+    ],
+    [
+      "Density",
+      "Mass per unit volume."
+    ]
+  ],
+  "glossary": [
+    [
+      "Pascal",
+      "Pressure from one newton acting on one square metre."
+    ],
+    [
+      "Gauge pressure",
+      "Pressure above atmospheric pressure."
+    ],
+    [
+      "Density",
+      "Mass per unit volume."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "the SI unit is pascal (Pa), equivalent to N m⁻²."
+      ],
+      "answer": 3,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "include atmospheric pressure only when absolute pressure is required."
+      ],
+      "answer": 3,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "A smaller contact area gives greater pressure for the same force.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "A smaller contact area gives greater pressure for the same force. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Hydraulic devices transmit pressure through an enclosed liquid.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Hydraulic devices transmit pressure through an enclosed liquid. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Pressure at the same depth in the same connected liquid is equal, regardless of container shape.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Pressure at the same depth in the same connected liquid is equal, regardless of container shape. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "the SI unit is pascal (Pa), equivalent to N m⁻²."
+      ],
+      "answer": 3,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which definition matches the term being tested? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "include atmospheric pressure only when absolute pressure is required.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Pressure — A sharp cutlass entering soil.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A smaller contact area gives greater pressure for the same force."
+      ],
+      "answer": 3,
+      "explanation": "A smaller contact area gives greater pressure for the same force. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Hydraulic devices transmit pressure through an enclosed liquid.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Hydraulic devices transmit pressure through an enclosed liquid. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Pressure at the same depth in the same connected liquid is equal, regardless of container shape.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Pressure at the same depth in the same connected liquid is equal, regardless of container shape. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "the SI unit is pascal (Pa), equivalent to N m⁻².",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "include atmospheric pressure only when absolute pressure is required.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A smaller contact area gives greater pressure for the same force.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A smaller contact area gives greater pressure for the same force. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "Hydraulic devices transmit pressure through an enclosed liquid.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Hydraulic devices transmit pressure through an enclosed liquid. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which definition matches the term being tested? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Pressure at the same depth in the same connected liquid is equal, regardless of container shape."
+      ],
+      "answer": 3,
+      "explanation": "Pressure at the same depth in the same connected liquid is equal, regardless of container shape. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "the SI unit is pascal (Pa), equivalent to N m⁻².",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Pressure — A water tank exerting pressure at its base.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "include atmospheric pressure only when absolute pressure is required."
+      ],
+      "answer": 3,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A smaller contact area gives greater pressure for the same force.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A smaller contact area gives greater pressure for the same force. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "Hydraulic devices transmit pressure through an enclosed liquid.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Hydraulic devices transmit pressure through an enclosed liquid. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "Pressure at the same depth in the same connected liquid is equal, regardless of container shape.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Pressure at the same depth in the same connected liquid is equal, regardless of container shape. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "the SI unit is pascal (Pa), equivalent to N m⁻²."
+      ],
+      "answer": 3,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;"
+      ],
+      "answer": 3,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "A scalar always has a direction.",
+        "include atmospheric pressure only when absolute pressure is required.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which definition matches the term being tested? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A smaller contact area gives greater pressure for the same force.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A smaller contact area gives greater pressure for the same force. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "A scalar always has a direction.",
+        "Hydraulic devices transmit pressure through an enclosed liquid.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Hydraulic devices transmit pressure through an enclosed liquid. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Pressure — A hydraulic jack raising a vehicle.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Pressure at the same depth in the same connected liquid is equal, regardless of container shape."
+      ],
+      "answer": 3,
+      "explanation": "Pressure at the same depth in the same connected liquid is equal, regardless of container shape. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "the SI unit is pascal (Pa), equivalent to N m⁻².",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "include atmospheric pressure only when absolute pressure is required."
+      ],
+      "answer": 3,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "A smaller contact area gives greater pressure for the same force.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "A smaller contact area gives greater pressure for the same force. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Hydraulic devices transmit pressure through an enclosed liquid.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Hydraulic devices transmit pressure through an enclosed liquid. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Pressure at the same depth in the same connected liquid is equal, regardless of container shape.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Pressure at the same depth in the same connected liquid is equal, regardless of container shape. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "the SI unit is pascal (Pa), equivalent to N m⁻².",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "the SI unit is pascal (Pa), equivalent to N m⁻². This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which definition matches the term being tested? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "For a liquid of density ρ at depth h, gauge pressure p = ρgh;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "For a liquid of density ρ at depth h, gauge pressure p = ρgh; This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Pressure — when interpreting a JAMB practical or diagram for Pressure.",
+      "options": [
+        "include atmospheric pressure only when absolute pressure is required.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "include atmospheric pressure only when absolute pressure is required. This is the syllabus point being tested in Pressure."
+    },
+    {
+      "question": "A 200 N force acts on an area of 0.5 m². Find the pressure.",
+      "options": [
+        "400 Pa",
+        "800 Pa",
+        "200 Pa",
+        "401 Pa"
+      ],
+      "answer": 0,
+      "explanation": "P = F/A = 200/0.5 = 400 Pa."
+    }
+  ]
+}

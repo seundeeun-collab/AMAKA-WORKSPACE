@@ -1,0 +1,532 @@
+{
+  "id": "C12",
+  "subject": "Chemistry",
+  "title": "Energy Changes",
+  "definition": "Energy changes in chemical reactions arise from breaking bonds, which absorbs energy, and forming bonds, which releases energy.",
+  "simple": "Chemical reactions take in or give out heat when bonds change.",
+  "formal": "Energy changes in chemical reactions arise from breaking bonds, which absorbs energy, and forming bonds, which releases energy.",
+  "focus": [
+    "Exothermic reactions transfer heat to surroundings; endothermic reactions absorb heat.",
+    "ΔH = energy to break bonds − energy released on forming bonds.",
+    "Reaction profiles show activation energy and enthalpy change; catalysts lower activation energy, not ΔH.",
+    "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy."
+  ],
+  "points": [
+    "Exothermic reactions transfer heat to surroundings; endothermic reactions absorb heat.",
+    "ΔH = energy to break bonds − energy released on forming bonds.",
+    "Reaction profiles show activation energy and enthalpy change; catalysts lower activation energy, not ΔH.",
+    "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy."
+  ],
+  "steps": [
+    "Exothermic reactions transfer heat to surroundings; endothermic reactions absorb heat.",
+    "ΔH = energy to break bonds − energy released on forming bonds.",
+    "Reaction profiles show activation energy and enthalpy change; catalysts lower activation energy, not ΔH.",
+    "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy."
+  ],
+  "local": "Fuel burning to heat a cooking pot; Instant cold pack absorbing heat; Measuring heat released by neutralisation.",
+  "examples": [
+    {
+      "title": "Energy Changes: recognise the concept",
+      "realLife": "Fuel burning to heat a cooking pot",
+      "explanation": "Exothermic reactions transfer heat to surroundings; endothermic reactions absorb heat.",
+      "question": "Using fuel burning to heat a cooking pot, explain one syllabus point from Energy Changes.",
+      "answer": "Exothermic reactions transfer heat to surroundings; endothermic reactions absorb heat."
+    },
+    {
+      "title": "Energy Changes: apply the principle",
+      "realLife": "Instant cold pack absorbing heat",
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds.",
+      "question": "Using instant cold pack absorbing heat, explain one syllabus point from Energy Changes.",
+      "answer": "ΔH = energy to break bonds − energy released on forming bonds."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Measuring heat released by neutralisation",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A reaction warms 100 g water by 5 K. Find heat released (c=4.2 J g⁻¹ K⁻¹).",
+      "answer": "q=mcΔT=100×4.2×5=2100 J released."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "q = mcΔT  |  ΔH ≈ Σ(bonds broken) − Σ(bonds formed)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Exothermic reactions transfer heat to surroundings; endothermic reactions absorb heat.",
+    "ΔH = energy to break bonds − energy released on forming bonds.",
+    "Reaction profiles show activation energy and enthalpy change; catalysts lower activation energy, not ΔH.",
+    "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Enthalpy change",
+      "Heat change at constant pressure."
+    ],
+    [
+      "Activation energy",
+      "Minimum energy for successful reaction."
+    ],
+    [
+      "Catalyst",
+      "Increases rate without net consumption."
+    ]
+  ],
+  "glossary": [
+    [
+      "Enthalpy change",
+      "Heat change at constant pressure."
+    ],
+    [
+      "Activation energy",
+      "Minimum energy for successful reaction."
+    ],
+    [
+      "Catalyst",
+      "Increases rate without net consumption."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Exothermic reactions transfer heat to surroundings;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "endothermic reactions absorb heat."
+      ],
+      "answer": 3,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "ΔH = energy to break bonds − energy released on forming bonds.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Reaction profiles show activation energy and enthalpy change;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Reaction profiles show activation energy and enthalpy change; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "catalysts lower activation energy, not ΔH.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "catalysts lower activation energy, not ΔH. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Exothermic reactions transfer heat to surroundings;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "endothermic reactions absorb heat.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "ΔH = energy to break bonds − energy released on forming bonds.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Energy Changes — Fuel burning to heat a cooking pot.",
+      "options": [
+        "Reaction profiles show activation energy and enthalpy change;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Reaction profiles show activation energy and enthalpy change; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "catalysts lower activation energy, not ΔH."
+      ],
+      "answer": 3,
+      "explanation": "catalysts lower activation energy, not ΔH. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Exothermic reactions transfer heat to surroundings;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "endothermic reactions absorb heat.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "ΔH = energy to break bonds − energy released on forming bonds.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "Reaction profiles show activation energy and enthalpy change;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Reaction profiles show activation energy and enthalpy change; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "catalysts lower activation energy, not ΔH.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "catalysts lower activation energy, not ΔH. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Exothermic reactions transfer heat to surroundings;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Energy Changes — Instant cold pack absorbing heat.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "endothermic reactions absorb heat.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "ΔH = energy to break bonds − energy released on forming bonds."
+      ],
+      "answer": 3,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Reaction profiles show activation energy and enthalpy change;"
+      ],
+      "answer": 3,
+      "explanation": "Reaction profiles show activation energy and enthalpy change; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "catalysts lower activation energy, not ΔH.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "catalysts lower activation energy, not ΔH. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Exothermic reactions transfer heat to surroundings;"
+      ],
+      "answer": 3,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "endothermic reactions absorb heat.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "ΔH = energy to break bonds − energy released on forming bonds.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Reaction profiles show activation energy and enthalpy change;"
+      ],
+      "answer": 3,
+      "explanation": "Reaction profiles show activation energy and enthalpy change; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "catalysts lower activation energy, not ΔH."
+      ],
+      "answer": 3,
+      "explanation": "catalysts lower activation energy, not ΔH. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Energy Changes — Measuring heat released by neutralisation.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Exothermic reactions transfer heat to surroundings;"
+      ],
+      "answer": 3,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "endothermic reactions absorb heat.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "ΔH = energy to break bonds − energy released on forming bonds.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Reaction profiles show activation energy and enthalpy change;"
+      ],
+      "answer": 3,
+      "explanation": "Reaction profiles show activation energy and enthalpy change; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "catalysts lower activation energy, not ΔH.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "catalysts lower activation energy, not ΔH. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy."
+      ],
+      "answer": 3,
+      "explanation": "Calorimetry estimates heat change from q = mcΔT, then divide by moles reacted for molar enthalpy. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "Exothermic reactions transfer heat to surroundings;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Exothermic reactions transfer heat to surroundings; This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which definition matches the term being tested? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "endothermic reactions absorb heat.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "endothermic reactions absorb heat. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Energy Changes — when interpreting a JAMB practical or diagram for Energy Changes.",
+      "options": [
+        "ΔH = energy to break bonds − energy released on forming bonds.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "ΔH = energy to break bonds − energy released on forming bonds. This is the syllabus point being tested in Energy Changes."
+    },
+    {
+      "question": "A reaction warms 100 g water by 5 K. Find heat released (c=4.2 J g⁻¹ K⁻¹).",
+      "options": [
+        "2100 J",
+        "4200 J",
+        "1050 J",
+        "2101 J"
+      ],
+      "answer": 0,
+      "explanation": "q=mcΔT=100×4.2×5=2100 J released."
+    }
+  ]
+}

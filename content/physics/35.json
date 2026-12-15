@@ -1,0 +1,532 @@
+{
+  "id": "P35",
+  "subject": "Physics",
+  "title": "Electromagnetic Induction",
+  "definition": "Electromagnetic induction is the production of an emf when magnetic flux linkage through a conductor or coil changes.",
+  "simple": "A changing magnetic field can produce a voltage in a coil.",
+  "formal": "Electromagnetic induction is the production of an emf when magnetic flux linkage through a conductor or coil changes.",
+  "focus": [
+    "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+    "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+    "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+    "A generator uses induction; a transformer requires changing current/flux and works with AC."
+  ],
+  "points": [
+    "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+    "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+    "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+    "A generator uses induction; a transformer requires changing current/flux and works with AC."
+  ],
+  "steps": [
+    "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+    "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+    "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+    "A generator uses induction; a transformer requires changing current/flux and works with AC."
+  ],
+  "local": "A bicycle dynamo lighting a lamp; Moving a magnet into a coil; A transformer changing mains voltage.",
+  "examples": [
+    {
+      "title": "Electromagnetic Induction: recognise the concept",
+      "realLife": "A bicycle dynamo lighting a lamp",
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+      "question": "Using a bicycle dynamo lighting a lamp, explain one syllabus point from Electromagnetic Induction.",
+      "answer": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf."
+    },
+    {
+      "title": "Electromagnetic Induction: apply the principle",
+      "realLife": "Moving a magnet into a coil",
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+      "question": "Using moving a magnet into a coil, explain one syllabus point from Electromagnetic Induction.",
+      "answer": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A transformer changing mains voltage",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A 200-turn coil has flux change 0.03 Wb in 0.2 s. Find induced emf magnitude.",
+      "answer": "ε=NΔΦ/Δt=200×0.03/0.2=30 V."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "ε = −NΔΦ/Δt  |  transformer: Vₛ/Vₚ = Nₛ/Nₚ",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+    "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+    "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+    "A generator uses induction; a transformer requires changing current/flux and works with AC.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Magnetic flux",
+      "Measure of magnetic field through an area."
+    ],
+    [
+      "Flux linkage",
+      "Number of turns × flux through each turn."
+    ],
+    [
+      "Lenz’s law",
+      "Induced effect opposes its cause."
+    ]
+  ],
+  "glossary": [
+    [
+      "Magnetic flux",
+      "Measure of magnetic field through an area."
+    ],
+    [
+      "Flux linkage",
+      "Number of turns × flux through each turn."
+    ],
+    [
+      "Lenz’s law",
+      "Induced effect opposes its cause."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it."
+      ],
+      "answer": 3,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "A generator uses induction;"
+      ],
+      "answer": 3,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "a transformer requires changing current/flux and works with AC."
+      ],
+      "answer": 3,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it."
+      ],
+      "answer": 3,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "A generator uses induction;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electromagnetic Induction — A bicycle dynamo lighting a lamp.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "a transformer requires changing current/flux and works with AC."
+      ],
+      "answer": 3,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf."
+      ],
+      "answer": 3,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it."
+      ],
+      "answer": 3,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "A generator uses induction;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "a transformer requires changing current/flux and works with AC.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "A scalar always has a direction.",
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A generator uses induction;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electromagnetic Induction — Moving a magnet into a coil.",
+      "options": [
+        "a transformer requires changing current/flux and works with AC.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A generator uses induction;"
+      ],
+      "answer": 3,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "a transformer requires changing current/flux and works with AC.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A scalar always has a direction.",
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "A generator uses induction;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electromagnetic Induction — A transformer changing mains voltage.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "a transformer requires changing current/flux and works with AC."
+      ],
+      "answer": 3,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf."
+      ],
+      "answer": 3,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "A generator uses induction;"
+      ],
+      "answer": 3,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "a transformer requires changing current/flux and works with AC.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "a transformer requires changing current/flux and works with AC. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "A changing magnetic field, relative motion, or changing coil area/orientation can induce emf. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Faraday’s law: induced emf magnitude is proportional to rate of change of flux linkage. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which definition matches the term being tested? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "Lenz’s law: induced current acts in a direction that opposes the change producing it.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Lenz’s law: induced current acts in a direction that opposes the change producing it. This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electromagnetic Induction — when interpreting a JAMB practical or diagram for Electromagnetic Induction.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A generator uses induction;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "A generator uses induction; This is the syllabus point being tested in Electromagnetic Induction."
+    },
+    {
+      "question": "A 200-turn coil has flux change 0.03 Wb in 0.2 s. Find induced emf magnitude.",
+      "options": [
+        "30 V",
+        "60 V",
+        "15 V",
+        "31 V"
+      ],
+      "answer": 0,
+      "explanation": "ε=NΔΦ/Δt=200×0.03/0.2=30 V."
+    }
+  ]
+}

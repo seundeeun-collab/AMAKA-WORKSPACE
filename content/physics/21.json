@@ -1,0 +1,532 @@
+{
+  "id": "P21",
+  "subject": "Physics",
+  "title": "Propagation of Sound Waves",
+  "definition": "Sound is a mechanical longitudinal wave produced by a vibrating source and transmitted through a material medium.",
+  "simple": "Sound is a vibration travelling through a material such as air or water.",
+  "formal": "Sound is a mechanical longitudinal wave produced by a vibrating source and transmitted through a material medium.",
+  "focus": [
+    "Sound requires a medium and cannot travel through a vacuum. In air it propagates as compressions and rarefactions.",
+    "Speed depends on the medium and temperature; it is generally faster in solids than gases.",
+    "Echo is reflected sound; distance to a reflecting surface = vt/2 for a round trip.",
+    "The ear detects sound; microphones and loudspeakers convert between sound and electrical signals."
+  ],
+  "points": [
+    "Sound requires a medium and cannot travel through a vacuum. In air it propagates as compressions and rarefactions.",
+    "Speed depends on the medium and temperature; it is generally faster in solids than gases.",
+    "Echo is reflected sound; distance to a reflecting surface = vt/2 for a round trip.",
+    "The ear detects sound; microphones and loudspeakers convert between sound and electrical signals."
+  ],
+  "steps": [
+    "Sound requires a medium and cannot travel through a vacuum. In air it propagates as compressions and rarefactions.",
+    "Speed depends on the medium and temperature; it is generally faster in solids than gases.",
+    "Echo is reflected sound; distance to a reflecting surface = vt/2 for a round trip.",
+    "The ear detects sound; microphones and loudspeakers convert between sound and electrical signals."
+  ],
+  "local": "An echo in a school hall; Sound travelling through a metal rail; A thunderclap heard after lightning.",
+  "examples": [
+    {
+      "title": "Propagation of Sound Waves: recognise the concept",
+      "realLife": "An echo in a school hall",
+      "explanation": "Sound requires a medium and cannot travel through a vacuum. In air it propagates as compressions and rarefactions.",
+      "question": "Using an echo in a school hall, explain one syllabus point from Propagation of Sound Waves.",
+      "answer": "Sound requires a medium and cannot travel through a vacuum. In air it propagates as compressions and rarefactions."
+    },
+    {
+      "title": "Propagation of Sound Waves: apply the principle",
+      "realLife": "Sound travelling through a metal rail",
+      "explanation": "Speed depends on the medium and temperature; it is generally faster in solids than gases.",
+      "question": "Using sound travelling through a metal rail, explain one syllabus point from Propagation of Sound Waves.",
+      "answer": "Speed depends on the medium and temperature; it is generally faster in solids than gases."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A thunderclap heard after lightning",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "An echo returns 0.8 s after a shout. If sound speed is 340 m s⁻¹, how far away is the wall?",
+      "answer": "d=vt/2=340×0.8/2=136 m."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "v = fλ  |  distance to reflector = vt/2",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Sound requires a medium and cannot travel through a vacuum. In air it propagates as compressions and rarefactions.",
+    "Speed depends on the medium and temperature; it is generally faster in solids than gases.",
+    "Echo is reflected sound; distance to a reflecting surface = vt/2 for a round trip.",
+    "The ear detects sound; microphones and loudspeakers convert between sound and electrical signals.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Compression",
+      "Region of higher pressure in a longitudinal wave."
+    ],
+    [
+      "Rarefaction",
+      "Region of lower pressure."
+    ],
+    [
+      "Echo",
+      "Reflected sound heard separately from the original."
+    ]
+  ],
+  "glossary": [
+    [
+      "Compression",
+      "Region of higher pressure in a longitudinal wave."
+    ],
+    [
+      "Rarefaction",
+      "Region of lower pressure."
+    ],
+    [
+      "Echo",
+      "Reflected sound heard separately from the original."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Sound requires a medium and cannot travel through a vacuum."
+      ],
+      "answer": 3,
+      "explanation": "Sound requires a medium and cannot travel through a vacuum. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "In air it propagates as compressions and rarefactions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "In air it propagates as compressions and rarefactions. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "A scalar always has a direction.",
+        "Speed depends on the medium and temperature;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Speed depends on the medium and temperature; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "it is generally faster in solids than gases."
+      ],
+      "answer": 3,
+      "explanation": "it is generally faster in solids than gases. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Echo is reflected sound;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Echo is reflected sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "distance to a reflecting surface = vt/2 for a round trip.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "distance to a reflecting surface = vt/2 for a round trip. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The ear detects sound;"
+      ],
+      "answer": 3,
+      "explanation": "The ear detects sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which definition matches the term being tested? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "microphones and loudspeakers convert between sound and electrical signals.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "microphones and loudspeakers convert between sound and electrical signals. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Sound requires a medium and cannot travel through a vacuum.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Sound requires a medium and cannot travel through a vacuum. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Propagation of Sound Waves — An echo in a school hall.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "In air it propagates as compressions and rarefactions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "In air it propagates as compressions and rarefactions. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Speed depends on the medium and temperature;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Speed depends on the medium and temperature; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "it is generally faster in solids than gases.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "it is generally faster in solids than gases. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Echo is reflected sound;"
+      ],
+      "answer": 3,
+      "explanation": "Echo is reflected sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "distance to a reflecting surface = vt/2 for a round trip."
+      ],
+      "answer": 3,
+      "explanation": "distance to a reflecting surface = vt/2 for a round trip. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "The ear detects sound;"
+      ],
+      "answer": 3,
+      "explanation": "The ear detects sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "microphones and loudspeakers convert between sound and electrical signals.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "microphones and loudspeakers convert between sound and electrical signals. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "A scalar always has a direction.",
+        "Sound requires a medium and cannot travel through a vacuum.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Sound requires a medium and cannot travel through a vacuum. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which definition matches the term being tested? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "In air it propagates as compressions and rarefactions."
+      ],
+      "answer": 3,
+      "explanation": "In air it propagates as compressions and rarefactions. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Speed depends on the medium and temperature;"
+      ],
+      "answer": 3,
+      "explanation": "Speed depends on the medium and temperature; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Propagation of Sound Waves — Sound travelling through a metal rail.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "it is generally faster in solids than gases."
+      ],
+      "answer": 3,
+      "explanation": "it is generally faster in solids than gases. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Echo is reflected sound;"
+      ],
+      "answer": 3,
+      "explanation": "Echo is reflected sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "distance to a reflecting surface = vt/2 for a round trip."
+      ],
+      "answer": 3,
+      "explanation": "distance to a reflecting surface = vt/2 for a round trip. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "The ear detects sound;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "The ear detects sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "microphones and loudspeakers convert between sound and electrical signals.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "microphones and loudspeakers convert between sound and electrical signals. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Sound requires a medium and cannot travel through a vacuum.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Sound requires a medium and cannot travel through a vacuum. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "In air it propagates as compressions and rarefactions."
+      ],
+      "answer": 3,
+      "explanation": "In air it propagates as compressions and rarefactions. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Speed depends on the medium and temperature;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Speed depends on the medium and temperature; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which definition matches the term being tested? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "it is generally faster in solids than gases.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "it is generally faster in solids than gases. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "A scalar always has a direction.",
+        "Echo is reflected sound;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Echo is reflected sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Propagation of Sound Waves — A thunderclap heard after lightning.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "distance to a reflecting surface = vt/2 for a round trip."
+      ],
+      "answer": 3,
+      "explanation": "distance to a reflecting surface = vt/2 for a round trip. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "The ear detects sound;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "The ear detects sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "microphones and loudspeakers convert between sound and electrical signals.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "microphones and loudspeakers convert between sound and electrical signals. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "Sound requires a medium and cannot travel through a vacuum.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Sound requires a medium and cannot travel through a vacuum. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "In air it propagates as compressions and rarefactions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "In air it propagates as compressions and rarefactions. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "Speed depends on the medium and temperature;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Speed depends on the medium and temperature; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "it is generally faster in solids than gases."
+      ],
+      "answer": 3,
+      "explanation": "it is generally faster in solids than gases. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Echo is reflected sound;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Echo is reflected sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which definition matches the term being tested? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "distance to a reflecting surface = vt/2 for a round trip.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "distance to a reflecting surface = vt/2 for a round trip. This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Propagation of Sound Waves — when interpreting a JAMB practical or diagram for Propagation of Sound Waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "The ear detects sound;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "The ear detects sound; This is the syllabus point being tested in Propagation of Sound Waves."
+    },
+    {
+      "question": "An echo returns 0.8 s after a shout. If sound speed is 340 m s⁻¹, how far away is the wall?",
+      "options": [
+        "136 m",
+        "272 m",
+        "68 m",
+        "137 m"
+      ],
+      "answer": 0,
+      "explanation": "d=vt/2=340×0.8/2=136 m."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "id": "B8",
+  "subject": "Biology",
+  "title": "Excretion",
+  "definition": "Excretion is removal of metabolic waste products and excess substances from an organism; it differs from egestion of undigested food.",
+  "simple": "Excretion removes wastes made by the body.",
+  "formal": "Excretion is removal of metabolic waste products and excess substances from an organism; it differs from egestion of undigested food.",
+  "focus": [
+    "Mammalian kidneys filter blood, reabsorb useful substances and form urine; the nephron is the functional unit.",
+    "Lungs excrete carbon dioxide and water vapour; skin excretes sweat; liver processes toxic substances and forms urea.",
+    "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+    "Osmoregulation controls water and salt balance; ADH affects water reabsorption in kidney tubules."
+  ],
+  "points": [
+    "Mammalian kidneys filter blood, reabsorb useful substances and form urine; the nephron is the functional unit.",
+    "Lungs excrete carbon dioxide and water vapour; skin excretes sweat; liver processes toxic substances and forms urea.",
+    "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+    "Osmoregulation controls water and salt balance; ADH affects water reabsorption in kidney tubules."
+  ],
+  "steps": [
+    "Mammalian kidneys filter blood, reabsorb useful substances and form urine; the nephron is the functional unit.",
+    "Lungs excrete carbon dioxide and water vapour; skin excretes sweat; liver processes toxic substances and forms urea.",
+    "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+    "Osmoregulation controls water and salt balance; ADH affects water reabsorption in kidney tubules."
+  ],
+  "local": "Kidney removing urea from blood; Sweating during a hot afternoon in Kano; A plant shedding waste-containing leaves.",
+  "examples": [
+    {
+      "title": "Excretion: recognise the concept",
+      "realLife": "Kidney removing urea from blood",
+      "explanation": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; the nephron is the functional unit.",
+      "question": "Using kidney removing urea from blood, explain one syllabus point from Excretion.",
+      "answer": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; the nephron is the functional unit."
+    },
+    {
+      "title": "Excretion: apply the principle",
+      "realLife": "Sweating during a hot afternoon in Kano",
+      "explanation": "Lungs excrete carbon dioxide and water vapour; skin excretes sweat; liver processes toxic substances and forms urea.",
+      "question": "Using sweating during a hot afternoon in kano, explain one syllabus point from Excretion.",
+      "answer": "Lungs excrete carbon dioxide and water vapour; skin excretes sweat; liver processes toxic substances and forms urea."
+    },
+    {
+      "title": "Excretion: JAMB practice",
+      "realLife": "A plant shedding waste-containing leaves",
+      "explanation": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+      "question": "Using a plant shedding waste-containing leaves, explain one syllabus point from Excretion.",
+      "answer": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "protein deamination → ammonia → urea (liver) → urine (kidney)",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Mammalian kidneys filter blood, reabsorb useful substances and form urine; the nephron is the functional unit.",
+    "Lungs excrete carbon dioxide and water vapour; skin excretes sweat; liver processes toxic substances and forms urea.",
+    "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+    "Osmoregulation controls water and salt balance; ADH affects water reabsorption in kidney tubules.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Excretion",
+      "Removal of metabolic wastes."
+    ],
+    [
+      "Egestion",
+      "Removal of undigested food."
+    ],
+    [
+      "Osmoregulation",
+      "Control of body water and solute balance."
+    ]
+  ],
+  "glossary": [
+    [
+      "Excretion",
+      "Removal of metabolic wastes."
+    ],
+    [
+      "Egestion",
+      "Removal of undigested food."
+    ],
+    [
+      "Osmoregulation",
+      "Control of body water and solute balance."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "Mammalian kidneys filter blood, reabsorb useful substances and form urine;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "the nephron is the functional unit.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "the nephron is the functional unit. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Lungs excrete carbon dioxide and water vapour;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Lungs excrete carbon dioxide and water vapour; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "skin excretes sweat;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "skin excretes sweat; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "liver processes toxic substances and forms urea."
+      ],
+      "answer": 3,
+      "explanation": "liver processes toxic substances and forms urea. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Osmoregulation controls water and salt balance;"
+      ],
+      "answer": 3,
+      "explanation": "Osmoregulation controls water and salt balance; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "ADH affects water reabsorption in kidney tubules.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "ADH affects water reabsorption in kidney tubules. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "Mammalian kidneys filter blood, reabsorb useful substances and form urine;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Excretion — Kidney removing urea from blood.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "the nephron is the functional unit.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "the nephron is the functional unit. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Lungs excrete carbon dioxide and water vapour;"
+      ],
+      "answer": 3,
+      "explanation": "Lungs excrete carbon dioxide and water vapour; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "skin excretes sweat;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "skin excretes sweat; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "liver processes toxic substances and forms urea."
+      ],
+      "answer": 3,
+      "explanation": "liver processes toxic substances and forms urea. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases."
+      ],
+      "answer": 3,
+      "explanation": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Osmoregulation controls water and salt balance;"
+      ],
+      "answer": 3,
+      "explanation": "Osmoregulation controls water and salt balance; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "ADH affects water reabsorption in kidney tubules.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "ADH affects water reabsorption in kidney tubules. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Mammalian kidneys filter blood, reabsorb useful substances and form urine;"
+      ],
+      "answer": 3,
+      "explanation": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "the nephron is the functional unit."
+      ],
+      "answer": 3,
+      "explanation": "the nephron is the functional unit. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Lungs excrete carbon dioxide and water vapour;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Lungs excrete carbon dioxide and water vapour; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Excretion — Sweating during a hot afternoon in Kano.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "skin excretes sweat;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "skin excretes sweat; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "liver processes toxic substances and forms urea.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "liver processes toxic substances and forms urea. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases."
+      ],
+      "answer": 3,
+      "explanation": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "Osmoregulation controls water and salt balance;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Osmoregulation controls water and salt balance; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "ADH affects water reabsorption in kidney tubules.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "ADH affects water reabsorption in kidney tubules. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Mammalian kidneys filter blood, reabsorb useful substances and form urine;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "the nephron is the functional unit.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "the nephron is the functional unit. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Lungs excrete carbon dioxide and water vapour;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Lungs excrete carbon dioxide and water vapour; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "skin excretes sweat;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "skin excretes sweat; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "liver processes toxic substances and forms urea."
+      ],
+      "answer": 3,
+      "explanation": "liver processes toxic substances and forms urea. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Excretion — A plant shedding waste-containing leaves.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases."
+      ],
+      "answer": 3,
+      "explanation": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "Osmoregulation controls water and salt balance;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Osmoregulation controls water and salt balance; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "ADH affects water reabsorption in kidney tubules.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "ADH affects water reabsorption in kidney tubules. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Mammalian kidneys filter blood, reabsorb useful substances and form urine;"
+      ],
+      "answer": 3,
+      "explanation": "Mammalian kidneys filter blood, reabsorb useful substances and form urine; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "the nephron is the functional unit.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "the nephron is the functional unit. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "Lungs excrete carbon dioxide and water vapour;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Lungs excrete carbon dioxide and water vapour; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "skin excretes sweat;"
+      ],
+      "answer": 3,
+      "explanation": "skin excretes sweat; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "liver processes toxic substances and forms urea.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "liver processes toxic substances and forms urea. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Plants remove/store wastes through leaf fall, resins, gums and diffusion of gases. This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Osmoregulation controls water and salt balance;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Osmoregulation controls water and salt balance; This is the syllabus point being tested in Excretion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Excretion — when interpreting a JAMB practical or diagram for Excretion.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "ADH affects water reabsorption in kidney tubules.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "ADH affects water reabsorption in kidney tubules. This is the syllabus point being tested in Excretion."
+    }
+  ]
+}

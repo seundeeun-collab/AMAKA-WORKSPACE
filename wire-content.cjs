@@ -1,0 +1,11 @@
+const fs=require('node:fs');
+const p='app.js';let s=fs.readFileSync(p,'utf8');
+const a=s.indexOf('function lessonInfo(t){'),b=s.indexOf('function makeQuestions(t){',a),c=s.indexOf('function test(id){',b);
+if(a<0||b<0||c<0)throw Error('Could not locate content functions');
+const lesson=`function lessonInfo(t){const d=CONTENT[t.id];if(!d)return {simple:'Lesson content is unavailable while offline.',formal:'Reconnect once to load the topic file.',points:[],steps:[],local:'',examples:[],formulaTitle:'',formula:'',formulaNote:'',tip:'',summary:[],glossary:[]};return {...d,examples:d.examples.map(e=>[e.title,e.realLife+' — '+e.explanation,e.question,e.answer])}}\n`;
+const questions=`function makeQuestions(t){const source=CONTENT[t.id]?.questions||[];return source.map((q,i)=>{const pairs=q.options.map((value,index)=>({value,correct:index===q.answer}));for(let j=pairs.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[pairs[j],pairs[k]]=[pairs[k],pairs[j]]}return {question:(i+1)+'. '+q.question.replace(/^\\d+\\.\\s*/,''),options:pairs.map(x=>x.value),answer:pairs.findIndex(x=>x.correct),explanation:q.explanation}})}\n`;
+s=s.slice(0,a)+lesson+questions+s.slice(c);
+s=s.replace('<small>${esc(info.formulaNote)}</small></div>','<small>${esc(info.formulaNote)}</small><a class="syllabus-link" href="${esc(info.source)}" target="_blank" rel="noopener">Open official JAMB IBASS syllabus ↗</a></div>');
+s=s.replace("window.addEventListener('hashchange',render);initNav();render();","window.addEventListener('hashchange',render);initNav();app.innerHTML='<div class=\"loading-content\">Loading Amaka’s JAMB lessons…</div>';fetch('./content-index.json').then(r=>{if(!r.ok)throw Error('Content could not be loaded');return r.json()}).then(data=>{CONTENT=data;render()}).catch(()=>{app.innerHTML='<div class=\"empty-state\">Topic files could not be loaded. Open this workspace from its local web server and refresh.</div>'});");
+s=s.replace("let activeTest=null,timer=null;","let activeTest=null,timer=null,CONTENT={};");
+fs.writeFileSync(p,s);

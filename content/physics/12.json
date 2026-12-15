@@ -1,0 +1,532 @@
+{
+  "id": "P12",
+  "subject": "Physics",
+  "title": "Temperature and Its Measurement",
+  "definition": "Temperature measures how hot or cold a body is and determines the direction of heat flow. Thermometry assigns a number to temperature using a measurable property.",
+  "simple": "Temperature tells how hot or cold something is.",
+  "formal": "Temperature measures how hot or cold a body is and determines the direction of heat flow. Thermometry assigns a number to temperature using a measurable property.",
+  "focus": [
+    "Common scales are Celsius, Kelvin and Fahrenheit; T(K) = θ(°C) + 273.",
+    "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+    "Fixed points calibrate a thermometer; clinical thermometers are designed for a limited body-temperature range.",
+    "Heat is energy transferred because of a temperature difference; temperature is not the same as heat."
+  ],
+  "points": [
+    "Common scales are Celsius, Kelvin and Fahrenheit; T(K) = θ(°C) + 273.",
+    "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+    "Fixed points calibrate a thermometer; clinical thermometers are designed for a limited body-temperature range.",
+    "Heat is energy transferred because of a temperature difference; temperature is not the same as heat."
+  ],
+  "steps": [
+    "Common scales are Celsius, Kelvin and Fahrenheit; T(K) = θ(°C) + 273.",
+    "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+    "Fixed points calibrate a thermometer; clinical thermometers are designed for a limited body-temperature range.",
+    "Heat is energy transferred because of a temperature difference; temperature is not the same as heat."
+  ],
+  "local": "Reading a clinic thermometer; Comparing Celsius and Kelvin on a weather report; A metal spoon warming in hot soup.",
+  "examples": [
+    {
+      "title": "Temperature and Its Measurement: recognise the concept",
+      "realLife": "Reading a clinic thermometer",
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; T(K) = θ(°C) + 273.",
+      "question": "Using reading a clinic thermometer, explain one syllabus point from Temperature and Its Measurement.",
+      "answer": "Common scales are Celsius, Kelvin and Fahrenheit; T(K) = θ(°C) + 273."
+    },
+    {
+      "title": "Temperature and Its Measurement: apply the principle",
+      "realLife": "Comparing Celsius and Kelvin on a weather report",
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+      "question": "Using comparing celsius and kelvin on a weather report, explain one syllabus point from Temperature and Its Measurement.",
+      "answer": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A metal spoon warming in hot soup",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "Convert 27°C to kelvin.",
+      "answer": "T = 27 + 273 = 300 K."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "T(K) = θ(°C) + 273  |  °F = (9/5)°C + 32",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Common scales are Celsius, Kelvin and Fahrenheit; T(K) = θ(°C) + 273.",
+    "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+    "Fixed points calibrate a thermometer; clinical thermometers are designed for a limited body-temperature range.",
+    "Heat is energy transferred because of a temperature difference; temperature is not the same as heat.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Thermometric property",
+      "Property that changes with temperature."
+    ],
+    [
+      "Fixed point",
+      "Reference temperature used in calibration."
+    ],
+    [
+      "Kelvin",
+      "SI unit of thermodynamic temperature."
+    ]
+  ],
+  "glossary": [
+    [
+      "Thermometric property",
+      "Property that changes with temperature."
+    ],
+    [
+      "Fixed point",
+      "Reference temperature used in calibration."
+    ],
+    [
+      "Kelvin",
+      "SI unit of thermodynamic temperature."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Common scales are Celsius, Kelvin and Fahrenheit;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "T(K) = θ(°C) + 273.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "T(K) = θ(°C) + 273. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Fixed points calibrate a thermometer;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Fixed points calibrate a thermometer; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "clinical thermometers are designed for a limited body-temperature range.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "clinical thermometers are designed for a limited body-temperature range. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Heat is energy transferred because of a temperature difference;"
+      ],
+      "answer": 3,
+      "explanation": "Heat is energy transferred because of a temperature difference; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "temperature is not the same as heat.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "temperature is not the same as heat. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which definition matches the term being tested? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Common scales are Celsius, Kelvin and Fahrenheit;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "T(K) = θ(°C) + 273.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "T(K) = θ(°C) + 273. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Temperature and Its Measurement — Reading a clinic thermometer.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance."
+      ],
+      "answer": 3,
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Fixed points calibrate a thermometer;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Fixed points calibrate a thermometer; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "A scalar always has a direction.",
+        "clinical thermometers are designed for a limited body-temperature range.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "clinical thermometers are designed for a limited body-temperature range. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "Heat is energy transferred because of a temperature difference;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Heat is energy transferred because of a temperature difference; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "temperature is not the same as heat.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "temperature is not the same as heat. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Common scales are Celsius, Kelvin and Fahrenheit;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "T(K) = θ(°C) + 273.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "T(K) = θ(°C) + 273. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which definition matches the term being tested? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Fixed points calibrate a thermometer;"
+      ],
+      "answer": 3,
+      "explanation": "Fixed points calibrate a thermometer; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "clinical thermometers are designed for a limited body-temperature range.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "clinical thermometers are designed for a limited body-temperature range. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Temperature and Its Measurement — Comparing Celsius and Kelvin on a weather report.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Heat is energy transferred because of a temperature difference;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Heat is energy transferred because of a temperature difference; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "temperature is not the same as heat."
+      ],
+      "answer": 3,
+      "explanation": "temperature is not the same as heat. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Common scales are Celsius, Kelvin and Fahrenheit;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "T(K) = θ(°C) + 273.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "T(K) = θ(°C) + 273. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance."
+      ],
+      "answer": 3,
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "A scalar always has a direction.",
+        "Fixed points calibrate a thermometer;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Fixed points calibrate a thermometer; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "clinical thermometers are designed for a limited body-temperature range.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "clinical thermometers are designed for a limited body-temperature range. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Heat is energy transferred because of a temperature difference;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Heat is energy transferred because of a temperature difference; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which definition matches the term being tested? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "temperature is not the same as heat.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "temperature is not the same as heat. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "A scalar always has a direction.",
+        "Common scales are Celsius, Kelvin and Fahrenheit;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Temperature and Its Measurement — A metal spoon warming in hot soup.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "T(K) = θ(°C) + 273.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "T(K) = θ(°C) + 273. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "Fixed points calibrate a thermometer;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Fixed points calibrate a thermometer; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "clinical thermometers are designed for a limited body-temperature range."
+      ],
+      "answer": 3,
+      "explanation": "clinical thermometers are designed for a limited body-temperature range. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "Heat is energy transferred because of a temperature difference;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Heat is energy transferred because of a temperature difference; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "temperature is not the same as heat."
+      ],
+      "answer": 3,
+      "explanation": "temperature is not the same as heat. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Common scales are Celsius, Kelvin and Fahrenheit;"
+      ],
+      "answer": 3,
+      "explanation": "Common scales are Celsius, Kelvin and Fahrenheit; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "T(K) = θ(°C) + 273.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "T(K) = θ(°C) + 273. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which definition matches the term being tested? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance."
+      ],
+      "answer": 3,
+      "explanation": "A thermometric property changes predictably with temperature, such as liquid-column length or electrical resistance. This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Temperature and Its Measurement — when interpreting a JAMB practical or diagram for Temperature and Its Measurement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Fixed points calibrate a thermometer;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Fixed points calibrate a thermometer; This is the syllabus point being tested in Temperature and Its Measurement."
+    },
+    {
+      "question": "Convert 27°C to kelvin.",
+      "options": [
+        "300 K",
+        "600 K",
+        "150 K",
+        "301 K"
+      ],
+      "answer": 0,
+      "explanation": "T = 27 + 273 = 300 K."
+    }
+  ]
+}

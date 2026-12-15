@@ -1,0 +1,532 @@
+{
+  "id": "P13",
+  "subject": "Physics",
+  "title": "Thermal Expansion",
+  "definition": "Thermal expansion is the increase in a material’s dimensions when its temperature rises, caused by increased average separation of particles.",
+  "simple": "Most materials get bigger when heated and smaller when cooled.",
+  "formal": "Thermal expansion is the increase in a material’s dimensions when its temperature rises, caused by increased average separation of particles.",
+  "focus": [
+    "Linear expansion: ΔL = αL₀ΔT; area and volume expansion use their respective expansion coefficients.",
+    "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+    "Expansion joints prevent railway lines and bridges from buckling; bimetallic strips bend because metals expand differently.",
+    "Water has anomalous expansion between 0°C and 4°C; its density is greatest at about 4°C."
+  ],
+  "points": [
+    "Linear expansion: ΔL = αL₀ΔT; area and volume expansion use their respective expansion coefficients.",
+    "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+    "Expansion joints prevent railway lines and bridges from buckling; bimetallic strips bend because metals expand differently.",
+    "Water has anomalous expansion between 0°C and 4°C; its density is greatest at about 4°C."
+  ],
+  "steps": [
+    "Linear expansion: ΔL = αL₀ΔT; area and volume expansion use their respective expansion coefficients.",
+    "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+    "Expansion joints prevent railway lines and bridges from buckling; bimetallic strips bend because metals expand differently.",
+    "Water has anomalous expansion between 0°C and 4°C; its density is greatest at about 4°C."
+  ],
+  "local": "A bridge joint on a hot afternoon; Loosening a tight metal jar lid with warm water; A thermometer liquid rising as it warms.",
+  "examples": [
+    {
+      "title": "Thermal Expansion: recognise the concept",
+      "realLife": "A bridge joint on a hot afternoon",
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; area and volume expansion use their respective expansion coefficients.",
+      "question": "Using a bridge joint on a hot afternoon, explain one syllabus point from Thermal Expansion.",
+      "answer": "Linear expansion: ΔL = αL₀ΔT; area and volume expansion use their respective expansion coefficients."
+    },
+    {
+      "title": "Thermal Expansion: apply the principle",
+      "realLife": "Loosening a tight metal jar lid with warm water",
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+      "question": "Using loosening a tight metal jar lid with warm water, explain one syllabus point from Thermal Expansion.",
+      "answer": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "A thermometer liquid rising as it warms",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "A 2 m steel rail (α = 1.2 × 10⁻⁵ K⁻¹) warms by 50 K. Find its extension.",
+      "answer": "ΔL = αLΔT = 1.2×10⁻⁵ × 2 × 50 = 0.0012 m = 1.2 mm."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "ΔL = αL₀ΔT  |  ΔV = γV₀ΔT",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Linear expansion: ΔL = αL₀ΔT; area and volume expansion use their respective expansion coefficients.",
+    "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+    "Expansion joints prevent railway lines and bridges from buckling; bimetallic strips bend because metals expand differently.",
+    "Water has anomalous expansion between 0°C and 4°C; its density is greatest at about 4°C.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Expansion coefficient",
+      "Fractional expansion per unit temperature rise."
+    ],
+    [
+      "Anomalous expansion",
+      "Water’s unusual behaviour from 0°C to 4°C."
+    ],
+    [
+      "Bimetallic strip",
+      "Bonded metals that bend on heating."
+    ]
+  ],
+  "glossary": [
+    [
+      "Expansion coefficient",
+      "Fractional expansion per unit temperature rise."
+    ],
+    [
+      "Anomalous expansion",
+      "Water’s unusual behaviour from 0°C to 4°C."
+    ],
+    [
+      "Bimetallic strip",
+      "Bonded metals that bend on heating."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Physics.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "Linear expansion: ΔL = αL₀ΔT;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "area and volume expansion use their respective expansion coefficients.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "area and volume expansion use their respective expansion coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "Expansion joints prevent railway lines and bridges from buckling;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Expansion joints prevent railway lines and bridges from buckling; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "bimetallic strips bend because metals expand differently."
+      ],
+      "answer": 3,
+      "explanation": "bimetallic strips bend because metals expand differently. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Water has anomalous expansion between 0°C and 4°C;"
+      ],
+      "answer": 3,
+      "explanation": "Water has anomalous expansion between 0°C and 4°C; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "its density is greatest at about 4°C.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "its density is greatest at about 4°C. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Linear expansion: ΔL = αL₀ΔT;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "area and volume expansion use their respective expansion coefficients."
+      ],
+      "answer": 3,
+      "explanation": "area and volume expansion use their respective expansion coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Thermal Expansion — A bridge joint on a hot afternoon.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients."
+      ],
+      "answer": 3,
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Expansion joints prevent railway lines and bridges from buckling;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Expansion joints prevent railway lines and bridges from buckling; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "bimetallic strips bend because metals expand differently.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "bimetallic strips bend because metals expand differently. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "Water has anomalous expansion between 0°C and 4°C;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Water has anomalous expansion between 0°C and 4°C; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "its density is greatest at about 4°C.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "its density is greatest at about 4°C. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Linear expansion: ΔL = αL₀ΔT;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "A scalar always has a direction.",
+        "area and volume expansion use their respective expansion coefficients.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "area and volume expansion use their respective expansion coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "Expansion joints prevent railway lines and bridges from buckling;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Expansion joints prevent railway lines and bridges from buckling; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "bimetallic strips bend because metals expand differently."
+      ],
+      "answer": 3,
+      "explanation": "bimetallic strips bend because metals expand differently. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Thermal Expansion — Loosening a tight metal jar lid with warm water.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Water has anomalous expansion between 0°C and 4°C;"
+      ],
+      "answer": 3,
+      "explanation": "Water has anomalous expansion between 0°C and 4°C; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "its density is greatest at about 4°C."
+      ],
+      "answer": 3,
+      "explanation": "its density is greatest at about 4°C. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Linear expansion: ΔL = αL₀ΔT;"
+      ],
+      "answer": 3,
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "area and volume expansion use their respective expansion coefficients.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "area and volume expansion use their respective expansion coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients."
+      ],
+      "answer": 3,
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "Expansion joints prevent railway lines and bridges from buckling;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Expansion joints prevent railway lines and bridges from buckling; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "bimetallic strips bend because metals expand differently.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "bimetallic strips bend because metals expand differently. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "Water has anomalous expansion between 0°C and 4°C;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Water has anomalous expansion between 0°C and 4°C; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "its density is greatest at about 4°C.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "its density is greatest at about 4°C. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Linear expansion: ΔL = αL₀ΔT;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Thermal Expansion — A thermometer liquid rising as it warms.",
+      "options": [
+        "area and volume expansion use their respective expansion coefficients.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "area and volume expansion use their respective expansion coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients."
+      ],
+      "answer": 3,
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Expansion joints prevent railway lines and bridges from buckling;"
+      ],
+      "answer": 3,
+      "explanation": "Expansion joints prevent railway lines and bridges from buckling; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "bimetallic strips bend because metals expand differently.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "bimetallic strips bend because metals expand differently. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Water has anomalous expansion between 0°C and 4°C;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Water has anomalous expansion between 0°C and 4°C; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "its density is greatest at about 4°C.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "its density is greatest at about 4°C. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "Linear expansion: ΔL = αL₀ΔT;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Linear expansion: ΔL = αL₀ΔT; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "area and volume expansion use their respective expansion coefficients.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "area and volume expansion use their respective expansion coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which definition matches the term being tested? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients."
+      ],
+      "answer": 3,
+      "explanation": "For an isotropic solid, β ≈ 2α and γ ≈ 3α for area and volume coefficients. This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Thermal Expansion — when interpreting a JAMB practical or diagram for Thermal Expansion.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Expansion joints prevent railway lines and bridges from buckling;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Expansion joints prevent railway lines and bridges from buckling; This is the syllabus point being tested in Thermal Expansion."
+    },
+    {
+      "question": "A 2 m steel rail (α = 1.2 × 10⁻⁵ K⁻¹) warms by 50 K. Find its extension.",
+      "options": [
+        "1.2 mm",
+        "2.4 mm",
+        "0.6 mm",
+        "2.2 mm"
+      ],
+      "answer": 0,
+      "explanation": "ΔL = αLΔT = 1.2×10⁻⁵ × 2 × 50 = 0.0012 m = 1.2 mm."
+    }
+  ]
+}

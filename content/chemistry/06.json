@@ -1,0 +1,532 @@
+{
+  "id": "C6",
+  "subject": "Chemistry",
+  "title": "Water",
+  "definition": "Water is a polar molecule and an important solvent; its physical and chemical properties support life and industrial processes.",
+  "simple": "Water is a useful solvent with properties important to life and industry.",
+  "formal": "Water is a polar molecule and an important solvent; its physical and chemical properties support life and industrial processes.",
+  "focus": [
+    "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+    "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; boiling removes it. Permanent hardness is not removed by boiling.",
+    "Water reacts with reactive metals, some metal oxides and non-metal oxides; electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+    "Potable water is safe to drink; treatment includes sedimentation, filtration and disinfection."
+  ],
+  "points": [
+    "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+    "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; boiling removes it. Permanent hardness is not removed by boiling.",
+    "Water reacts with reactive metals, some metal oxides and non-metal oxides; electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+    "Potable water is safe to drink; treatment includes sedimentation, filtration and disinfection."
+  ],
+  "steps": [
+    "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+    "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; boiling removes it. Permanent hardness is not removed by boiling.",
+    "Water reacts with reactive metals, some metal oxides and non-metal oxides; electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+    "Potable water is safe to drink; treatment includes sedimentation, filtration and disinfection."
+  ],
+  "local": "Boiling hard water in a kettle; Treating community water before drinking; Electrolysis demonstration in a lab.",
+  "examples": [
+    {
+      "title": "Water: recognise the concept",
+      "realLife": "Boiling hard water in a kettle",
+      "explanation": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+      "question": "Using boiling hard water in a kettle, explain one syllabus point from Water.",
+      "answer": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure."
+    },
+    {
+      "title": "Water: apply the principle",
+      "realLife": "Treating community water before drinking",
+      "explanation": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; boiling removes it. Permanent hardness is not removed by boiling.",
+      "question": "Using treating community water before drinking, explain one syllabus point from Water.",
+      "answer": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; boiling removes it. Permanent hardness is not removed by boiling."
+    },
+    {
+      "title": "Worked JAMB-style calculation",
+      "realLife": "Electrolysis demonstration in a lab",
+      "explanation": "Write the relevant relationship, substitute the given values with units, then calculate.",
+      "question": "Electrolysis produces 40 cm³ hydrogen. What volume of oxygen forms at the same conditions?",
+      "answer": "H₂:O₂ = 2:1; oxygen volume = 40/2 = 20 cm³."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "2H₂O(l) → 2H₂(g) + O₂(g)  |  H₂O ⇌ H⁺ + OH⁻",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+    "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; boiling removes it. Permanent hardness is not removed by boiling.",
+    "Water reacts with reactive metals, some metal oxides and non-metal oxides; electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+    "Potable water is safe to drink; treatment includes sedimentation, filtration and disinfection.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Hard water",
+      "Water that lathers poorly due to Ca²⁺/Mg²⁺ ions."
+    ],
+    [
+      "Potable water",
+      "Water suitable for drinking."
+    ],
+    [
+      "Hydration",
+      "Association of water molecules/ions with a substance."
+    ]
+  ],
+  "glossary": [
+    [
+      "Hard water",
+      "Water that lathers poorly due to Ca²⁺/Mg²⁺ ions."
+    ],
+    [
+      "Potable water",
+      "Water suitable for drinking."
+    ],
+    [
+      "Hydration",
+      "Association of water molecules/ions with a substance."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Chemistry.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "boiling removes it.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "boiling removes it. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Permanent hardness is not removed by boiling.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Permanent hardness is not removed by boiling. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Water reacts with reactive metals, some metal oxides and non-metal oxides;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Water reacts with reactive metals, some metal oxides and non-metal oxides; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Water — Boiling hard water in a kettle.",
+      "options": [
+        "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Water — Boiling hard water in a kettle.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Potable water is safe to drink;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Potable water is safe to drink; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which definition matches the term being tested? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "treatment includes sedimentation, filtration and disinfection.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "treatment includes sedimentation, filtration and disinfection. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Water — Boiling hard water in a kettle.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates;",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Water — Treating community water before drinking.",
+      "options": [
+        "boiling removes it.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "boiling removes it. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Water — Treating community water before drinking.",
+      "options": [
+        "Permanent hardness is not removed by boiling.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Permanent hardness is not removed by boiling. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Water — Treating community water before drinking.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Water reacts with reactive metals, some metal oxides and non-metal oxides;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Water reacts with reactive metals, some metal oxides and non-metal oxides; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Water — Treating community water before drinking.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Water — Treating community water before drinking.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Potable water is safe to drink;"
+      ],
+      "answer": 3,
+      "explanation": "Potable water is safe to drink; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Water — Treating community water before drinking.",
+      "options": [
+        "treatment includes sedimentation, filtration and disinfection.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "treatment includes sedimentation, filtration and disinfection. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Water — Treating community water before drinking.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which definition matches the term being tested? Water — Treating community water before drinking.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates;"
+      ],
+      "answer": 3,
+      "explanation": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Water — Treating community water before drinking.",
+      "options": [
+        "boiling removes it.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "boiling removes it. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Water — Treating community water before drinking.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Permanent hardness is not removed by boiling."
+      ],
+      "answer": 3,
+      "explanation": "Permanent hardness is not removed by boiling. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "Water reacts with reactive metals, some metal oxides and non-metal oxides;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Water reacts with reactive metals, some metal oxides and non-metal oxides; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Potable water is safe to drink;"
+      ],
+      "answer": 3,
+      "explanation": "Potable water is safe to drink; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "treatment includes sedimentation, filtration and disinfection."
+      ],
+      "answer": 3,
+      "explanation": "treatment includes sedimentation, filtration and disinfection. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure."
+      ],
+      "answer": 3,
+      "explanation": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates;"
+      ],
+      "answer": 3,
+      "explanation": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "boiling removes it."
+      ],
+      "answer": 3,
+      "explanation": "boiling removes it. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which definition matches the term being tested? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "Permanent hardness is not removed by boiling.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Permanent hardness is not removed by boiling. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Water reacts with reactive metals, some metal oxides and non-metal oxides;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Water reacts with reactive metals, some metal oxides and non-metal oxides; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Water — Electrolysis demonstration in a lab.",
+      "options": [
+        "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Potable water is safe to drink;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Potable water is safe to drink; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "treatment includes sedimentation, filtration and disinfection.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "treatment includes sedimentation, filtration and disinfection. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Pure water is neutral at 25°C, freezes at 0°C and boils at 100°C at standard atmospheric pressure. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates;",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Temporary hardness is caused mainly by calcium/magnesium hydrogencarbonates; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "boiling removes it.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "boiling removes it. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "Permanent hardness is not removed by boiling.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Permanent hardness is not removed by boiling. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Water reacts with reactive metals, some metal oxides and non-metal oxides;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Water reacts with reactive metals, some metal oxides and non-metal oxides; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which definition matches the term being tested? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio."
+      ],
+      "answer": 3,
+      "explanation": "electrolysis gives hydrogen and oxygen in a 2:1 volume ratio. This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Water — when interpreting a JAMB practical or diagram for Water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Potable water is safe to drink;",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Potable water is safe to drink; This is the syllabus point being tested in Water."
+    },
+    {
+      "question": "Electrolysis produces 40 cm³ hydrogen. What volume of oxygen forms at the same conditions?",
+      "options": [
+        "20 cm³ oxygen",
+        "40 cm³ oxygen",
+        "10 cm³ oxygen",
+        "21 cm³ oxygen"
+      ],
+      "answer": 0,
+      "explanation": "H₂:O₂ = 2:1; oxygen volume = 40/2 = 20 cm³."
+    }
+  ]
+}

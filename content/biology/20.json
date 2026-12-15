@@ -1,0 +1,532 @@
+{
+  "id": "B20",
+  "subject": "Biology",
+  "title": "Variation in Population",
+  "definition": "Variation is the difference in characteristics among individuals of the same species or population.",
+  "simple": "Variation means individuals of the same species have different characteristics.",
+  "formal": "Variation is the difference in characteristics among individuals of the same species or population.",
+  "focus": [
+    "Continuous variation shows a range (e.g. height); discontinuous variation has distinct classes (e.g. ABO blood group).",
+    "Genetic variation arises from mutation, meiosis and fertilisation; environmental conditions also affect phenotype.",
+    "Inherited variation is passed through genes; acquired changes are generally not inherited.",
+    "Variation provides raw material for natural selection."
+  ],
+  "points": [
+    "Continuous variation shows a range (e.g. height); discontinuous variation has distinct classes (e.g. ABO blood group).",
+    "Genetic variation arises from mutation, meiosis and fertilisation; environmental conditions also affect phenotype.",
+    "Inherited variation is passed through genes; acquired changes are generally not inherited.",
+    "Variation provides raw material for natural selection."
+  ],
+  "steps": [
+    "Continuous variation shows a range (e.g. height); discontinuous variation has distinct classes (e.g. ABO blood group).",
+    "Genetic variation arises from mutation, meiosis and fertilisation; environmental conditions also affect phenotype.",
+    "Inherited variation is passed through genes; acquired changes are generally not inherited.",
+    "Variation provides raw material for natural selection."
+  ],
+  "local": "Variation in height among students; ABO blood groups in a family; Sunlight affecting plant height.",
+  "examples": [
+    {
+      "title": "Variation in Population: recognise the concept",
+      "realLife": "Variation in height among students",
+      "explanation": "Continuous variation shows a range (e.g. height); discontinuous variation has distinct classes (e.g. ABO blood group).",
+      "question": "Using variation in height among students, explain one syllabus point from Variation in Population.",
+      "answer": "Continuous variation shows a range (e.g. height); discontinuous variation has distinct classes (e.g. ABO blood group)."
+    },
+    {
+      "title": "Variation in Population: apply the principle",
+      "realLife": "ABO blood groups in a family",
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; environmental conditions also affect phenotype.",
+      "question": "Using abo blood groups in a family, explain one syllabus point from Variation in Population.",
+      "answer": "Genetic variation arises from mutation, meiosis and fertilisation; environmental conditions also affect phenotype."
+    },
+    {
+      "title": "Variation in Population: JAMB practice",
+      "realLife": "Sunlight affecting plant height",
+      "explanation": "Inherited variation is passed through genes; acquired changes are generally not inherited.",
+      "question": "Using sunlight affecting plant height, explain one syllabus point from Variation in Population.",
+      "answer": "Inherited variation is passed through genes; acquired changes are generally not inherited."
+    }
+  ],
+  "formulaTitle": "Key relationship(s)",
+  "formula": "phenotype = genotype + environmental influence",
+  "formulaNote": "Use the relation only under the conditions stated in the lesson.",
+  "tip": "Check the conditions and units first. State the principle before substituting values; explain what the result means in the situation.",
+  "summary": [
+    "Continuous variation shows a range (e.g. height); discontinuous variation has distinct classes (e.g. ABO blood group).",
+    "Genetic variation arises from mutation, meiosis and fertilisation; environmental conditions also affect phenotype.",
+    "Inherited variation is passed through genes; acquired changes are generally not inherited.",
+    "Variation provides raw material for natural selection.",
+    "Apply the principle with the correct terms, conditions and units."
+  ],
+  "terms": [
+    [
+      "Genotype",
+      "Allele combination of an organism."
+    ],
+    [
+      "Phenotype",
+      "Observable characteristics."
+    ],
+    [
+      "Continuous variation",
+      "Trait with a range of values."
+    ]
+  ],
+  "glossary": [
+    [
+      "Genotype",
+      "Allele combination of an organism."
+    ],
+    [
+      "Phenotype",
+      "Observable characteristics."
+    ],
+    [
+      "Continuous variation",
+      "Trait with a range of values."
+    ]
+  ],
+  "source": "https://ibass.jamb.gov.ng/assets/uploads/Biology.pdf",
+  "questions": [
+    {
+      "question": "Which statement about this syllabus point is correct? Variation in Population — Variation in height among students.",
+      "options": [
+        "Continuous variation shows a range (e.g.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Continuous variation shows a range (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Variation in Population — Variation in height among students.",
+      "options": [
+        "discontinuous variation has distinct classes (e.g.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "discontinuous variation has distinct classes (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Variation in Population — Variation in height among students.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Genetic variation arises from mutation, meiosis and fertilisation;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Variation in Population — Variation in height among students.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "environmental conditions also affect phenotype."
+      ],
+      "answer": 3,
+      "explanation": "environmental conditions also affect phenotype. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Variation in Population — Variation in height among students.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Inherited variation is passed through genes;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Inherited variation is passed through genes; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Variation in Population — Variation in height among students.",
+      "options": [
+        "acquired changes are generally not inherited.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "acquired changes are generally not inherited. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Variation in Population — Variation in height among students.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Variation provides raw material for natural selection.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Variation provides raw material for natural selection. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which definition matches the term being tested? Variation in Population — Variation in height among students.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Continuous variation shows a range (e.g."
+      ],
+      "answer": 3,
+      "explanation": "Continuous variation shows a range (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Variation in Population — Variation in height among students.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "discontinuous variation has distinct classes (e.g."
+      ],
+      "answer": 3,
+      "explanation": "discontinuous variation has distinct classes (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Variation in Population — Variation in height among students.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Genetic variation arises from mutation, meiosis and fertilisation;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "environmental conditions also affect phenotype.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "environmental conditions also affect phenotype. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Inherited variation is passed through genes;"
+      ],
+      "answer": 3,
+      "explanation": "Inherited variation is passed through genes; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "acquired changes are generally not inherited."
+      ],
+      "answer": 3,
+      "explanation": "acquired changes are generally not inherited. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Variation provides raw material for natural selection.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Variation provides raw material for natural selection. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Continuous variation shows a range (e.g.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Continuous variation shows a range (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "discontinuous variation has distinct classes (e.g.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "discontinuous variation has distinct classes (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "Genetic variation arises from mutation, meiosis and fertilisation;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which definition matches the term being tested? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "environmental conditions also affect phenotype.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "environmental conditions also affect phenotype. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Inherited variation is passed through genes;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Inherited variation is passed through genes; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Variation in Population — ABO blood groups in a family.",
+      "options": [
+        "acquired changes are generally not inherited.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "acquired changes are generally not inherited. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Variation provides raw material for natural selection.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Variation provides raw material for natural selection. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Continuous variation shows a range (e.g.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Continuous variation shows a range (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "discontinuous variation has distinct classes (e.g.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "discontinuous variation has distinct classes (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Genetic variation arises from mutation, meiosis and fertilisation;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "environmental conditions also affect phenotype.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "environmental conditions also affect phenotype. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Inherited variation is passed through genes;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Inherited variation is passed through genes; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "acquired changes are generally not inherited.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "acquired changes are generally not inherited. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which definition matches the term being tested? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Variation provides raw material for natural selection."
+      ],
+      "answer": 3,
+      "explanation": "Variation provides raw material for natural selection. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Continuous variation shows a range (e.g.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Continuous variation shows a range (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Variation in Population — Sunlight affecting plant height.",
+      "options": [
+        "discontinuous variation has distinct classes (e.g.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "discontinuous variation has distinct classes (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Genetic variation arises from mutation, meiosis and fertilisation;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "environmental conditions also affect phenotype.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "environmental conditions also affect phenotype. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which relationship should be used in this situation? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Inherited variation is passed through genes;"
+      ],
+      "answer": 3,
+      "explanation": "Inherited variation is passed through genes; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "acquired changes are generally not inherited.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "acquired changes are generally not inherited. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Variation provides raw material for natural selection."
+      ],
+      "answer": 3,
+      "explanation": "Variation provides raw material for natural selection. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which statement is scientifically accurate? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Continuous variation shows a range (e.g.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Continuous variation shows a range (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "discontinuous variation has distinct classes (e.g.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "discontinuous variation has distinct classes (e.g. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which definition matches the term being tested? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Genetic variation arises from mutation, meiosis and fertilisation;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Genetic variation arises from mutation, meiosis and fertilisation; This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "environmental conditions also affect phenotype.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "environmental conditions also affect phenotype. This is the syllabus point being tested in Variation in Population."
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Variation in Population — when interpreting a JAMB practical or diagram for Variation in Population.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Inherited variation is passed through genes;"
+      ],
+      "answer": 3,
+      "explanation": "Inherited variation is passed through genes; This is the syllabus point being tested in Variation in Population."
+    }
+  ]
+}
