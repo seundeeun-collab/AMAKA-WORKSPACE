@@ -107,7 +107,8 @@
         "machine"
       ],
       "answer": 3,
-      "explanation": "Machine and seat contain the long /iː/ vowel in standard pronunciation."
+      "explanation": "Machine and seat contain the long /iː/ vowel in standard pronunciation.",
+      "focusIndex": 0
     },
     {
       "question": "Which pair is a pair of homophones?",
@@ -118,7 +119,8 @@
         "cat / cut"
       ],
       "answer": 2,
-      "explanation": "Right and write are pronounced alike but have different meanings and spellings."
+      "explanation": "Right and write are pronounced alike but have different meanings and spellings.",
+      "focusIndex": 1
     },
     {
       "question": "A diphthong is a vowel sound that",
@@ -129,7 +131,8 @@
         "contains two separate syllables."
       ],
       "answer": 1,
-      "explanation": "A diphthong involves a glide between vowel qualities in one syllable."
+      "explanation": "A diphthong involves a glide between vowel qualities in one syllable.",
+      "focusIndex": 2
     },
     {
       "question": "Which word begins with a consonant cluster?",
@@ -140,7 +143,8 @@
         "easy"
       ],
       "answer": 0,
-      "explanation": "School begins with the consonant sequence /sk/."
+      "explanation": "School begins with the consonant sequence /sk/.",
+      "focusIndex": 3
     },
     {
       "question": "Which word has the stress on the second syllable?",
@@ -151,7 +155,8 @@
         "begin"
       ],
       "answer": 3,
-      "explanation": "Begin is stressed on the second syllable: be-GIN."
+      "explanation": "Begin is stressed on the second syllable: be-GIN.",
+      "focusIndex": 4
     },
     {
       "question": "In the sentence “AMAKA submitted the form,” stressing AMAKA emphasises",
@@ -162,7 +167,8 @@
         "what was submitted."
       ],
       "answer": 0,
-      "explanation": "Emphatic stress on AMAKA contrasts the person who submitted it."
+      "explanation": "Emphatic stress on AMAKA contrasts the person who submitted it.",
+      "focusIndex": 5
     },
     {
       "question": "Which sound is a vowel?",
@@ -173,7 +179,8 @@
         "/t/"
       ],
       "answer": 1,
-      "explanation": "/e/ is a vowel; the other options are consonants."
+      "explanation": "/e/ is a vowel; the other options are consonants.",
+      "focusIndex": 6
     },
     {
       "question": "Which word rhymes with “light”?",
@@ -184,7 +191,8 @@
         "let"
       ],
       "answer": 2,
-      "explanation": "Bright shares the final rhyme /aɪt/ with light."
+      "explanation": "Bright shares the final rhyme /aɪt/ with light.",
+      "focusIndex": 0
     },
     {
       "question": "The initial consonant sound in “thin” is",
@@ -195,7 +203,8 @@
         "/θ/."
       ],
       "answer": 3,
-      "explanation": "Thin begins with the voiceless dental fricative /θ/."
+      "explanation": "Thin begins with the voiceless dental fricative /θ/.",
+      "focusIndex": 1
     },
     {
       "question": "Which word contains the diphthong heard in “boy”?",
@@ -206,7 +215,8 @@
         "book"
       ],
       "answer": 0,
-      "explanation": "Coin contains the /ɔɪ/ diphthong, as in boy."
+      "explanation": "Coin contains the /ɔɪ/ diphthong, as in boy.",
+      "focusIndex": 2
     },
     {
       "question": "Which word has the stress on the first syllable?",
@@ -217,7 +227,8 @@
         "arrive"
       ],
       "answer": 2,
-      "explanation": "Teacher is stressed on the first syllable: TEA-cher."
+      "explanation": "Teacher is stressed on the first syllable: TEA-cher.",
+      "focusIndex": 3
     },
     {
       "question": "Which pair begins with different consonant sounds?",
@@ -228,7 +239,8 @@
         "sip / zip"
       ],
       "answer": 0,
-      "explanation": "Van begins /v/ and fan begins /f/; the other pairs differ in the later vowel or voicing."
+      "explanation": "Van begins /v/ and fan begins /f/; the other pairs differ in the later vowel or voicing.",
+      "focusIndex": 4
     },
     {
       "question": "A monophthong is",
@@ -239,7 +251,8 @@
         "a vowel with a relatively steady quality."
       ],
       "answer": 3,
-      "explanation": "A monophthong does not glide between vowel qualities."
+      "explanation": "A monophthong does not glide between vowel qualities.",
+      "focusIndex": 5
     },
     {
       "question": "Which word ends with a consonant cluster?",
@@ -250,7 +263,8 @@
         "tea"
       ],
       "answer": 2,
-      "explanation": "Asked ends with the consonant sequence /skt/ in careful pronunciation."
+      "explanation": "Asked ends with the consonant sequence /skt/ in careful pronunciation.",
+      "focusIndex": 6
     },
     {
       "question": "The words “flour” and “flower” are commonly",
@@ -261,7 +275,8 @@
         "rhyming syllables with different stress."
       ],
       "answer": 1,
-      "explanation": "Flour and flower share pronunciation but differ in meaning and spelling."
+      "explanation": "Flour and flower share pronunciation but differ in meaning and spelling.",
+      "focusIndex": 0
     },
     {
       "question": "In “I wanted the RED bag,” emphatic stress on RED contrasts",
@@ -272,7 +287,8 @@
         "the person who carried it."
       ],
       "answer": 0,
-      "explanation": "The stressed colour word distinguishes red from another colour."
+      "explanation": "The stressed colour word distinguishes red from another colour.",
+      "focusIndex": 1
     },
     {
       "question": "Which word has its main stress on the final syllable?",
@@ -283,7 +299,8 @@
         "police"
       ],
       "answer": 3,
-      "explanation": "Police is commonly stressed on the second/final syllable: po-LICE."
+      "explanation": "Police is commonly stressed on the second/final syllable: po-LICE.",
+      "focusIndex": 2
     },
     {
       "question": "Which word contains the same first vowel sound as “bed”?",
@@ -294,7 +311,8 @@
         "bad"
       ],
       "answer": 0,
-      "explanation": "Said is pronounced with /e/ in standard English, as in bed."
+      "explanation": "Said is pronounced with /e/ in standard English, as in bed.",
+      "focusIndex": 3
     },
     {
       "question": "The consonant sound /m/ is produced with",
@@ -305,7 +323,8 @@
         "the lower lip against the upper teeth."
       ],
       "answer": 1,
-      "explanation": "/m/ is a voiced bilabial nasal."
+      "explanation": "/m/ is a voiced bilabial nasal.",
+      "focusIndex": 4
     },
     {
       "question": "In connected speech, intonation refers mainly to",
@@ -316,7 +335,8 @@
         "the silence between paragraphs."
       ],
       "answer": 2,
-      "explanation": "Intonation is pitch movement across an utterance."
+      "explanation": "Intonation is pitch movement across an utterance.",
+      "focusIndex": 5
     },
     {
       "question": "Which option identifies the sound feature correctly? which word contains the same vowel sound as “seat”?",
@@ -327,7 +347,8 @@
         "machine"
       ],
       "answer": 3,
-      "explanation": "Machine and seat contain the long /iː/ vowel in standard pronunciation. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Machine and seat contain the long /iː/ vowel in standard pronunciation. Apply the relevant syllabus point: JAMB asks candidates to distinguish vowel types, consonants and correct accentuation in individual words and connected speech.",
+      "focusIndex": 6
     },
     {
       "question": "Which option identifies the sound feature correctly? which pair is a pair of homophones?",
@@ -338,7 +359,8 @@
         "cat / cut"
       ],
       "answer": 0,
-      "explanation": "Right and write are pronounced alike but have different meanings and spellings. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Right and write are pronounced alike but have different meanings and spellings. Apply the relevant syllabus point: Vowels are produced without a significant obstruction in the vocal tract; monophthongs have a steady vowel quality, while diphthongs glide between qualities.",
+      "focusIndex": 0
     },
     {
       "question": "Which option identifies the sound feature correctly? a diphthong is a vowel sound that",
@@ -349,7 +371,8 @@
         "contains two separate syllables."
       ],
       "answer": 2,
-      "explanation": "A diphthong involves a glide between vowel qualities in one syllable. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "A diphthong involves a glide between vowel qualities in one syllable. Apply the relevant syllabus point: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings.",
+      "focusIndex": 1
     },
     {
       "question": "Which option identifies the sound feature correctly? which word begins with a consonant cluster?",
@@ -360,7 +383,8 @@
         "easy"
       ],
       "answer": 0,
-      "explanation": "School begins with the consonant sequence /sk/. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "School begins with the consonant sequence /sk/. Apply the relevant syllabus point: A rhyme shares a sound pattern; homophones sound alike but have different meanings and often spellings.",
+      "focusIndex": 2
     },
     {
       "question": "Which option identifies the sound feature correctly? which word has the stress on the second syllable?",
@@ -371,7 +395,8 @@
         "begin"
       ],
       "answer": 3,
-      "explanation": "Begin is stressed on the second syllable: be-GIN. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Begin is stressed on the second syllable: be-GIN. Apply the relevant syllabus point: Word stress makes one syllable more prominent; learn common stress patterns in monosyllabic and polysyllabic words.",
+      "focusIndex": 3
     },
     {
       "question": "Which option identifies the sound feature correctly? in the sentence “AMAKA submitted the form,” stressing AMAKA emphasises",
@@ -382,7 +407,8 @@
         "what was submitted."
       ],
       "answer": 2,
-      "explanation": "Emphatic stress on AMAKA contrasts the person who submitted it. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Emphatic stress on AMAKA contrasts the person who submitted it. Apply the relevant syllabus point: Emphatic stress highlights one word in connected speech and changes the contrast or implied meaning.",
+      "focusIndex": 4
     },
     {
       "question": "Which option identifies the sound feature correctly? which sound is a vowel?",
@@ -393,7 +419,8 @@
         "/t/"
       ],
       "answer": 1,
-      "explanation": "/e/ is a vowel; the other options are consonants. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "/e/ is a vowel; the other options are consonants. Apply the relevant syllabus point: Intonation is the rise and fall of pitch across speech; use pronunciation evidence, not spelling alone.",
+      "focusIndex": 5
     },
     {
       "question": "Which option identifies the sound feature correctly? which word rhymes with “light”?",
@@ -404,7 +431,8 @@
         "let"
       ],
       "answer": 0,
-      "explanation": "Bright shares the final rhyme /aɪt/ with light. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Bright shares the final rhyme /aɪt/ with light. Apply the relevant syllabus point: JAMB asks candidates to distinguish vowel types, consonants and correct accentuation in individual words and connected speech.",
+      "focusIndex": 6
     },
     {
       "question": "Which option identifies the sound feature correctly? the initial consonant sound in “thin” is",
@@ -415,7 +443,8 @@
         "/θ/."
       ],
       "answer": 3,
-      "explanation": "Thin begins with the voiceless dental fricative /θ/. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Thin begins with the voiceless dental fricative /θ/. Apply the relevant syllabus point: Vowels are produced without a significant obstruction in the vocal tract; monophthongs have a steady vowel quality, while diphthongs glide between qualities.",
+      "focusIndex": 0
     },
     {
       "question": "Which option identifies the sound feature correctly? which word contains the diphthong heard in “boy”?",
@@ -426,7 +455,8 @@
         "book"
       ],
       "answer": 0,
-      "explanation": "Coin contains the /ɔɪ/ diphthong, as in boy. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Coin contains the /ɔɪ/ diphthong, as in boy. Apply the relevant syllabus point: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings.",
+      "focusIndex": 1
     },
     {
       "question": "Which option identifies the sound feature correctly? which word has the stress on the first syllable?",
@@ -437,7 +467,8 @@
         "arrive"
       ],
       "answer": 1,
-      "explanation": "Teacher is stressed on the first syllable: TEA-cher. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Teacher is stressed on the first syllable: TEA-cher. Apply the relevant syllabus point: A rhyme shares a sound pattern; homophones sound alike but have different meanings and often spellings.",
+      "focusIndex": 2
     },
     {
       "question": "Which option identifies the sound feature correctly? which pair begins with different consonant sounds?",
@@ -448,7 +479,8 @@
         "sip / zip"
       ],
       "answer": 2,
-      "explanation": "Van begins /v/ and fan begins /f/; the other pairs differ in the later vowel or voicing. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Van begins /v/ and fan begins /f/; the other pairs differ in the later vowel or voicing. Apply the relevant syllabus point: Word stress makes one syllable more prominent; learn common stress patterns in monosyllabic and polysyllabic words.",
+      "focusIndex": 3
     },
     {
       "question": "Which option identifies the sound feature correctly? a monophthong is",
@@ -459,7 +491,8 @@
         "a vowel with a relatively steady quality."
       ],
       "answer": 3,
-      "explanation": "A monophthong does not glide between vowel qualities. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "A monophthong does not glide between vowel qualities. Apply the relevant syllabus point: Emphatic stress highlights one word in connected speech and changes the contrast or implied meaning.",
+      "focusIndex": 4
     },
     {
       "question": "Which option identifies the sound feature correctly? which word ends with a consonant cluster?",
@@ -470,7 +503,8 @@
         "tea"
       ],
       "answer": 0,
-      "explanation": "Asked ends with the consonant sequence /skt/ in careful pronunciation. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Asked ends with the consonant sequence /skt/ in careful pronunciation. Apply the relevant syllabus point: Intonation is the rise and fall of pitch across speech; use pronunciation evidence, not spelling alone.",
+      "focusIndex": 5
     },
     {
       "question": "Which option identifies the sound feature correctly? the words “flour” and “flower” are commonly",
@@ -481,7 +515,8 @@
         "rhyming syllables with different stress."
       ],
       "answer": 2,
-      "explanation": "Flour and flower share pronunciation but differ in meaning and spelling. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Flour and flower share pronunciation but differ in meaning and spelling. Apply the relevant syllabus point: JAMB asks candidates to distinguish vowel types, consonants and correct accentuation in individual words and connected speech.",
+      "focusIndex": 6
     },
     {
       "question": "Which option identifies the sound feature correctly? in “I wanted the RED bag,” emphatic stress on RED contrasts",
@@ -492,7 +527,8 @@
         "the person who carried it."
       ],
       "answer": 0,
-      "explanation": "The stressed colour word distinguishes red from another colour. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "The stressed colour word distinguishes red from another colour. Apply the relevant syllabus point: Vowels are produced without a significant obstruction in the vocal tract; monophthongs have a steady vowel quality, while diphthongs glide between qualities.",
+      "focusIndex": 0
     },
     {
       "question": "Which option identifies the sound feature correctly? which word has its main stress on the final syllable?",
@@ -503,7 +539,8 @@
         "police"
       ],
       "answer": 3,
-      "explanation": "Police is commonly stressed on the second/final syllable: po-LICE. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Police is commonly stressed on the second/final syllable: po-LICE. Apply the relevant syllabus point: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings.",
+      "focusIndex": 1
     },
     {
       "question": "Which option identifies the sound feature correctly? which word contains the same first vowel sound as “bed”?",
@@ -514,7 +551,8 @@
         "bad"
       ],
       "answer": 2,
-      "explanation": "Said is pronounced with /e/ in standard English, as in bed. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Said is pronounced with /e/ in standard English, as in bed. Apply the relevant syllabus point: A rhyme shares a sound pattern; homophones sound alike but have different meanings and often spellings.",
+      "focusIndex": 2
     },
     {
       "question": "Which option identifies the sound feature correctly? the consonant sound /m/ is produced with",
@@ -525,7 +563,8 @@
         "the lower lip against the upper teeth."
       ],
       "answer": 1,
-      "explanation": "/m/ is a voiced bilabial nasal. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "/m/ is a voiced bilabial nasal. Apply the relevant syllabus point: Word stress makes one syllable more prominent; learn common stress patterns in monosyllabic and polysyllabic words.",
+      "focusIndex": 3
     },
     {
       "question": "Which option identifies the sound feature correctly? in connected speech, intonation refers mainly to",
@@ -536,7 +575,8 @@
         "the silence between paragraphs."
       ],
       "answer": 0,
-      "explanation": "Intonation is pitch movement across an utterance. Apply the same principle in this syllabus area: Consonants involve obstruction or narrowing; identify sound contrasts and consonant clusters at word beginnings or endings."
+      "explanation": "Intonation is pitch movement across an utterance. Apply the relevant syllabus point: Emphatic stress highlights one word in connected speech and changes the contrast or implied meaning.",
+      "focusIndex": 4
     }
   ]
 }

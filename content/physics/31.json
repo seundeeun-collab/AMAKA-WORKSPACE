@@ -91,68 +91,74 @@
     {
       "question": "Which statement about this syllabus point is correct? Current Electricity — A phone charger circuit.",
       "options": [
-        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
+      "answer": 2,
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Current Electricity — A phone charger circuit.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "Ohm’s law V = IR applies when temperature and other physical conditions remain constant."
       ],
       "answer": 3,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Current Electricity — A phone charger circuit.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Series resistances add;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Current Electricity — A phone charger circuit.",
       "options": [
         "parallel conductances add, so 1/Rₜ = Σ(1/R).",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity."
+      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Current Electricity — A phone charger circuit.",
       "options": [
-        "A scalar always has a direction.",
-        "Kirchhoff’s junction rule expresses charge conservation;",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Kirchhoff’s junction rule expresses charge conservation;"
       ],
-      "answer": 1,
-      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity."
+      "answer": 3,
+      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Current Electricity — A phone charger circuit.",
       "options": [
-        "loop rule expresses energy conservation.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "loop rule expresses energy conservation.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity."
+      "answer": 2,
+      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Current Electricity — A phone charger circuit.",
@@ -163,172 +169,188 @@
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Current Electricity — A phone charger circuit.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant."
-      ],
-      "answer": 3,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Current Electricity — A phone charger circuit.",
-      "options": [
-        "A scalar always has a direction.",
-        "Series resistances add;",
+        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Current Electricity — A phone charger circuit.",
+      "options": [
+        "Series resistances add;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Current Electricity — A phone charger circuit.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "parallel conductances add, so 1/Rₜ = Σ(1/R).",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity."
+      "answer": 1,
+      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Current Electricity — Two bulbs connected in series and parallel.",
       "options": [
-        "Kirchhoff’s junction rule expresses charge conservation;",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Kirchhoff’s junction rule expresses charge conservation;"
       ],
-      "answer": 0,
-      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity."
+      "answer": 3,
+      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Current Electricity — Two bulbs connected in series and parallel.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "loop rule expresses energy conservation."
+        "Changing a unit changes the physical quantity itself.",
+        "loop rule expresses energy conservation.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity."
+      "answer": 2,
+      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Current Electricity — Two bulbs connected in series and parallel.",
       "options": [
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals."
       ],
-      "answer": 2,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
+      "answer": 3,
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Current Electricity — Two bulbs connected in series and parallel.",
       "options": [
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant."
-      ],
-      "answer": 3,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Current Electricity — Two bulbs connected in series and parallel.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Series resistances add;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Current Electricity — Two bulbs connected in series and parallel.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "parallel conductances add, so 1/Rₜ = Σ(1/R)."
-      ],
-      "answer": 3,
-      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Current Electricity — Two bulbs connected in series and parallel.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Kirchhoff’s junction rule expresses charge conservation;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which definition matches the term being tested? Current Electricity — Two bulbs connected in series and parallel.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "loop rule expresses energy conservation."
-      ],
-      "answer": 3,
-      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Current Electricity — Two bulbs connected in series and parallel.",
-      "options": [
-        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Current Electricity — Two bulbs connected in series and parallel.",
-      "options": [
         "Ohm’s law V = IR applies when temperature and other physical conditions remain constant.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Series resistances add;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "A scalar always has a direction.",
-        "parallel conductances add, so 1/Rₜ = Σ(1/R).",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity."
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Current Electricity — Two bulbs connected in series and parallel.",
+      "options": [
+        "A scalar always has a direction.",
+        "Series resistances add;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Current Electricity — Two bulbs connected in series and parallel.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "parallel conductances add, so 1/Rₜ = Σ(1/R).",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Current Electricity — Two bulbs connected in series and parallel.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Kirchhoff’s junction rule expresses charge conservation;"
+      ],
+      "answer": 3,
+      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Current Electricity — Two bulbs connected in series and parallel.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "loop rule expresses energy conservation.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Current Electricity — Two bulbs connected in series and parallel.",
+      "options": [
+        "A scalar always has a direction.",
+        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Current Electricity — Two bulbs connected in series and parallel.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant."
+      ],
+      "answer": 3,
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Series resistances add;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "parallel conductances add, so 1/Rₜ = Σ(1/R).",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Current Electricity — Measuring current with an ammeter.",
@@ -339,21 +361,167 @@
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity."
+      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Current Electricity — Measuring current with an ammeter.",
       "options": [
         "A scalar always has a direction.",
-        "loop rule expresses energy conservation.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "loop rule expresses energy conservation."
       ],
-      "answer": 1,
-      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity."
+      "answer": 3,
+      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Series resistances add;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which definition matches the term being tested? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "parallel conductances add, so 1/Rₜ = Σ(1/R)."
+      ],
+      "answer": 3,
+      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Kirchhoff’s junction rule expresses charge conservation;"
+      ],
+      "answer": 3,
+      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Current Electricity — Measuring current with an ammeter.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "loop rule expresses energy conservation."
+      ],
+      "answer": 3,
+      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals."
+      ],
+      "answer": 3,
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Series resistances add;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "parallel conductances add, so 1/Rₜ = Σ(1/R).",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Kirchhoff’s junction rule expresses charge conservation;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "loop rule expresses energy conservation.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
       "options": [
         "conventional current flows from positive to negative outside a source, opposite to electron drift in metals.",
         "Changing a unit changes the physical quantity itself.",
@@ -361,161 +529,32 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant."
-      ],
-      "answer": 3,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "Series resistances add;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which definition matches the term being tested? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "parallel conductances add, so 1/Rₜ = Σ(1/R).",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "A scalar always has a direction.",
-        "Kirchhoff’s junction rule expresses charge conservation;",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Current Electricity — Measuring current with an ammeter.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "loop rule expresses energy conservation.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals."
-      ],
-      "answer": 3,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Series resistances add;",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "parallel conductances add, so 1/Rₜ = Σ(1/R).",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "parallel conductances add, so 1/Rₜ = Σ(1/R). This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Kirchhoff’s junction rule expresses charge conservation;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Kirchhoff’s junction rule expresses charge conservation; This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "loop rule expresses energy conservation.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "loop rule expresses energy conservation. This is the syllabus point being tested in Current Electricity."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "conventional current flows from positive to negative outside a source, opposite to electron drift in metals."
-      ],
-      "answer": 3,
-      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity."
+      "explanation": "conventional current flows from positive to negative outside a source, opposite to electron drift in metals. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant."
+        "Ohm’s law V = IR applies when temperature and other physical conditions remain constant.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity."
+      "answer": 2,
+      "explanation": "Ohm’s law V = IR applies when temperature and other physical conditions remain constant. This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Current Electricity — when interpreting a JAMB practical or diagram for Current Electricity.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Series resistances add;",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity."
+      "answer": 1,
+      "explanation": "Series resistances add; This is the syllabus point being tested in Current Electricity.",
+      "focusIndex": 2
     },
     {
       "question": "A 12 V battery drives 3 A through a resistor. Find its resistance.",
@@ -526,7 +565,8 @@
         "5 Ω"
       ],
       "answer": 0,
-      "explanation": "R=V/I=12/3=4 Ω."
+      "explanation": "R=V/I=12/3=4 Ω.",
+      "focusIndex": 2
     }
   ]
 }

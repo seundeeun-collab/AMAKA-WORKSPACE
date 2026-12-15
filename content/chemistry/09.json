@@ -91,35 +91,38 @@
     {
       "question": "Which statement about this syllabus point is correct? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Strong acids ionise almost completely;",
         "A catalyst changes the equilibrium constant.",
+        "Strong acids ionise almost completely;",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 1,
-      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
-        "concentration and strength are different ideas.",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "concentration and strength are different ideas."
       ],
-      "answer": 0,
-      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 3,
+      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 2,
-      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
@@ -130,252 +133,191 @@
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
         "acid + carbonate → salt + water + carbon dioxide.",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 0,
-      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 1,
+      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
         "Indicators change colour over pH ranges;",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "titration determines an unknown concentration using a measured endpoint.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation."
       ],
       "answer": 2,
-      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "Strong acids ionise almost completely;",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Strong acids ionise almost completely;"
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "concentration and strength are different ideas."
-      ],
-      "answer": 3,
-      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
-      "options": [
-        "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
+        "concentration and strength are different ideas.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 0,
-      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Acids Bases and Salts — Lime reducing soil acidity on a farm.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Acid + base → salt + water;"
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Acid + base → salt + water;",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 2,
+      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "acid + carbonate → salt + water + carbon dioxide.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Indicators change colour over pH ranges;",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 1,
-      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "titration determines an unknown concentration using a measured endpoint.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "titration determines an unknown concentration using a measured endpoint.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
         "Strong acids ionise almost completely;",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation."
       ],
       "answer": 0,
-      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "concentration and strength are different ideas.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation."
       ],
       "answer": 2,
-      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
         "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
+        "Subscripts may be changed to balance an equation.",
         "Acid + base → salt + water;",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 0,
-      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 1,
+      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "acid + carbonate → salt + water + carbon dioxide.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Acids Bases and Salts — Antacid neutralising excess stomach acid.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Indicators change colour over pH ranges;"
-      ],
-      "answer": 3,
-      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Acids Bases and Salts — Titrating vinegar with standard alkali.",
-      "options": [
-        "titration determines an unknown concentration using a measured endpoint.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Acids Bases and Salts — Titrating vinegar with standard alkali.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Strong acids ionise almost completely;",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Acids Bases and Salts — Titrating vinegar with standard alkali.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "concentration and strength are different ideas."
-      ],
-      "answer": 3,
-      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Acids Bases and Salts — Titrating vinegar with standard alkali.",
-      "options": [
-        "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Acids Bases and Salts — Titrating vinegar with standard alkali.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Acid + base → salt + water;",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Acids Bases and Salts — Titrating vinegar with standard alkali.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "acid + carbonate → salt + water + carbon dioxide.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Acids Bases and Salts — Titrating vinegar with standard alkali.",
       "options": [
         "Indicators change colour over pH ranges;",
         "Atoms are destroyed when a balanced reaction occurs.",
@@ -383,40 +325,128 @@
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 0,
-      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "titration determines an unknown concentration using a measured endpoint.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "Strong acids ionise almost completely;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "concentration and strength are different ideas.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "Acid + base → salt + water;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "acid + carbonate → salt + water + carbon dioxide.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Acids Bases and Salts — Titrating vinegar with standard alkali.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Indicators change colour over pH ranges;"
+      ],
+      "answer": 3,
+      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Acids Bases and Salts — Titrating vinegar with standard alkali.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
         "titration determines an unknown concentration using a measured endpoint."
       ],
       "answer": 3,
-      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Acids Bases and Salts — Titrating vinegar with standard alkali.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Strong acids ionise almost completely;",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation."
       ],
       "answer": 2,
-      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Acids Bases and Salts — Titrating vinegar with standard alkali.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "concentration and strength are different ideas.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
@@ -427,95 +457,104 @@
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 0,
-      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Acid + base → salt + water;"
+        "Acid + base → salt + water;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 1,
+      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "acid + carbonate → salt + water + carbon dioxide.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "acid + carbonate → salt + water + carbon dioxide. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Indicators change colour over pH ranges;",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Indicators change colour over pH ranges;"
       ],
-      "answer": 1,
-      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 3,
+      "explanation": "Indicators change colour over pH ranges; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "titration determines an unknown concentration using a measured endpoint.",
         "Subscripts may be changed to balance an equation.",
+        "titration determines an unknown concentration using a measured endpoint.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 1,
-      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "titration determines an unknown concentration using a measured endpoint. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Strong acids ionise almost completely;",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 1,
+      "explanation": "Strong acids ionise almost completely; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "concentration and strength are different ideas.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 0,
+      "explanation": "concentration and strength are different ideas. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
         "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts."
+      "explanation": "pH < 7 is acidic, pH = 7 neutral and pH > 7 alkaline at 25°C. This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Acids Bases and Salts — when interpreting a JAMB practical or diagram for Acids Bases and Salts.",
       "options": [
-        "Acid + base → salt + water;",
         "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Acid + base → salt + water;"
       ],
-      "answer": 0,
-      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts."
+      "answer": 3,
+      "explanation": "Acid + base → salt + water; This is the syllabus point being tested in Acids Bases and Salts.",
+      "focusIndex": 2
     },
     {
       "question": "25 cm³ of 0.10 mol dm⁻³ acid neutralises 20 cm³ alkali in a 1:1 reaction. Find alkali concentration.",
@@ -526,7 +565,8 @@
         "1.125 mol dm⁻³"
       ],
       "answer": 0,
-      "explanation": "C₁V₁=C₂V₂; C₂=(0.10×25)/20=0.125 mol dm⁻³."
+      "explanation": "C₁V₁=C₂V₂; C₂=(0.10×25)/20=0.125 mol dm⁻³.",
+      "focusIndex": 2
     }
   ]
 }

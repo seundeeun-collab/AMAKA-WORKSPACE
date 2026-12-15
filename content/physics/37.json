@@ -97,73 +97,80 @@
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
       "options": [
-        "A scalar always has a direction.",
-        "non-electrolytes do not conduct appreciably in solution.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "non-electrolytes do not conduct appreciably in solution.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "Electrolysis uses direct current to drive chemical change;"
       ],
       "answer": 3,
-      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "cations move to the cathode and anions to the anode.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
+      "options": [
+        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Gases conduct when ionised;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
+      "options": [
+        "discharge depends on pressure, voltage and gas type.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It."
-      ],
-      "answer": 3,
-      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
-      "options": [
-        "Gases conduct when ionised;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "discharge depends on pressure, voltage and gas type.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
@@ -174,84 +181,92 @@
         "Electrolytes conduct through mobile ions;"
       ],
       "answer": 3,
-      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
       "options": [
-        "non-electrolytes do not conduct appreciably in solution.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "non-electrolytes do not conduct appreciably in solution.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Conduction of Electricity Through Liquids and Gases — Electroplating a metal item.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Electrolysis uses direct current to drive chemical change;",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Electrolysis uses direct current to drive chemical change;"
       ],
-      "answer": 2,
-      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 3,
+      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "cations move to the cathode and anions to the anode.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "cations move to the cathode and anions to the anode."
       ],
-      "answer": 1,
-      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 3,
+      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It."
       ],
-      "answer": 1,
-      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 3,
+      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Gases conduct when ionised;"
       ],
       "answer": 3,
-      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "discharge depends on pressure, voltage and gas type.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Electrolytes conduct through mobile ions;"
+        "The result is independent of the stated conditions.",
+        "Electrolytes conduct through mobile ions;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 2,
+      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
@@ -262,260 +277,284 @@
         "non-electrolytes do not conduct appreciably in solution."
       ],
       "answer": 3,
-      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Electrolysis uses direct current to drive chemical change;",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
+        "A scalar always has a direction.",
         "cations move to the cathode and anions to the anode.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 2,
+      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Conduction of Electricity Through Liquids and Gases — Electrolysis of copper(II) sulfate solution.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "Gases conduct when ionised;"
       ],
       "answer": 3,
-      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "discharge depends on pressure, voltage and gas type."
+        "discharge depends on pressure, voltage and gas type.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 2,
+      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Electrolytes conduct through mobile ions;",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "non-electrolytes do not conduct appreciably in solution.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
-        "A scalar always has a direction.",
+        "Electrolysis uses direct current to drive chemical change;",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Electrolysis uses direct current to drive chemical change;"
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 0,
+      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "cations move to the cathode and anions to the anode."
+        "cations move to the cathode and anions to the anode.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
         "A scalar always has a direction.",
+        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 2,
+      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Gases conduct when ionised;",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Gases conduct when ionised;"
       ],
-      "answer": 1,
-      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 3,
+      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "discharge depends on pressure, voltage and gas type.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
-      "options": [
-        "Electrolytes conduct through mobile ions;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
-      "options": [
         "Changing a unit changes the physical quantity itself.",
-        "non-electrolytes do not conduct appreciably in solution.",
+        "discharge depends on pressure, voltage and gas type.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Electrolytes conduct through mobile ions;"
+      ],
+      "answer": 3,
+      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Conduction of Electricity Through Liquids and Gases — A neon sign glowing after gas discharge.",
+      "options": [
+        "non-electrolytes do not conduct appreciably in solution.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
         "The result is independent of the stated conditions.",
         "Electrolysis uses direct current to drive chemical change;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "cations move to the cathode and anions to the anode.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
+      "options": [
+        "cations move to the cathode and anions to the anode.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
+      "options": [
+        "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Faraday’s first law: deposited mass is proportional to charge passed, m ∝ It. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
-        "Gases conduct when ionised;",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Gases conduct when ionised;",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 2,
+      "explanation": "Gases conduct when ionised; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "discharge depends on pressure, voltage and gas type.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 0,
+      "explanation": "discharge depends on pressure, voltage and gas type. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
-        "A scalar always has a direction.",
         "Electrolytes conduct through mobile ions;",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 0,
+      "explanation": "Electrolytes conduct through mobile ions; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
-        "non-electrolytes do not conduct appreciably in solution.",
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "non-electrolytes do not conduct appreciably in solution.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 2,
+      "explanation": "non-electrolytes do not conduct appreciably in solution. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
-        "Electrolysis uses direct current to drive chemical change;",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Electrolysis uses direct current to drive chemical change;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 1,
+      "explanation": "Electrolysis uses direct current to drive chemical change; This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Conduction of Electricity Through Liquids and Gases — when interpreting a JAMB practical or diagram for Conduction of Electricity Through Liquids and Gases.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "cations move to the cathode and anions to the anode.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "cations move to the cathode and anions to the anode."
       ],
-      "answer": 2,
-      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases."
+      "answer": 3,
+      "explanation": "cations move to the cathode and anions to the anode. This is the syllabus point being tested in Conduction of Electricity Through Liquids and Gases.",
+      "focusIndex": 1
     },
     {
       "question": "A 2 A current passes for 5 min. How much charge flows?",
@@ -526,7 +565,8 @@
         "601 C"
       ],
       "answer": 0,
-      "explanation": "Q=It=2×(5×60)=600 C."
+      "explanation": "Q=It=2×(5×60)=600 C.",
+      "focusIndex": 2
     }
   ]
 }

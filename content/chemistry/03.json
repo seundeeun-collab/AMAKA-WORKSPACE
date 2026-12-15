@@ -91,68 +91,74 @@
     {
       "question": "Which statement about this syllabus point is correct? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Gas particles move randomly;",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Gas particles move randomly;"
       ],
-      "answer": 1,
-      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "collisions with container walls create pressure.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "collisions with container walls create pressure."
       ],
-      "answer": 0,
-      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "At constant temperature, pressure and volume are inversely related;",
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
+        "At constant temperature, pressure and volume are inversely related;",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 0,
-      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "at constant pressure, gas volume is proportional to kelvin temperature.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 2,
-      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 0,
+      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "At constant volume, gas pressure is proportional to kelvin temperature.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "At constant volume, gas pressure is proportional to kelvin temperature."
       ],
-      "answer": 0,
-      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "Never substitute Celsius in gas-law ratios."
+        "Never substitute Celsius in gas-law ratios.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 1,
+      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
@@ -163,120 +169,215 @@
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Gas particles move randomly;",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 1,
+      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "collisions with container walls create pressure.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 1,
+      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Kinetic Theory of Matter and Gas Laws — Air compressed by a bicycle pump.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "At constant temperature, pressure and volume are inversely related;",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "At constant temperature, pressure and volume are inversely related;"
       ],
-      "answer": 2,
-      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
+        "at constant pressure, gas volume is proportional to kelvin temperature.",
         "A catalyst changes the equilibrium constant.",
-        "at constant pressure, gas volume is proportional to kelvin temperature."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 0,
+      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "At constant volume, gas pressure is proportional to kelvin temperature.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 1,
+      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "Never substitute Celsius in gas-law ratios.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 2,
-      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 1,
+      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Diffusion is faster at higher temperature and for lower-molar-mass gases.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Diffusion is faster at higher temperature and for lower-molar-mass gases.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Gas particles move randomly;",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 0,
-      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 1,
+      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "collisions with container walls create pressure.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "At constant temperature, pressure and volume are inversely related;"
+        "At constant temperature, pressure and volume are inversely related;",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
+      "options": [
+        "at constant pressure, gas volume is proportional to kelvin temperature.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
+      "options": [
+        "At constant volume, gas pressure is proportional to kelvin temperature.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Never substitute Celsius in gas-law ratios."
+      ],
+      "answer": 3,
+      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
+      "options": [
+        "Diffusion is faster at higher temperature and for lower-molar-mass gases.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
+      "options": [
+        "Gas particles move randomly;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "collisions with container walls create pressure."
+      ],
+      "answer": 3,
+      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
+      "options": [
+        "At constant temperature, pressure and volume are inversely related;",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
@@ -284,238 +385,176 @@
         "at constant pressure, gas volume is proportional to kelvin temperature."
       ],
       "answer": 3,
-      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "At constant volume, gas pressure is proportional to kelvin temperature.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Kinetic Theory of Matter and Gas Laws — A sealed aerosol can warming in the sun.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Never substitute Celsius in gas-law ratios."
-      ],
-      "answer": 3,
-      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "Diffusion is faster at higher temperature and for lower-molar-mass gases."
-      ],
-      "answer": 3,
-      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Gas particles move randomly;",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "collisions with container walls create pressure."
-      ],
-      "answer": 3,
-      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "At constant temperature, pressure and volume are inversely related;",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 2,
-      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "at constant pressure, gas volume is proportional to kelvin temperature.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 2,
-      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "At constant volume, gas pressure is proportional to kelvin temperature.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "At constant volume, gas pressure is proportional to kelvin temperature.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 1,
-      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Never substitute Celsius in gas-law ratios.",
         "A catalyst changes the equilibrium constant.",
+        "Never substitute Celsius in gas-law ratios.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
       "options": [
-        "Diffusion is faster at higher temperature and for lower-molar-mass gases.",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Diffusion is faster at higher temperature and for lower-molar-mass gases."
       ],
-      "answer": 0,
-      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Gas particles move randomly;",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Gas particles move randomly;"
       ],
-      "answer": 2,
-      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Kinetic Theory of Matter and Gas Laws — Perfume spreading across a room.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "collisions with container walls create pressure.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "collisions with container walls create pressure."
       ],
-      "answer": 2,
-      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
-        "At constant temperature, pressure and volume are inversely related;",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "At constant temperature, pressure and volume are inversely related;",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "at constant pressure, gas volume is proportional to kelvin temperature.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "at constant pressure, gas volume is proportional to kelvin temperature."
       ],
-      "answer": 1,
-      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 3,
+      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "At constant volume, gas pressure is proportional to kelvin temperature."
+        "At constant volume, gas pressure is proportional to kelvin temperature.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "At constant volume, gas pressure is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
         "Never substitute Celsius in gas-law ratios.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 0,
-      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "explanation": "Never substitute Celsius in gas-law ratios. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
-        "Diffusion is faster at higher temperature and for lower-molar-mass gases.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Diffusion is faster at higher temperature and for lower-molar-mass gases.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 0,
-      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "Diffusion is faster at higher temperature and for lower-molar-mass gases. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
         "Gas particles move randomly;",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "explanation": "Gas particles move randomly; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "collisions with container walls create pressure."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "collisions with container walls create pressure.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 2,
+      "explanation": "collisions with container walls create pressure. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "At constant temperature, pressure and volume are inversely related;",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 0,
+      "explanation": "At constant temperature, pressure and volume are inversely related; This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Kinetic Theory of Matter and Gas Laws — when interpreting a JAMB practical or diagram for Kinetic Theory of Matter and Gas Laws.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "at constant pressure, gas volume is proportional to kelvin temperature.",
         "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws."
+      "answer": 0,
+      "explanation": "at constant pressure, gas volume is proportional to kelvin temperature. This is the syllabus point being tested in Kinetic Theory of Matter and Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "A gas at 300 K occupies 2 L. What volume at 450 K at constant pressure?",
@@ -526,7 +565,8 @@
         "4 L"
       ],
       "answer": 0,
-      "explanation": "V₂=V₁T₂/T₁=2×450/300=3 L."
+      "explanation": "V₂=V₁T₂/T₁=2×450/300=3 L.",
+      "focusIndex": 2
     }
   ]
 }

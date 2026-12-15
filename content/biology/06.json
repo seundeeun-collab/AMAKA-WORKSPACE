@@ -91,16 +91,305 @@
     {
       "question": "Which statement about this syllabus point is correct? Transport — Blood carrying oxygen during a football match.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
         "Mammalian blood consists of plasma, red cells, white cells and platelets;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport."
+      "answer": 0,
+      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "vessels include arteries, veins and capillaries.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "The heart pumps blood in a double circulation;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "valves prevent backflow."
+      ],
+      "answer": 3,
+      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "In plants, transpiration pull moves water through xylem;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates manufactured food from sources to sinks.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Distinguish diffusion, osmosis and active transport;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "osmosis is water movement across a selectively permeable membrane.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "Mammalian blood consists of plasma, red cells, white cells and platelets;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Transport — Blood carrying oxygen during a football match.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "vessels include arteries, veins and capillaries.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "The heart pumps blood in a double circulation;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "valves prevent backflow.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "In plants, transpiration pull moves water through xylem;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates manufactured food from sources to sinks.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Distinguish diffusion, osmosis and active transport;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "osmosis is water movement across a selectively permeable membrane."
+      ],
+      "answer": 3,
+      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Mammalian blood consists of plasma, red cells, white cells and platelets;"
+      ],
+      "answer": 3,
+      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "vessels include arteries, veins and capillaries."
+      ],
+      "answer": 3,
+      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "The heart pumps blood in a double circulation;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Transport — Water moving up a cassava plant on a sunny day.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "valves prevent backflow."
+      ],
+      "answer": 3,
+      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Transport — A raisin swelling in water.",
+      "options": [
+        "In plants, transpiration pull moves water through xylem;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Transport — A raisin swelling in water.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates manufactured food from sources to sinks."
+      ],
+      "answer": 3,
+      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Transport — A raisin swelling in water.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Distinguish diffusion, osmosis and active transport;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Transport — A raisin swelling in water.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "osmosis is water movement across a selectively permeable membrane."
+      ],
+      "answer": 3,
+      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Transport — A raisin swelling in water.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Mammalian blood consists of plasma, red cells, white cells and platelets;",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Transport — A raisin swelling in water.",
       "options": [
         "vessels include arteries, veins and capillaries.",
         "An individual changes its genes because it needs to adapt.",
@@ -108,425 +397,176 @@
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "The heart pumps blood in a double circulation;",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "valves prevent backflow.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 1,
-      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "In plants, transpiration pull moves water through xylem;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "phloem translocates manufactured food from sources to sinks.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 1,
-      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "Distinguish diffusion, osmosis and active transport;",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which definition matches the term being tested? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "osmosis is water movement across a selectively permeable membrane."
-      ],
-      "answer": 3,
-      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "Mammalian blood consists of plasma, red cells, white cells and platelets;",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Transport — Blood carrying oxygen during a football match.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "vessels include arteries, veins and capillaries."
-      ],
-      "answer": 3,
-      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "The heart pumps blood in a double circulation;",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "valves prevent backflow."
-      ],
-      "answer": 3,
-      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "In plants, transpiration pull moves water through xylem;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "phloem translocates manufactured food from sources to sinks.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "Distinguish diffusion, osmosis and active transport;",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "osmosis is water movement across a selectively permeable membrane."
-      ],
-      "answer": 3,
-      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "Mammalian blood consists of plasma, red cells, white cells and platelets;"
-      ],
-      "answer": 3,
-      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which definition matches the term being tested? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "vessels include arteries, veins and capillaries."
-      ],
-      "answer": 3,
-      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "The heart pumps blood in a double circulation;",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Transport — Water moving up a cassava plant on a sunny day.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "valves prevent backflow.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 1,
-      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Transport — A raisin swelling in water.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "In plants, transpiration pull moves water through xylem;",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 1,
-      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Transport — A raisin swelling in water.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "phloem translocates manufactured food from sources to sinks.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Transport — A raisin swelling in water.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "Distinguish diffusion, osmosis and active transport;"
-      ],
-      "answer": 3,
-      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Transport — A raisin swelling in water.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "osmosis is water movement across a selectively permeable membrane.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 2,
-      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Transport — A raisin swelling in water.",
-      "options": [
-        "Mammalian blood consists of plasma, red cells, white cells and platelets;",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Transport — A raisin swelling in water.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "vessels include arteries, veins and capillaries."
-      ],
-      "answer": 3,
-      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport."
+      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Transport — A raisin swelling in water.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "The heart pumps blood in a double circulation;",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport."
+      "answer": 0,
+      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Transport — A raisin swelling in water.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "valves prevent backflow."
+        "An individual changes its genes because it needs to adapt.",
+        "valves prevent backflow.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport."
+      "answer": 2,
+      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Transport — A raisin swelling in water.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
         "In plants, transpiration pull moves water through xylem;",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 1,
-      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Transport — A raisin swelling in water.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "phloem translocates manufactured food from sources to sinks.",
         "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport."
+      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Transport — A raisin swelling in water.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates manufactured food from sources to sinks."
+      ],
+      "answer": 3,
+      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
         "Distinguish diffusion, osmosis and active transport;",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport."
+      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "osmosis is water movement across a selectively permeable membrane.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport."
+      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Mammalian blood consists of plasma, red cells, white cells and platelets;",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport."
+      "answer": 0,
+      "explanation": "Mammalian blood consists of plasma, red cells, white cells and platelets; This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "vessels include arteries, veins and capillaries."
+        "vessels include arteries, veins and capillaries.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport."
+      "answer": 1,
+      "explanation": "vessels include arteries, veins and capillaries. This is the syllabus point being tested in Transport.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
         "The heart pumps blood in a double circulation;",
-        "All organisms in a habitat occupy the same niche."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 2,
-      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport."
+      "explanation": "The heart pumps blood in a double circulation; This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "valves prevent backflow.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "valves prevent backflow."
       ],
-      "answer": 0,
-      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport."
+      "answer": 3,
+      "explanation": "valves prevent backflow. This is the syllabus point being tested in Transport.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "In plants, transpiration pull moves water through xylem;",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "In plants, transpiration pull moves water through xylem;"
       ],
-      "answer": 2,
-      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport."
+      "answer": 3,
+      "explanation": "In plants, transpiration pull moves water through xylem; This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "phloem translocates manufactured food from sources to sinks.",
         "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "phloem translocates manufactured food from sources to sinks."
       ],
-      "answer": 0,
-      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport."
+      "answer": 3,
+      "explanation": "phloem translocates manufactured food from sources to sinks. This is the syllabus point being tested in Transport.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Distinguish diffusion, osmosis and active transport;"
+        "All organisms in a habitat occupy the same niche.",
+        "Distinguish diffusion, osmosis and active transport;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport."
+      "answer": 2,
+      "explanation": "Distinguish diffusion, osmosis and active transport; This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Transport — when interpreting a JAMB practical or diagram for Transport.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "osmosis is water movement across a selectively permeable membrane.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport."
+      "explanation": "osmosis is water movement across a selectively permeable membrane. This is the syllabus point being tested in Transport.",
+      "focusIndex": 3
     }
   ]
 }

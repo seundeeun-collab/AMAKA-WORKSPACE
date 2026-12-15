@@ -107,7 +107,8 @@
         "were"
       ],
       "answer": 3,
-      "explanation": "With neither…nor, the verb agrees with the nearer subject: students."
+      "explanation": "With neither…nor, the verb agrees with the nearer subject: students.",
+      "focusIndex": 0
     },
     {
       "question": "Choose the correctly spelt word.",
@@ -118,7 +119,8 @@
         "accomodation"
       ],
       "answer": 2,
-      "explanation": "Accommodation has double c and double m."
+      "explanation": "Accommodation has double c and double m.",
+      "focusIndex": 1
     },
     {
       "question": "The closest meaning of “reluctant” is",
@@ -129,7 +131,8 @@
         "careless."
       ],
       "answer": 1,
-      "explanation": "Reluctant means unwilling or hesitant."
+      "explanation": "Reluctant means unwilling or hesitant.",
+      "focusIndex": 2
     },
     {
       "question": "The opposite of “scarce” is",
@@ -140,7 +143,8 @@
         "insufficient."
       ],
       "answer": 0,
-      "explanation": "Abundant means plentiful, the opposite of scarce."
+      "explanation": "Abundant means plentiful, the opposite of scarce.",
+      "focusIndex": 3
     },
     {
       "question": "In “The children watched the match,” the word “watched” is a",
@@ -151,7 +155,8 @@
         "verb."
       ],
       "answer": 3,
-      "explanation": "Watched expresses the action in the clause."
+      "explanation": "Watched expresses the action in the clause.",
+      "focusIndex": 4
     },
     {
       "question": "Choose the correct sentence.",
@@ -162,7 +167,8 @@
         "She have lived in Ibadan for five years."
       ],
       "answer": 0,
-      "explanation": "The singular subject “she” takes “has”; the present perfect fits a period continuing to now."
+      "explanation": "The singular subject “she” takes “has”; the present perfect fits a period continuing to now.",
+      "focusIndex": 5
     },
     {
       "question": "Choose the correct comparative form of “good”.",
@@ -173,7 +179,8 @@
         "more good"
       ],
       "answer": 1,
-      "explanation": "Better is the irregular comparative of good."
+      "explanation": "Better is the irregular comparative of good.",
+      "focusIndex": 6
     },
     {
       "question": "Choose the correct superlative form of “careful”.",
@@ -184,7 +191,8 @@
         "carefuler"
       ],
       "answer": 2,
-      "explanation": "Most careful is the standard superlative form."
+      "explanation": "Most careful is the standard superlative form.",
+      "focusIndex": 0
     },
     {
       "question": "“The rain fell cats and dogs” means the rain",
@@ -195,7 +203,8 @@
         "fell very heavily."
       ],
       "answer": 3,
-      "explanation": "The Standard English idiom “rain cats and dogs” means rain heavily."
+      "explanation": "The Standard English idiom “rain cats and dogs” means rain heavily.",
+      "focusIndex": 1
     },
     {
       "question": "Choose the correct question tag: “You have finished the assignment, ___?”",
@@ -206,7 +215,8 @@
         "have you"
       ],
       "answer": 0,
-      "explanation": "An affirmative present-perfect statement takes a negative tag with have."
+      "explanation": "An affirmative present-perfect statement takes a negative tag with have.",
+      "focusIndex": 2
     },
     {
       "question": "Choose the correctly punctuated sentence.",
@@ -217,7 +227,8 @@
         "Please, “sit down,” the nurse said."
       ],
       "answer": 2,
-      "explanation": "The spoken words are enclosed in quotation marks, with a comma before the reporting clause."
+      "explanation": "The spoken words are enclosed in quotation marks, with a comma before the reporting clause.",
+      "focusIndex": 3
     },
     {
       "question": "In “The phone rang loudly,” the word “loudly” is an",
@@ -228,7 +239,8 @@
         "pronoun."
       ],
       "answer": 0,
-      "explanation": "Loudly modifies the verb rang, so it is an adverb."
+      "explanation": "Loudly modifies the verb rang, so it is an adverb.",
+      "focusIndex": 4
     },
     {
       "question": "Choose the correct option: Each of the girls ___ a notebook.",
@@ -239,7 +251,8 @@
         "has"
       ],
       "answer": 3,
-      "explanation": "Each is singular and takes has."
+      "explanation": "Each is singular and takes has.",
+      "focusIndex": 5
     },
     {
       "question": "A “homophone” is a word that",
@@ -250,7 +263,8 @@
         "has the opposite meaning of another word."
       ],
       "answer": 2,
-      "explanation": "Homophones share pronunciation but differ in meaning and often spelling."
+      "explanation": "Homophones share pronunciation but differ in meaning and often spelling.",
+      "focusIndex": 6
     },
     {
       "question": "Choose the correct option: The students were praised ___ their honesty.",
@@ -261,7 +275,8 @@
         "at"
       ],
       "answer": 1,
-      "explanation": "The natural collocation is praised for a quality or action."
+      "explanation": "The natural collocation is praised for a quality or action.",
+      "focusIndex": 0
     },
     {
       "question": "In “The bag is under the table,” “under” functions as a",
@@ -272,7 +287,8 @@
         "determiner."
       ],
       "answer": 0,
-      "explanation": "Under relates the bag spatially to the table."
+      "explanation": "Under relates the bag spatially to the table.",
+      "focusIndex": 1
     },
     {
       "question": "Choose the correct tense: By the time we arrived, the bus ___.",
@@ -283,7 +299,8 @@
         "had left"
       ],
       "answer": 3,
-      "explanation": "Past perfect marks the earlier of two past events."
+      "explanation": "Past perfect marks the earlier of two past events.",
+      "focusIndex": 2
     },
     {
       "question": "Choose the sentence with correct concord.",
@@ -294,7 +311,8 @@
         "The news are encouraging."
       ],
       "answer": 0,
-      "explanation": "News is an uncountable singular noun in this usage."
+      "explanation": "News is an uncountable singular noun in this usage.",
+      "focusIndex": 3
     },
     {
       "question": "In “He broke the ice with a joke,” “broke the ice” is used",
@@ -305,7 +323,8 @@
         "as a scientific term."
       ],
       "answer": 1,
-      "explanation": "The idiom means easing social tension, not physically breaking ice."
+      "explanation": "The idiom means easing social tension, not physically breaking ice.",
+      "focusIndex": 4
     },
     {
       "question": "Choose the correct option: The farmer bought ___ useful machine.",
@@ -316,7 +335,8 @@
         "no article in all cases"
       ],
       "answer": 2,
-      "explanation": "Useful begins with a consonant /j/ sound, so a is correct."
+      "explanation": "Useful begins with a consonant /j/ sound, so a is correct.",
+      "focusIndex": 5
     },
     {
       "question": "Which option is correct in standard English? choose the correct option: Neither the teacher nor the students ___ late.",
@@ -327,7 +347,8 @@
         "were"
       ],
       "answer": 3,
-      "explanation": "With neither…nor, the verb agrees with the nearer subject: students. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "With neither…nor, the verb agrees with the nearer subject: students. Apply the relevant syllabus point: Choose vocabulary from context: a near-synonym may not fit the grammar or collocation of a particular sentence.",
+      "focusIndex": 6
     },
     {
       "question": "Which option is correct in standard English? choose the correctly spelt word.",
@@ -338,7 +359,8 @@
         "accomodation"
       ],
       "answer": 0,
-      "explanation": "Accommodation has double c and double m. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Accommodation has double c and double m. Apply the relevant syllabus point: Lexis includes synonyms, antonyms, homonyms, ordinary and figurative meanings, idioms and collocations. JAMB specifies formal Standard British English idioms.",
+      "focusIndex": 0
     },
     {
       "question": "Which option is correct in standard English? the closest meaning of “reluctant” is",
@@ -349,7 +371,8 @@
         "careless."
       ],
       "answer": 2,
-      "explanation": "Reluctant means unwilling or hesitant. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Reluctant means unwilling or hesitant. Apply the relevant syllabus point: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence.",
+      "focusIndex": 1
     },
     {
       "question": "Which option is correct in standard English? the opposite of “scarce” is",
@@ -360,7 +383,8 @@
         "insufficient."
       ],
       "answer": 0,
-      "explanation": "Abundant means plentiful, the opposite of scarce. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Abundant means plentiful, the opposite of scarce. Apply the relevant syllabus point: Recognise clauses and sentence patterns; a complete independent clause has a subject and a finite verb.",
+      "focusIndex": 2
     },
     {
       "question": "Which option is correct in standard English? in “The children watched the match,” the word “watched” is a",
@@ -371,7 +395,8 @@
         "verb."
       ],
       "answer": 3,
-      "explanation": "Watched expresses the action in the clause. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Watched expresses the action in the clause. Apply the relevant syllabus point: Apply tense, aspect, mood, number and subject–verb agreement/concord consistently.",
+      "focusIndex": 3
     },
     {
       "question": "Which option is correct in standard English? choose the correct sentence.",
@@ -382,7 +407,8 @@
         "She have lived in Ibadan for five years."
       ],
       "answer": 2,
-      "explanation": "The singular subject “she” takes “has”; the present perfect fits a period continuing to now. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "The singular subject “she” takes “has”; the present perfect fits a period continuing to now. Apply the relevant syllabus point: Use positive, comparative and superlative forms correctly and form question tags to match the main clause.",
+      "focusIndex": 4
     },
     {
       "question": "Which option is correct in standard English? choose the correct comparative form of “good”.",
@@ -393,7 +419,8 @@
         "more good"
       ],
       "answer": 1,
-      "explanation": "Better is the irregular comparative of good. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Better is the irregular comparative of good. Apply the relevant syllabus point: Punctuation and spelling distinguish meaning and standard written English.",
+      "focusIndex": 5
     },
     {
       "question": "Which option is correct in standard English? choose the correct superlative form of “careful”.",
@@ -404,7 +431,8 @@
         "carefuler"
       ],
       "answer": 0,
-      "explanation": "Most careful is the standard superlative form. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Most careful is the standard superlative form. Apply the relevant syllabus point: Choose vocabulary from context: a near-synonym may not fit the grammar or collocation of a particular sentence.",
+      "focusIndex": 6
     },
     {
       "question": "Which option is correct in standard English? “The rain fell cats and dogs” means the rain",
@@ -415,7 +443,8 @@
         "fell very heavily."
       ],
       "answer": 3,
-      "explanation": "The Standard English idiom “rain cats and dogs” means rain heavily. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "The Standard English idiom “rain cats and dogs” means rain heavily. Apply the relevant syllabus point: Lexis includes synonyms, antonyms, homonyms, ordinary and figurative meanings, idioms and collocations. JAMB specifies formal Standard British English idioms.",
+      "focusIndex": 0
     },
     {
       "question": "Which option is correct in standard English? choose the correct question tag: “You have finished the assignment, ___?”",
@@ -426,7 +455,8 @@
         "have you"
       ],
       "answer": 0,
-      "explanation": "An affirmative present-perfect statement takes a negative tag with have. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "An affirmative present-perfect statement takes a negative tag with have. Apply the relevant syllabus point: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence.",
+      "focusIndex": 1
     },
     {
       "question": "Which option is correct in standard English? choose the correctly punctuated sentence.",
@@ -437,7 +467,8 @@
         "Please, “sit down,” the nurse said."
       ],
       "answer": 1,
-      "explanation": "The spoken words are enclosed in quotation marks, with a comma before the reporting clause. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "The spoken words are enclosed in quotation marks, with a comma before the reporting clause. Apply the relevant syllabus point: Recognise clauses and sentence patterns; a complete independent clause has a subject and a finite verb.",
+      "focusIndex": 2
     },
     {
       "question": "Which option is correct in standard English? in “The phone rang loudly,” the word “loudly” is an",
@@ -448,7 +479,8 @@
         "pronoun."
       ],
       "answer": 2,
-      "explanation": "Loudly modifies the verb rang, so it is an adverb. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Loudly modifies the verb rang, so it is an adverb. Apply the relevant syllabus point: Apply tense, aspect, mood, number and subject–verb agreement/concord consistently.",
+      "focusIndex": 3
     },
     {
       "question": "Which option is correct in standard English? choose the correct option: Each of the girls ___ a notebook.",
@@ -459,7 +491,8 @@
         "has"
       ],
       "answer": 3,
-      "explanation": "Each is singular and takes has. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Each is singular and takes has. Apply the relevant syllabus point: Use positive, comparative and superlative forms correctly and form question tags to match the main clause.",
+      "focusIndex": 4
     },
     {
       "question": "Which option is correct in standard English? a “homophone” is a word that",
@@ -470,7 +503,8 @@
         "has the opposite meaning of another word."
       ],
       "answer": 0,
-      "explanation": "Homophones share pronunciation but differ in meaning and often spelling. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Homophones share pronunciation but differ in meaning and often spelling. Apply the relevant syllabus point: Punctuation and spelling distinguish meaning and standard written English.",
+      "focusIndex": 5
     },
     {
       "question": "Which option is correct in standard English? choose the correct option: The students were praised ___ their honesty.",
@@ -481,7 +515,8 @@
         "at"
       ],
       "answer": 2,
-      "explanation": "The natural collocation is praised for a quality or action. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "The natural collocation is praised for a quality or action. Apply the relevant syllabus point: Choose vocabulary from context: a near-synonym may not fit the grammar or collocation of a particular sentence.",
+      "focusIndex": 6
     },
     {
       "question": "Which option is correct in standard English? in “The bag is under the table,” “under” functions as a",
@@ -492,7 +527,8 @@
         "determiner."
       ],
       "answer": 0,
-      "explanation": "Under relates the bag spatially to the table. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Under relates the bag spatially to the table. Apply the relevant syllabus point: Lexis includes synonyms, antonyms, homonyms, ordinary and figurative meanings, idioms and collocations. JAMB specifies formal Standard British English idioms.",
+      "focusIndex": 0
     },
     {
       "question": "Which option is correct in standard English? choose the correct tense: By the time we arrived, the bus ___.",
@@ -503,7 +539,8 @@
         "had left"
       ],
       "answer": 3,
-      "explanation": "Past perfect marks the earlier of two past events. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Past perfect marks the earlier of two past events. Apply the relevant syllabus point: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence.",
+      "focusIndex": 1
     },
     {
       "question": "Which option is correct in standard English? choose the sentence with correct concord.",
@@ -514,7 +551,8 @@
         "The news are encouraging."
       ],
       "answer": 2,
-      "explanation": "News is an uncountable singular noun in this usage. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "News is an uncountable singular noun in this usage. Apply the relevant syllabus point: Recognise clauses and sentence patterns; a complete independent clause has a subject and a finite verb.",
+      "focusIndex": 2
     },
     {
       "question": "Which option is correct in standard English? in “He broke the ice with a joke,” “broke the ice” is used",
@@ -525,7 +563,8 @@
         "as a scientific term."
       ],
       "answer": 1,
-      "explanation": "The idiom means easing social tension, not physically breaking ice. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "The idiom means easing social tension, not physically breaking ice. Apply the relevant syllabus point: Apply tense, aspect, mood, number and subject–verb agreement/concord consistently.",
+      "focusIndex": 3
     },
     {
       "question": "Which option is correct in standard English? choose the correct option: The farmer bought ___ useful machine.",
@@ -536,7 +575,8 @@
         "no article in all cases"
       ],
       "answer": 0,
-      "explanation": "Useful begins with a consonant /j/ sound, so a is correct. Apply the same principle in this syllabus area: Word classes include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and determiners. Identify a word by its function in its sentence."
+      "explanation": "Useful begins with a consonant /j/ sound, so a is correct. Apply the relevant syllabus point: Use positive, comparative and superlative forms correctly and form question tags to match the main clause.",
+      "focusIndex": 4
     }
   ]
 }

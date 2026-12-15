@@ -91,49 +91,305 @@
     {
       "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "Higher frequency is heard as higher pitch;"
       ],
       "answer": 3,
-      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
       "options": [
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "greater amplitude generally gives greater loudness.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "greater amplitude generally gives greater loudness."
       ],
-      "answer": 2,
-      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "answer": 3,
+      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Sound level is measured in decibels (dB);",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves."
+      "answer": 1,
+      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "intensity is power per unit area.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Timbre allows instruments playing the same note at the same loudness to sound different."
+      ],
+      "answer": 3,
+      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "options": [
+        "below is infrasound, above is ultrasound.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "options": [
+        "Higher frequency is heard as higher pitch;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "options": [
+        "greater amplitude generally gives greater loudness.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "options": [
+        "Sound level is measured in decibels (dB);",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "A scalar always has a direction.",
+        "intensity is power per unit area.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Timbre allows instruments playing the same note at the same loudness to sound different."
+      ],
+      "answer": 3,
+      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "below is infrasound, above is ultrasound.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
     },
     {
-      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Higher frequency is heard as higher pitch;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "greater amplitude generally gives greater loudness.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Sound level is measured in decibels (dB);",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "intensity is power per unit area.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "Timbre allows instruments playing the same note at the same loudness to sound different.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;"
+      ],
+      "answer": 3,
+      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
+      "options": [
+        "below is infrasound, above is ultrasound.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Higher frequency is heard as higher pitch;"
+      ],
+      "answer": 3,
+      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
+      "options": [
+        "greater amplitude generally gives greater loudness.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Sound level is measured in decibels (dB);",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "intensity is power per unit area.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
@@ -141,65 +397,71 @@
         "Timbre allows instruments playing the same note at the same loudness to sound different."
       ],
       "answer": 3,
-      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 2
     },
     {
-      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;"
       ],
-      "answer": 2,
-      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves."
+      "answer": 3,
+      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
     },
     {
-      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "below is infrasound, above is ultrasound.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Higher frequency is heard as higher pitch;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "greater amplitude generally gives greater loudness.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
     },
     {
-      "question": "Which fact should a candidate select for this concept? Characteristics of Sound Waves — Comparing a talking drum and a flute.",
+      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Sound level is measured in decibels (dB);",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Higher frequency is heard as higher pitch;"
       ],
-      "answer": 2,
-      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves."
+      "answer": 3,
+      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
     },
     {
-      "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "question": "Which fact should a candidate select for this concept? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "greater amplitude generally gives greater loudness.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Sound level is measured in decibels (dB);"
+      ],
+      "answer": 3,
+      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
       "options": [
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
@@ -207,10 +469,11 @@
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
     },
     {
-      "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
       "options": [
         "Timbre allows instruments playing the same note at the same loudness to sound different.",
         "A scalar always has a direction.",
@@ -218,65 +481,71 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 2
     },
     {
-      "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
       "options": [
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — A phone speaker at different volume settings.",
-      "options": [
-        "below is infrasound, above is ultrasound.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — A phone speaker at different volume settings.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Higher frequency is heard as higher pitch;",
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
     },
     {
-      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "greater amplitude generally gives greater loudness.",
         "The result is independent of the stated conditions.",
+        "below is infrasound, above is ultrasound.",
         "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "answer": 2,
+      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 3
     },
     {
-      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
       "options": [
         "A scalar always has a direction.",
-        "Sound level is measured in decibels (dB);",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Higher frequency is heard as higher pitch;"
       ],
-      "answer": 1,
-      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves."
+      "answer": 3,
+      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
     },
     {
-      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — A phone speaker at different volume settings.",
+      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "greater amplitude generally gives greater loudness."
+      ],
+      "answer": 3,
+      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Sound level is measured in decibels (dB);"
+      ],
+      "answer": 3,
+      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
       "options": [
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
@@ -284,238 +553,8 @@
         "intensity is power per unit area."
       ],
       "answer": 3,
-      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — A phone speaker at different volume settings.",
-      "options": [
-        "Timbre allows instruments playing the same note at the same loudness to sound different.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Characteristics of Sound Waves — A phone speaker at different volume settings.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "below is infrasound, above is ultrasound.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Higher frequency is heard as higher pitch;"
-      ],
-      "answer": 3,
-      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "greater amplitude generally gives greater loudness.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Sound level is measured in decibels (dB);",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "intensity is power per unit area.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Timbre allows instruments playing the same note at the same loudness to sound different."
-      ],
-      "answer": 3,
-      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "A scalar always has a direction.",
-        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "below is infrasound, above is ultrasound.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "Higher frequency is heard as higher pitch;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Characteristics of Sound Waves — Ultrasound imaging in a Nigerian clinic.",
-      "options": [
-        "greater amplitude generally gives greater loudness.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "Sound level is measured in decibels (dB);",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "intensity is power per unit area.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Timbre allows instruments playing the same note at the same loudness to sound different.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Timbre allows instruments playing the same note at the same loudness to sound different. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "The audible range for a typical young human is approximately 20 Hz to 20 kHz;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "The audible range for a typical young human is approximately 20 Hz to 20 kHz; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "below is infrasound, above is ultrasound.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "below is infrasound, above is ultrasound. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "A scalar always has a direction.",
-        "Higher frequency is heard as higher pitch;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Higher frequency is heard as higher pitch; This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "greater amplitude generally gives greater loudness.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "greater amplitude generally gives greater loudness. This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "Sound level is measured in decibels (dB);",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Sound level is measured in decibels (dB); This is the syllabus point being tested in Characteristics of Sound Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Characteristics of Sound Waves — when interpreting a JAMB practical or diagram for Characteristics of Sound Waves.",
-      "options": [
-        "intensity is power per unit area.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves."
+      "explanation": "intensity is power per unit area. This is the syllabus point being tested in Characteristics of Sound Waves.",
+      "focusIndex": 1
     },
     {
       "question": "A sound completes 400 vibrations in 2 s. Find its frequency.",
@@ -526,7 +565,8 @@
         "201 Hz"
       ],
       "answer": 0,
-      "explanation": "f=N/t=400/2=200 Hz."
+      "explanation": "f=N/t=400/2=200 Hz.",
+      "focusIndex": 2
     }
   ]
 }

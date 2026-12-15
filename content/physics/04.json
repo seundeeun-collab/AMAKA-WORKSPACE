@@ -93,99 +93,108 @@
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
       "options": [
         "Mass is the amount of matter and remains constant;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
       "options": [
+        "A scalar always has a direction.",
         "weight is a force and can vary with gravitational field strength.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
+      "options": [
+        "Gravitational potential energy near Earth is mgh;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
+      "options": [
+        "gravitational force is attractive and acts between masses.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
+      "options": [
+        "Distinguish g (field strength/acceleration) from G (universal gravitational constant).",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Gravitational potential energy near Earth is mgh;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "gravitational force is attractive and acts between masses.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Distinguish g (field strength/acceleration) from G (universal gravitational constant)."
-      ],
-      "answer": 3,
-      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
       "options": [
         "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Mass is the amount of matter and remains constant;"
+        "The result is independent of the stated conditions.",
+        "Mass is the amount of matter and remains constant;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
       "options": [
-        "weight is a force and can vary with gravitational field strength.",
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "weight is a force and can vary with gravitational field strength.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Gravitational Field — Comparing a student’s weight on Earth and the Moon.",
@@ -196,40 +205,44 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
-        "gravitational force is attractive and acts between masses.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "gravitational force is attractive and acts between masses."
+      ],
+      "answer": 3,
+      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Gravitational Field — Lifting a sack of rice onto a truck.",
+      "options": [
+        "Distinguish g (field strength/acceleration) from G (universal gravitational constant).",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Gravitational Field — Lifting a sack of rice onto a truck.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Distinguish g (field strength/acceleration) from G (universal gravitational constant)."
-      ],
-      "answer": 3,
-      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
+      "answer": 0,
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Gravitational Field — Lifting a sack of rice onto a truck.",
@@ -240,106 +253,116 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
-        "The result is independent of the stated conditions.",
         "weight is a force and can vary with gravitational field strength.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
+      "answer": 0,
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "Gravitational potential energy near Earth is mgh;",
         "Changing a unit changes the physical quantity itself.",
-        "Gravitational potential energy near Earth is mgh;"
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field."
+      "answer": 1,
+      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
-        "A scalar always has a direction.",
+        "gravitational force is attractive and acts between masses.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "gravitational force is attractive and acts between masses."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field."
+      "answer": 0,
+      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Distinguish g (field strength/acceleration) from G (universal gravitational constant)."
+        "Distinguish g (field strength/acceleration) from G (universal gravitational constant).",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Gravitational Field — Lifting a sack of rice onto a truck.",
       "options": [
-        "Mass is the amount of matter and remains constant;",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Mass is the amount of matter and remains constant;"
       ],
-      "answer": 0,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
+      "answer": 3,
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Gravitational Field — A falling mango gaining speed.",
       "options": [
         "weight is a force and can vary with gravitational field strength.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Gravitational Field — A falling mango gaining speed.",
       "options": [
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Gravitational potential energy near Earth is mgh;"
+        "Gravitational potential energy near Earth is mgh;",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Gravitational Field — A falling mango gaining speed.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
+        "gravitational force is attractive and acts between masses.",
         "The result is independent of the stated conditions.",
-        "gravitational force is attractive and acts between masses."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field."
+      "answer": 1,
+      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Gravitational Field — A falling mango gaining speed.",
@@ -350,40 +373,44 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Gravitational Field — A falling mango gaining speed.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);"
       ],
-      "answer": 1,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
+      "answer": 3,
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Gravitational Field — A falling mango gaining speed.",
       "options": [
         "A scalar always has a direction.",
-        "Mass is the amount of matter and remains constant;",
         "The result is independent of the stated conditions.",
+        "Mass is the amount of matter and remains constant;",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Gravitational Field — A falling mango gaining speed.",
       "options": [
-        "weight is a force and can vary with gravitational field strength.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "weight is a force and can vary with gravitational field strength.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Gravitational Field — A falling mango gaining speed.",
@@ -394,128 +421,140 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Gravitational Field — A falling mango gaining speed.",
       "options": [
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "gravitational force is attractive and acts between masses."
-      ],
-      "answer": 3,
-      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Gravitational Field — A falling mango gaining speed.",
-      "options": [
-        "Distinguish g (field strength/acceleration) from G (universal gravitational constant).",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);"
-      ],
-      "answer": 3,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
-      "options": [
-        "Mass is the amount of matter and remains constant;",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "weight is a force and can vary with gravitational field strength.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Gravitational potential energy near Earth is mgh;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "gravitational force is attractive and acts between masses.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field."
+      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
     },
     {
-      "question": "Which statement is scientifically accurate? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "question": "Which fact should a candidate select for this concept? Gravitational Field — A falling mango gaining speed.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "Distinguish g (field strength/acceleration) from G (universal gravitational constant)."
       ],
       "answer": 3,
-      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);"
+      ],
+      "answer": 3,
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Mass is the amount of matter and remains constant;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "weight is a force and can vary with gravitational field strength.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Gravitational potential energy near Earth is mgh;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Gravitational potential energy near Earth is mgh; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "gravitational force is attractive and acts between masses.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "gravitational force is attractive and acts between masses. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Distinguish g (field strength/acceleration) from G (universal gravitational constant).",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Distinguish g (field strength/acceleration) from G (universal gravitational constant). This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations);"
       ],
       "answer": 3,
-      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field."
+      "explanation": "Near Earth, g is approximately 9.8 m s⁻² (often 10 m s⁻² in exam calculations); This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "Mass is the amount of matter and remains constant;",
         "A scalar always has a direction.",
+        "Mass is the amount of matter and remains constant;",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field."
+      "answer": 2,
+      "explanation": "Mass is the amount of matter and remains constant; This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Gravitational Field — when interpreting a JAMB practical or diagram for Gravitational Field.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "weight is a force and can vary with gravitational field strength.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "weight is a force and can vary with gravitational field strength."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field."
+      "answer": 0,
+      "explanation": "weight is a force and can vary with gravitational field strength. This is the syllabus point being tested in Gravitational Field.",
+      "focusIndex": 1
     },
     {
       "question": "A 4 kg bag of rice is on Earth. Take g = 10 m s⁻². Find its weight.",
@@ -526,7 +565,8 @@
         "41 N"
       ],
       "answer": 0,
-      "explanation": "W = mg = 4 × 10 = 40 N."
+      "explanation": "W = mg = 4 × 10 = 40 N.",
+      "focusIndex": 2
     }
   ]
 }

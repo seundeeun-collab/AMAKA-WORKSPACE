@@ -91,401 +91,149 @@
     {
       "question": "Which statement about this syllabus point is correct? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions."
+        "Subscripts may be changed to balance an equation.",
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 2,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle)."
       ],
-      "answer": 1,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 3,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — Ammonia manufacture by the Haber process.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — Ammonia manufacture by the Haber process.",
+      "options": [
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 0,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — Ammonia manufacture by the Haber process.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — Ammonia manufacture by the Haber process.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 1,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
         "A catalyst changes the equilibrium constant.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle)."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 1,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 2,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
         "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
+        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 2,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 1,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions."
       ],
-      "answer": 2,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 3,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Chemical Equilibria — Ammonia manufacture by the Haber process.",
       "options": [
         "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 2,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Chemical Equilibria — Heating a reversible coloured gas mixture.",
       "options": [
         "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 0,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Chemical Equilibria — Heating a reversible coloured gas mixture.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
         "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 0,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which definition matches the term being tested? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Chemical Equilibria — Heating a reversible coloured gas mixture.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant."
-      ],
-      "answer": 3,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature."
-      ],
-      "answer": 3,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 1,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle)."
-      ],
-      "answer": 3,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which definition matches the term being tested? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
-      "options": [
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 2,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 2,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 2,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
-      "options": [
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature."
-      ],
-      "answer": 3,
-      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
@@ -493,29 +241,320 @@
         "At equilibrium, concentrations remain constant, but reactions continue in both directions."
       ],
       "answer": 3,
-      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria."
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
     },
     {
-      "question": "Which definition matches the term being tested? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions."
+      ],
+      "answer": 3,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle)."
+      ],
+      "answer": 3,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Chemical Equilibria — Heating a reversible coloured gas mixture.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle)."
+      ],
+      "answer": 3,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant."
+      ],
+      "answer": 3,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which definition matches the term being tested? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle)."
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature."
       ],
       "answer": 3,
-      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria."
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions."
+      ],
+      "answer": 3,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Chemical Equilibria — Increasing pressure in a gaseous equilibrium.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which relationship should be used in this situation? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions."
+      ],
+      "answer": 3,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature."
+      ],
+      "answer": 3,
+      "explanation": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b at a fixed temperature. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "At equilibrium, concentrations remain constant, but reactions continue in both directions.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "At equilibrium, concentrations remain constant, but reactions continue in both directions. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
+      "options": [
+        "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle).",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Changing concentration, pressure or temperature shifts position to oppose the imposed change (Le Chatelier’s principle). This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Chemical Equilibria — when interpreting a JAMB practical or diagram for Chemical Equilibria.",
       "options": [
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria."
+      "answer": 3,
+      "explanation": "A catalyst speeds attainment of equilibrium but does not change its position or equilibrium constant. This is the syllabus point being tested in Chemical Equilibria.",
+      "focusIndex": 2
     },
     {
       "question": "For N₂ + 3H₂ ⇌ 2NH₃, [N₂]=1, [H₂]=3 and [NH₃]=2 mol dm⁻³. Find Kc.",
@@ -526,7 +565,8 @@
         "0.037 dm⁶ mol⁻²"
       ],
       "answer": 0,
-      "explanation": "Kc=[NH₃]²/([N₂][H₂]³)=4/27=0.148 dm⁶ mol⁻²."
+      "explanation": "Kc=[NH₃]²/([N₂][H₂]³)=4/27=0.148 dm⁶ mol⁻².",
+      "focusIndex": 3
     }
   ]
 }

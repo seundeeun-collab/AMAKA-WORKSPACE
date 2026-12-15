@@ -91,134 +91,146 @@
     {
       "question": "Which statement about this syllabus point is correct? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Protons are positive, neutrons neutral, electrons negative;",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Protons are positive, neutrons neutral, electrons negative;"
       ],
-      "answer": 2,
-      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 3,
+      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "atomic number is proton number and mass number is proton plus neutron number.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation.",
+        "atomic number is proton number and mass number is proton plus neutron number."
       ],
-      "answer": 2,
-      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 3,
+      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Isotopes have the same proton number but different neutron numbers."
       ],
       "answer": 3,
-      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
         "Ionic bonding involves electron transfer and electrostatic attraction;",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
-      "options": [
-        "covalent bonding involves shared pairs;",
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "covalent bonding involves shared pairs;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "metallic bonding has delocalised electrons.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation."
       ],
       "answer": 2,
-      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Use electron configurations and valency to explain formulae and properties.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Use electron configurations and valency to explain formulae and properties.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "Protons are positive, neutrons neutral, electrons negative;",
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
+        "atomic number is proton number and mass number is proton plus neutron number.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "atomic number is proton number and mass number is proton plus neutron number."
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 1,
+      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Atomic Structure and Bonding — Sodium chloride crystal from table salt.",
       "options": [
         "Isotopes have the same proton number but different neutron numbers.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Atomic Structure and Bonding — Water molecules in boiling steam.",
-      "options": [
-        "Ionic bonding involves electron transfer and electrostatic attraction;",
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 0,
-      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Atomic Structure and Bonding — Water molecules in boiling steam.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Ionic bonding involves electron transfer and electrostatic attraction;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "covalent bonding involves shared pairs;"
       ],
       "answer": 3,
-      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Atomic Structure and Bonding — Water molecules in boiling steam.",
@@ -229,293 +241,320 @@
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 1,
-      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "Use electron configurations and valency to explain formulae and properties.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 1,
+      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
         "Protons are positive, neutrons neutral, electrons negative;"
       ],
       "answer": 3,
-      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
+        "atomic number is proton number and mass number is proton plus neutron number.",
         "Subscripts may be changed to balance an equation.",
-        "atomic number is proton number and mass number is proton plus neutron number."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Isotopes have the same proton number but different neutron numbers."
       ],
       "answer": 3,
-      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "Ionic bonding involves electron transfer and electrostatic attraction;",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "covalent bonding involves shared pairs;",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Atomic Structure and Bonding — Water molecules in boiling steam.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "metallic bonding has delocalised electrons.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
         "Use electron configurations and valency to explain formulae and properties.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 2,
-      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
         "Protons are positive, neutrons neutral, electrons negative;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Atomic Structure and Bonding — Copper conducting electricity.",
+      "options": [
+        "atomic number is proton number and mass number is proton plus neutron number.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 0,
-      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Atomic Structure and Bonding — Copper conducting electricity.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "atomic number is proton number and mass number is proton plus neutron number.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Isotopes have the same proton number but different neutron numbers.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Ionic bonding involves electron transfer and electrostatic attraction;"
+        "Ionic bonding involves electron transfer and electrostatic attraction;",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 2,
+      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "covalent bonding involves shared pairs;",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "covalent bonding involves shared pairs;",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 2,
+      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "metallic bonding has delocalised electrons.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "metallic bonding has delocalised electrons."
       ],
-      "answer": 2,
-      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 3,
+      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Use electron configurations and valency to explain formulae and properties.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Use electron configurations and valency to explain formulae and properties."
       ],
-      "answer": 1,
-      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 3,
+      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "Protons are positive, neutrons neutral, electrons negative;",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 1,
-      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Atomic Structure and Bonding — Copper conducting electricity.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "atomic number is proton number and mass number is proton plus neutron number.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 1,
+      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Isotopes have the same proton number but different neutron numbers.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Isotopes have the same proton number but different neutron numbers.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 2,
+      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Ionic bonding involves electron transfer and electrostatic attraction;",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "covalent bonding involves shared pairs;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "covalent bonding involves shared pairs; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "metallic bonding has delocalised electrons."
+        "metallic bonding has delocalised electrons.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 2,
+      "explanation": "metallic bonding has delocalised electrons. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Use electron configurations and valency to explain formulae and properties.",
         "Subscripts may be changed to balance an equation.",
+        "Use electron configurations and valency to explain formulae and properties.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Use electron configurations and valency to explain formulae and properties. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
         "Protons are positive, neutrons neutral, electrons negative;",
-        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 0,
-      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "explanation": "Protons are positive, neutrons neutral, electrons negative; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
+        "atomic number is proton number and mass number is proton plus neutron number.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "atomic number is proton number and mass number is proton plus neutron number."
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 1,
+      "explanation": "atomic number is proton number and mass number is proton plus neutron number. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Isotopes have the same proton number but different neutron numbers.",
         "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 1,
-      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 0,
+      "explanation": "Isotopes have the same proton number but different neutron numbers. This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Atomic Structure and Bonding — when interpreting a JAMB practical or diagram for Atomic Structure and Bonding.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Ionic bonding involves electron transfer and electrostatic attraction;"
+        "Ionic bonding involves electron transfer and electrostatic attraction;",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding."
+      "answer": 2,
+      "explanation": "Ionic bonding involves electron transfer and electrostatic attraction; This is the syllabus point being tested in Atomic Structure and Bonding.",
+      "focusIndex": 2
     },
     {
       "question": "An atom has mass number 23 and atomic number 11. Find its proton, electron and neutron numbers if neutral.",
@@ -526,7 +565,8 @@
         "11 protons, 11 electrons, 23 neutrons"
       ],
       "answer": 0,
-      "explanation": "Protons=11; electrons=11; neutrons=23−11=12."
+      "explanation": "Protons=11; electrons=11; neutrons=23−11=12.",
+      "focusIndex": 2
     }
   ]
 }

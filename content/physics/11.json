@@ -91,134 +91,146 @@
     {
       "question": "Which statement about this syllabus point is correct? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Liquid pressure p = ρgh;",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Liquid pressure p = ρgh;",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "it depends on density, depth and gravitational field strength.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "Upthrust equals the weight of displaced fluid.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A body floats when upthrust balances its weight.",
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced."
       ],
       "answer": 3,
-      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
         "Relative density = density of substance/density of water;",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "Liquid pressure p = ρgh;"
       ],
       "answer": 3,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "it depends on density, depth and gravitational field strength.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Upthrust equals the weight of displaced fluid.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Liquids At Rest — A canoe floating on a lagoon.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "A body floats when upthrust balances its weight.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
+        "A scalar always has a direction.",
         "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Relative density = density of substance/density of water;",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "Relative density = density of substance/density of water;"
       ],
-      "answer": 1,
-      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 3,
+      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Liquids At Rest — A stone appearing lighter when lowered into water.",
@@ -229,62 +241,68 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
-        "A scalar always has a direction.",
-        "it depends on density, depth and gravitational field strength.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "it depends on density, depth and gravitational field strength.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Upthrust equals the weight of displaced fluid.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "A body floats when upthrust balances its weight.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
-        "A scalar always has a direction.",
-        "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced."
       ],
-      "answer": 1,
-      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 3,
+      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
-        "A scalar always has a direction.",
-        "Relative density = density of substance/density of water;",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Relative density = density of substance/density of water;"
       ],
-      "answer": 1,
-      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 3,
+      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Liquids At Rest — A stone appearing lighter when lowered into water.",
@@ -295,106 +313,116 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Liquids At Rest — A stone appearing lighter when lowered into water.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "it depends on density, depth and gravitational field strength."
+        "The result is independent of the stated conditions.",
+        "it depends on density, depth and gravitational field strength.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Upthrust equals the weight of displaced fluid."
+        "Upthrust equals the weight of displaced fluid.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
-        "A body floats when upthrust balances its weight.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "A body floats when upthrust balances its weight.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
-        "A scalar always has a direction.",
         "Relative density = density of substance/density of water;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "Liquid pressure p = ρgh;"
       ],
       "answer": 3,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "it depends on density, depth and gravitational field strength."
+        "A scalar always has a direction.",
+        "it depends on density, depth and gravitational field strength.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Upthrust equals the weight of displaced fluid.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "A body floats when upthrust balances its weight.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
@@ -405,117 +433,128 @@
         "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced."
       ],
       "answer": 3,
-      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Liquids At Rest — Comparing oil and water in a measuring cylinder.",
       "options": [
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Relative density = density of substance/density of water;",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
+        "A scalar always has a direction.",
         "Liquid pressure p = ρgh;",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "it depends on density, depth and gravitational field strength.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
+        "Upthrust equals the weight of displaced fluid.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Upthrust equals the weight of displaced fluid."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A body floats when upthrust balances its weight."
+        "A scalar always has a direction.",
+        "A body floats when upthrust balances its weight.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 2,
+      "explanation": "A body floats when upthrust balances its weight. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 0,
+      "explanation": "Archimedes’ principle relates apparent loss of weight in a fluid to the weight of fluid displaced. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Relative density = density of substance/density of water;"
+        "Relative density = density of substance/density of water;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "Relative density = density of substance/density of water; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Liquid pressure p = ρgh;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "Liquid pressure p = ρgh; This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "it depends on density, depth and gravitational field strength.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest."
+      "explanation": "it depends on density, depth and gravitational field strength. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Liquids At Rest — when interpreting a JAMB practical or diagram for Liquids At Rest.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "Upthrust equals the weight of displaced fluid.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest."
+      "answer": 1,
+      "explanation": "Upthrust equals the weight of displaced fluid. This is the syllabus point being tested in Liquids At Rest.",
+      "focusIndex": 1
     },
     {
       "question": "Find the gauge pressure 2 m below the surface of water. Use ρ = 1000 kg m⁻³ and g = 10 m s⁻².",
@@ -526,7 +565,8 @@
         "21,000 Pa"
       ],
       "answer": 0,
-      "explanation": "p = ρgh = 1000 × 10 × 2 = 20,000 Pa."
+      "explanation": "p = ρgh = 1000 × 10 × 2 = 20,000 Pa.",
+      "focusIndex": 1
     }
   ]
 }

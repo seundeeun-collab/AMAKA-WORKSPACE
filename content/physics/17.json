@@ -91,112 +91,122 @@
     {
       "question": "Which statement about this syllabus point is correct? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Vapours — Wet clothes drying on a windy day.",
       "options": [
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "Saturated vapour is in dynamic equilibrium with its liquid;",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "answer": 2,
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Vapours — Wet clothes drying on a windy day.",
       "options": [
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "its pressure depends on temperature.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "its pressure depends on temperature."
       ],
-      "answer": 2,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "Boiling occurs throughout the liquid when vapour pressure equals external pressure.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Boiling occurs throughout the liquid when vapour pressure equals external pressure."
       ],
-      "answer": 0,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "Humidity compares water vapour in air with the amount possible at that temperature;",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Humidity compares water vapour in air with the amount possible at that temperature;"
       ],
-      "answer": 0,
-      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Vapours — Wet clothes drying on a windy day.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "a wet-and-dry bulb hygrometer estimates relative humidity."
+        "a wet-and-dry bulb hygrometer estimates relative humidity.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours."
+      "answer": 2,
+      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "Saturated vapour is in dynamic equilibrium with its liquid;",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "its pressure depends on temperature."
+        "its pressure depends on temperature.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "answer": 1,
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Vapours — Wet clothes drying on a windy day.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "Boiling occurs throughout the liquid when vapour pressure equals external pressure.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Vapours — A cool bottle collecting water droplets in humid weather.",
@@ -207,150 +217,164 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours."
+      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "a wet-and-dry bulb hygrometer estimates relative humidity."
+        "a wet-and-dry bulb hygrometer estimates relative humidity.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours."
+      "answer": 1,
+      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Saturated vapour is in dynamic equilibrium with its liquid;",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Saturated vapour is in dynamic equilibrium with its liquid;"
       ],
-      "answer": 1,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
-        "The result is independent of the stated conditions.",
         "its pressure depends on temperature.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Boiling occurs throughout the liquid when vapour pressure equals external pressure.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
-        "Humidity compares water vapour in air with the amount possible at that temperature;",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Humidity compares water vapour in air with the amount possible at that temperature;"
       ],
-      "answer": 0,
-      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
         "a wet-and-dry bulb hygrometer estimates relative humidity.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours."
+      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity."
       ],
-      "answer": 1,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Vapours — A cool bottle collecting water droplets in humid weather.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Saturated vapour is in dynamic equilibrium with its liquid;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Saturated vapour is in dynamic equilibrium with its liquid;"
       ],
-      "answer": 1,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Vapours — Boiling water at a high-altitude location.",
       "options": [
+        "its pressure depends on temperature.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "its pressure depends on temperature."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Vapours — Boiling water at a high-altitude location.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Boiling occurs throughout the liquid when vapour pressure equals external pressure."
+        "A scalar always has a direction.",
+        "Boiling occurs throughout the liquid when vapour pressure equals external pressure.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "answer": 2,
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Vapours — Boiling water at a high-altitude location.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "Humidity compares water vapour in air with the amount possible at that temperature;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours."
+      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Vapours — Boiling water at a high-altitude location.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "a wet-and-dry bulb hygrometer estimates relative humidity.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Vapours — Boiling water at a high-altitude location.",
@@ -361,172 +385,188 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Vapours — Boiling water at a high-altitude location.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "Saturated vapour is in dynamic equilibrium with its liquid;",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "answer": 1,
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Vapours — Boiling water at a high-altitude location.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "its pressure depends on temperature.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "answer": 1,
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Vapours — Boiling water at a high-altitude location.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "Boiling occurs throughout the liquid when vapour pressure equals external pressure.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Vapours — Boiling water at a high-altitude location.",
       "options": [
-        "Humidity compares water vapour in air with the amount possible at that temperature;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Humidity compares water vapour in air with the amount possible at that temperature;"
+      ],
+      "answer": 3,
+      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Vapours — Boiling water at a high-altitude location.",
+      "options": [
+        "a wet-and-dry bulb hygrometer estimates relative humidity.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Vapours — Boiling water at a high-altitude location.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "a wet-and-dry bulb hygrometer estimates relative humidity."
-      ],
-      "answer": 3,
-      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours."
+      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
         "Saturated vapour is in dynamic equilibrium with its liquid;",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
-        "its pressure depends on temperature.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "its pressure depends on temperature.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "answer": 2,
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Boiling occurs throughout the liquid when vapour pressure equals external pressure."
       ],
       "answer": 3,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Humidity compares water vapour in air with the amount possible at that temperature;",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours."
+      "explanation": "Humidity compares water vapour in air with the amount possible at that temperature; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
+        "a wet-and-dry bulb hygrometer estimates relative humidity.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "a wet-and-dry bulb hygrometer estimates relative humidity."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "a wet-and-dry bulb hygrometer estimates relative humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity."
       ],
-      "answer": 2,
-      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours."
+      "answer": 3,
+      "explanation": "Evaporation rate increases with temperature, surface area and airflow, and decreases with humidity. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "Saturated vapour is in dynamic equilibrium with its liquid;"
+        "Saturated vapour is in dynamic equilibrium with its liquid;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours."
+      "answer": 1,
+      "explanation": "Saturated vapour is in dynamic equilibrium with its liquid; This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
         "its pressure depends on temperature.",
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours."
+      "explanation": "its pressure depends on temperature. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Vapours — when interpreting a JAMB practical or diagram for Vapours.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "Boiling occurs throughout the liquid when vapour pressure equals external pressure.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours."
+      "answer": 0,
+      "explanation": "Boiling occurs throughout the liquid when vapour pressure equals external pressure. This is the syllabus point being tested in Vapours.",
+      "focusIndex": 2
     }
   ]
 }

@@ -92,23 +92,25 @@
       "question": "Which statement about this syllabus point is correct? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Heat capacity C = Q/ΔT;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "specific heat capacity c = Q/(mΔT).",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Quantity of Heat — Heating water for tea on a stove.",
@@ -119,128 +121,140 @@
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "The specific heat capacity unit is J kg⁻¹ K⁻¹."
       ],
       "answer": 3,
-      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
-        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "Heat capacity C = Q/ΔT;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Quantity of Heat — Heating water for tea on a stove.",
+      "options": [
+        "specific heat capacity c = Q/(mΔT).",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
-    },
-    {
-      "question": "Which definition matches the term being tested? Quantity of Heat — Heating water for tea on a stove.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "specific heat capacity c = Q/(mΔT).",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "During a temperature change, Q = mcΔT."
       ],
       "answer": 3,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Quantity of Heat — Heating water for tea on a stove.",
       "options": [
         "The specific heat capacity unit is J kg⁻¹ K⁻¹.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
-        "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 1,
+      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
-        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
         "Heat capacity C = Q/ΔT;",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "specific heat capacity c = Q/(mΔT).",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "answer": 1,
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
@@ -251,73 +265,80 @@
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The specific heat capacity unit is J kg⁻¹ K⁻¹.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The specific heat capacity unit is J kg⁻¹ K⁻¹."
       ],
-      "answer": 1,
-      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 3,
+      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
         "Changing a unit changes the physical quantity itself.",
-        "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
+        "A scalar always has a direction.",
         "Heat capacity C = Q/ΔT;",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
+      "answer": 1,
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Quantity of Heat — Comparing equal masses of sand and water in sunlight.",
       "options": [
-        "The result is independent of the stated conditions.",
         "specific heat capacity c = Q/(mΔT).",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
-        "A scalar always has a direction.",
+        "During a temperature change, Q = mcΔT.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "During a temperature change, Q = mcΔT."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Quantity of Heat — A hot metal block placed in cooler water.",
@@ -328,18 +349,20 @@
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible."
       ],
       "answer": 3,
-      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Quantity of Heat — A hot metal block placed in cooler water.",
@@ -350,172 +373,188 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Heat capacity C = Q/ΔT;",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "specific heat capacity c = Q/(mΔT).",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "During a temperature change, Q = mcΔT."
+        "Changing a unit changes the physical quantity itself.",
+        "During a temperature change, Q = mcΔT.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The specific heat capacity unit is J kg⁻¹ K⁻¹.",
-        "The result is independent of the stated conditions."
+        "The specific heat capacity unit is J kg⁻¹ K⁻¹."
       ],
-      "answer": 2,
-      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 3,
+      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
-        "A scalar always has a direction.",
-        "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Quantity of Heat — A hot metal block placed in cooler water.",
       "options": [
+        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 0,
+      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Heat capacity C = Q/ΔT;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
+      "answer": 2,
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "specific heat capacity c = Q/(mΔT).",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
       "options": [
-        "A scalar always has a direction.",
-        "During a temperature change, Q = mcΔT.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "During a temperature change, Q = mcΔT."
       ],
-      "answer": 1,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 3,
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The specific heat capacity unit is J kg⁻¹ K⁻¹."
       ],
       "answer": 3,
-      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "The specific heat capacity unit is J kg⁻¹ K⁻¹. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
       "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant."
+      ],
+      "answer": 3,
+      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Heat capacity C = Q/ΔT;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
+      "options": [
+        "specific heat capacity c = Q/(mΔT).",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Calorimetry uses conservation of energy: heat lost by the hot body equals heat gained by the colder body, if losses are negligible. This is the syllabus point being tested in Quantity of Heat."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
-      "options": [
-        "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Water’s high specific heat capacity helps moderate coastal temperatures and makes it useful as a coolant. This is the syllabus point being tested in Quantity of Heat."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
-      "options": [
-        "A scalar always has a direction.",
-        "Heat capacity C = Q/ΔT;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Heat capacity C = Q/ΔT; This is the syllabus point being tested in Quantity of Heat."
-    },
-    {
-      "question": "Which definition matches the term being tested? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "specific heat capacity c = Q/(mΔT).",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat."
+      "explanation": "specific heat capacity c = Q/(mΔT). This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Quantity of Heat — when interpreting a JAMB practical or diagram for Quantity of Heat.",
       "options": [
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
+        "During a temperature change, Q = mcΔT.",
         "Changing a unit changes the physical quantity itself.",
-        "During a temperature change, Q = mcΔT."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat."
+      "answer": 1,
+      "explanation": "During a temperature change, Q = mcΔT. This is the syllabus point being tested in Quantity of Heat.",
+      "focusIndex": 1
     },
     {
       "question": "How much heat raises 0.5 kg of water by 20 K? Use c = 4200 J kg⁻¹ K⁻¹.",
@@ -526,7 +565,8 @@
         "43,000 J"
       ],
       "answer": 0,
-      "explanation": "Q=mcΔT=0.5×4200×20=42,000 J."
+      "explanation": "Q=mcΔT=0.5×4200×20=42,000 J.",
+      "focusIndex": 1
     }
   ]
 }

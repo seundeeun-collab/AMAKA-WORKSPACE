@@ -92,103 +92,28 @@
       "question": "Which statement about this syllabus point is correct? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
         "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms."
+      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Cell theory: the cell is the basic structural and functional unit;",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 2,
-      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole."
-      ],
-      "answer": 3,
-      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 1,
-      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "specialised cells suit particular functions."
-      ],
-      "answer": 3,
-      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Levels of organisation: cell → tissue → organ → system → organism;",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 2,
-      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "unicellular organisms perform all functions within one cell."
-      ],
-      "answer": 3,
-      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which definition matches the term being tested? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 1,
-      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Living Organisms — Onion epidermal cells under a microscope.",
-      "options": [
         "Cell theory: the cell is the basic structural and functional unit;",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms."
+      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
-      "question": "Which fact should a candidate select for this concept? Living Organisms — Onion epidermal cells under a microscope.",
+      "question": "Which relationship should be used in this situation? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
         "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole.",
@@ -196,65 +121,71 @@
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms."
+      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
-      "question": "Which statement about this syllabus point is correct? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "question": "Which conclusion follows from the stated principle? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Living Organisms — Amoeba carrying out life processes in one cell.",
-      "options": [
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;"
+      ],
+      "answer": 3,
+      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Living Organisms — Onion epidermal cells under a microscope.",
+      "options": [
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "specialised cells suit particular functions."
       ],
       "answer": 3,
-      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms."
+      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
     },
     {
-      "question": "Which relationship should be used in this situation? Living Organisms — Amoeba carrying out life processes in one cell.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Levels of organisation: cell → tissue → organ → system → organism;",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Living Organisms — Amoeba carrying out life processes in one cell.",
-      "options": [
-        "unicellular organisms perform all functions within one cell.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "question": "Which statement is scientifically accurate? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
-        "An individual changes its genes because it needs to adapt."
+        "Levels of organisation: cell → tissue → organ → system → organism;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms."
+      "answer": 1,
+      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
     },
     {
-      "question": "Which statement is scientifically accurate? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "question": "Which outcome is expected when this condition changes? Living Organisms — Onion epidermal cells under a microscope.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "unicellular organisms perform all functions within one cell."
+      ],
+      "answer": 3,
+      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Living Organisms — Onion epidermal cells under a microscope.",
+      "options": [
+        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
@@ -262,54 +193,59 @@
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 2,
-      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms."
+      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
-      "question": "Which outcome is expected when this condition changes? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "question": "Which fact should a candidate select for this concept? Living Organisms — Onion epidermal cells under a microscope.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole."
       ],
       "answer": 3,
-      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms."
+      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
-      "question": "Which definition matches the term being tested? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "question": "Which statement about this syllabus point is correct? Living Organisms — Amoeba carrying out life processes in one cell.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "specialised cells suit particular functions.",
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms."
+      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
     },
     {
-      "question": "Which explanation is consistent with the evidence? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "question": "Which relationship should be used in this situation? Living Organisms — Amoeba carrying out life processes in one cell.",
       "options": [
-        "specialised cells suit particular functions.",
-        "Respiration and breathing mean exactly the same process.",
+        "Levels of organisation: cell → tissue → organ → system → organism;",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 0,
-      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms."
+      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
     },
     {
-      "question": "Which fact should a candidate select for this concept? Living Organisms — Amoeba carrying out life processes in one cell.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Levels of organisation: cell → tissue → organ → system → organism;",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Living Organisms — Human digestive system as an organ system.",
+      "question": "Which conclusion follows from the stated principle? Living Organisms — Amoeba carrying out life processes in one cell.",
       "options": [
         "unicellular organisms perform all functions within one cell.",
         "Respiration and breathing mean exactly the same process.",
@@ -317,18 +253,104 @@
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms."
+      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "Cell theory: the cell is the basic structural and functional unit;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "specialised cells suit particular functions.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Living Organisms — Amoeba carrying out life processes in one cell.",
+      "options": [
+        "Levels of organisation: cell → tissue → organ → system → organism;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Living Organisms — Human digestive system as an organ system.",
+      "options": [
+        "unicellular organisms perform all functions within one cell.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Living Organisms — Human digestive system as an organ system.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction."
       ],
-      "answer": 1,
-      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms."
+      "answer": 3,
+      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Living Organisms — Human digestive system as an organ system.",
@@ -339,164 +361,95 @@
         "Cell theory: the cell is the basic structural and functional unit;"
       ],
       "answer": 3,
-      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms."
+      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Living Organisms — Human digestive system as an organ system.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole."
       ],
       "answer": 3,
-      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms."
+      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Living Organisms — Human digestive system as an organ system.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
+        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
         "All organisms in a habitat occupy the same niche.",
-        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;"
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms."
+      "answer": 0,
+      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Living Organisms — Human digestive system as an organ system.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "specialised cells suit particular functions.",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms."
+      "answer": 1,
+      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Living Organisms — Human digestive system as an organ system.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Levels of organisation: cell → tissue → organ → system → organism;",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "Levels of organisation: cell → tissue → organ → system → organism;",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms."
+      "answer": 2,
+      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Living Organisms — Human digestive system as an organ system.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "unicellular organisms perform all functions within one cell.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms."
+      "answer": 2,
+      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Living Organisms — Human digestive system as an organ system.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
         "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
-        "All organisms in a habitat occupy the same niche."
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 2,
-      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms."
+      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Living Organisms — Human digestive system as an organ system.",
       "options": [
-        "Cell theory: the cell is the basic structural and functional unit;",
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "Cell theory: the cell is the basic structural and functional unit;",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms."
+      "answer": 2,
+      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole."
-      ],
-      "answer": 3,
-      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "specialised cells suit particular functions.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Levels of organisation: cell → tissue → organ → system → organism;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "unicellular organisms perform all functions within one cell."
-      ],
-      "answer": 3,
-      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
-      "options": [
-        "Cell theory: the cell is the basic structural and functional unit;",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms."
-    },
-    {
-      "question": "Which definition matches the term being tested? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
       "options": [
         "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole.",
         "All organisms in a habitat occupy the same niche.",
@@ -504,29 +457,116 @@
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms."
+      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
     },
     {
-      "question": "Which explanation is consistent with the evidence? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "question": "Which explanation best accounts for this observation? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
-        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;"
       ],
-      "answer": 1,
-      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms."
+      "answer": 3,
+      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
     },
     {
-      "question": "Which fact should a candidate select for this concept? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "question": "Which relationship should be used in this situation? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
       "options": [
+        "An individual changes its genes because it needs to adapt.",
         "specialised cells suit particular functions.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "Levels of organisation: cell → tissue → organ → system → organism;",
         "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms."
+      "explanation": "Levels of organisation: cell → tissue → organ → system → organism; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "unicellular organisms perform all functions within one cell."
+      ],
+      "answer": 3,
+      "explanation": "unicellular organisms perform all functions within one cell. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Common characteristics include nutrition, respiration, movement, growth, excretion, sensitivity and reproduction. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "Cell theory: the cell is the basic structural and functional unit;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Cell theory: the cell is the basic structural and functional unit; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "plant cells have a cellulose wall, chloroplasts in photosynthetic tissues and a large vacuole. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Animal and plant cells share membrane, cytoplasm, nucleus and mitochondria; This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Living Organisms — when interpreting a JAMB practical or diagram for Living Organisms.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "specialised cells suit particular functions.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "specialised cells suit particular functions. This is the syllabus point being tested in Living Organisms.",
+      "focusIndex": 2
     }
   ]
 }

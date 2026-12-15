@@ -91,126 +91,65 @@
     {
       "question": "Which statement about this syllabus point is correct? Heat Transfer — A metal pot handle warming on a cooker.",
       "options": [
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "Conduction transfers energy through particle interactions, especially in solids;",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Heat Transfer — A metal pot handle warming on a cooker.",
       "options": [
-        "metals conduct well because of mobile electrons.",
         "Changing a unit changes the physical quantity itself.",
+        "metals conduct well because of mobile electrons.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
+      "answer": 1,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Heat Transfer — A metal pot handle warming on a cooker.",
       "options": [
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Heat Transfer — A metal pot handle warming on a cooker.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "Radiation uses electromagnetic waves and can travel through a vacuum;",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Heat Transfer — A metal pot handle warming on a cooker.",
       "options": [
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "dark, dull surfaces are good absorbers and emitters.",
-        "A scalar always has a direction."
+        "dark, dull surfaces are good absorbers and emitters."
       ],
-      "answer": 2,
-      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Heat Transfer — A metal pot handle warming on a cooker.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Heat Transfer — A metal pot handle warming on a cooker.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Conduction transfers energy through particle interactions, especially in solids;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
-    },
-    {
-      "question": "Which definition matches the term being tested? Heat Transfer — A metal pot handle warming on a cooker.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "metals conduct well because of mobile electrons.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Heat Transfer — A metal pot handle warming on a cooker.",
-      "options": [
-        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Heat Transfer — A metal pot handle warming on a cooker.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Radiation uses electromagnetic waves and can travel through a vacuum;"
-      ],
-      "answer": 3,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Heat Transfer — Sea breeze near Lagos coast.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "dark, dull surfaces are good absorbers and emitters.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
@@ -218,139 +157,224 @@
         "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances."
       ],
       "answer": 3,
-      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Heat Transfer — A metal pot handle warming on a cooker.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Conduction transfers energy through particle interactions, especially in solids;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Heat Transfer — A metal pot handle warming on a cooker.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "metals conduct well because of mobile electrons.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Heat Transfer — A metal pot handle warming on a cooker.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Heat Transfer — A metal pot handle warming on a cooker.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Radiation uses electromagnetic waves and can travel through a vacuum;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Heat Transfer — Sea breeze near Lagos coast.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "dark, dull surfaces are good absorbers and emitters.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Heat Transfer — Sea breeze near Lagos coast.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Conduction transfers energy through particle interactions, especially in solids;"
+        "Conduction transfers energy through particle interactions, especially in solids;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
+      "answer": 1,
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
-        "metals conduct well because of mobile electrons.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "metals conduct well because of mobile electrons."
       ],
-      "answer": 0,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
-        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks."
       ],
-      "answer": 0,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
-        "Radiation uses electromagnetic waves and can travel through a vacuum;",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "Radiation uses electromagnetic waves and can travel through a vacuum;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
+      "answer": 2,
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
-        "A scalar always has a direction.",
         "dark, dull surfaces are good absorbers and emitters.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer."
+      "answer": 0,
+      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer."
+      "answer": 1,
+      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
+        "Conduction transfers energy through particle interactions, especially in solids;",
         "The result is independent of the stated conditions.",
-        "Conduction transfers energy through particle interactions, especially in solids;"
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
+      "answer": 0,
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Heat Transfer — Sea breeze near Lagos coast.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "metals conduct well because of mobile electrons.",
-        "The result is independent of the stated conditions."
+        "metals conduct well because of mobile electrons."
       ],
-      "answer": 2,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
         "A scalar always has a direction.",
-        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks."
       ],
-      "answer": 1,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
         "Radiation uses electromagnetic waves and can travel through a vacuum;",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "dark, dull surfaces are good absorbers and emitters.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "dark, dull surfaces are good absorbers and emitters."
       ],
-      "answer": 1,
-      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances."
       ],
-      "answer": 2,
-      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Heat Transfer — Feeling heat from charcoal without touching it.",
@@ -361,172 +385,188 @@
         "Conduction transfers energy through particle interactions, especially in solids;"
       ],
       "answer": 3,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "metals conduct well because of mobile electrons.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "metals conduct well because of mobile electrons."
       ],
-      "answer": 1,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
-        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
+      "answer": 2,
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "Radiation uses electromagnetic waves and can travel through a vacuum;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
-        "dark, dull surfaces are good absorbers and emitters.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "dark, dull surfaces are good absorbers and emitters.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer."
+      "answer": 2,
+      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Heat Transfer — Feeling heat from charcoal without touching it.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer."
+      "answer": 1,
+      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
         "Conduction transfers energy through particle interactions, especially in solids;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "metals conduct well because of mobile electrons.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "metals conduct well because of mobile electrons."
       ],
-      "answer": 0,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
+      "answer": 1,
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Radiation uses electromagnetic waves and can travel through a vacuum;",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Radiation uses electromagnetic waves and can travel through a vacuum;"
       ],
-      "answer": 2,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "dark, dull surfaces are good absorbers and emitters.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "dark, dull surfaces are good absorbers and emitters.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer."
+      "answer": 2,
+      "explanation": "dark, dull surfaces are good absorbers and emitters. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances."
       ],
       "answer": 3,
-      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer."
+      "explanation": "Insulation, ventilation and reflective surfaces control heat transfer in homes and appliances. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Conduction transfers energy through particle interactions, especially in solids;",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Conduction transfers energy through particle interactions, especially in solids;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer."
+      "answer": 2,
+      "explanation": "Conduction transfers energy through particle interactions, especially in solids; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "metals conduct well because of mobile electrons.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "metals conduct well because of mobile electrons.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer."
+      "answer": 2,
+      "explanation": "metals conduct well because of mobile electrons. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks."
       ],
-      "answer": 0,
-      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer."
+      "answer": 3,
+      "explanation": "Convection transfers heat by bulk fluid movement: warm, less dense fluid rises and cooler fluid sinks. This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Heat Transfer — when interpreting a JAMB practical or diagram for Heat Transfer.",
       "options": [
-        "Radiation uses electromagnetic waves and can travel through a vacuum;",
         "Changing a unit changes the physical quantity itself.",
+        "Radiation uses electromagnetic waves and can travel through a vacuum;",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer."
+      "answer": 1,
+      "explanation": "Radiation uses electromagnetic waves and can travel through a vacuum; This is the syllabus point being tested in Heat Transfer.",
+      "focusIndex": 2
     }
   ]
 }

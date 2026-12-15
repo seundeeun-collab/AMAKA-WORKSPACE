@@ -91,82 +91,173 @@
     {
       "question": "Which statement about this syllabus point is correct? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Conductors, insulators and semiconductors differ in conductivity;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "doping changes semiconductor carrier concentration.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
-      "options": [
-        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
+      "options": [
+        "doping changes semiconductor carrier concentration.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
       "options": [
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "A rectifier converts AC to pulsating DC;"
+        "A rectifier converts AC to pulsating DC;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
       "options": [
-        "a smoothing capacitor reduces ripple.",
-        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "a smoothing capacitor reduces ripple.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Transistors can act as switches or amplifiers;"
+        "Changing a unit changes the physical quantity itself.",
+        "Transistors can act as switches or amplifiers;",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "identify emitter, base and collector in a bipolar transistor."
       ],
       "answer": 3,
-      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Conductors, insulators and semiconductors differ in conductivity;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "doping changes semiconductor carrier concentration."
+      ],
+      "answer": 3,
+      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
+      "options": [
+        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Introductory Electronics — A transistor switching an LED.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A rectifier converts AC to pulsating DC;"
+      ],
+      "answer": 3,
+      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Introductory Electronics — A transistor switching an LED.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "a smoothing capacitor reduces ripple.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Introductory Electronics — A transistor switching an LED.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Transistors can act as switches or amplifiers;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Introductory Electronics — A transistor switching an LED.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "identify emitter, base and collector in a bipolar transistor.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Introductory Electronics — A transistor switching an LED.",
       "options": [
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
@@ -174,84 +265,8 @@
         "Conductors, insulators and semiconductors differ in conductivity;"
       ],
       "answer": 3,
-      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "doping changes semiconductor carrier concentration.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Introductory Electronics — A diode protecting a circuit from reverse polarity.",
-      "options": [
-        "A scalar always has a direction.",
-        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Introductory Electronics — A transistor switching an LED.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A rectifier converts AC to pulsating DC;"
-      ],
-      "answer": 3,
-      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Introductory Electronics — A transistor switching an LED.",
-      "options": [
-        "a smoothing capacitor reduces ripple.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Introductory Electronics — A transistor switching an LED.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Transistors can act as switches or amplifiers;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Introductory Electronics — A transistor switching an LED.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "identify emitter, base and collector in a bipolar transistor.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Introductory Electronics — A transistor switching an LED.",
-      "options": [
-        "A scalar always has a direction.",
-        "Conductors, insulators and semiconductors differ in conductivity;",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Introductory Electronics — A transistor switching an LED.",
@@ -262,62 +277,68 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Introductory Electronics — A transistor switching an LED.",
       "options": [
         "A scalar always has a direction.",
-        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias."
       ],
-      "answer": 1,
-      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 3,
+      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Introductory Electronics — A transistor switching an LED.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A rectifier converts AC to pulsating DC;",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A rectifier converts AC to pulsating DC;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Introductory Electronics — A transistor switching an LED.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "a smoothing capacitor reduces ripple.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Introductory Electronics — A transistor switching an LED.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Transistors can act as switches or amplifiers;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Transistors can act as switches or amplifiers;"
       ],
-      "answer": 1,
-      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 3,
+      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "identify emitter, base and collector in a bipolar transistor."
+        "The result is independent of the stated conditions.",
+        "identify emitter, base and collector in a bipolar transistor.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Introductory Electronics — A rectifier in a phone charger.",
@@ -328,175 +349,107 @@
         "Conductors, insulators and semiconductors differ in conductivity;"
       ],
       "answer": 3,
-      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
+        "doping changes semiconductor carrier concentration.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "doping changes semiconductor carrier concentration."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 0,
+      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
         "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A rectifier converts AC to pulsating DC;"
+        "A rectifier converts AC to pulsating DC;",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "a smoothing capacitor reduces ripple.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Transistors can act as switches or amplifiers;"
       ],
       "answer": 3,
-      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
         "identify emitter, base and collector in a bipolar transistor.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Conductors, insulators and semiconductors differ in conductivity;"
+        "Conductors, insulators and semiconductors differ in conductivity;",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 2,
+      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Introductory Electronics — A rectifier in a phone charger.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "doping changes semiconductor carrier concentration.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "doping changes semiconductor carrier concentration."
       ],
-      "answer": 2,
-      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 3,
+      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A rectifier converts AC to pulsating DC;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "a smoothing capacitor reduces ripple.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "A scalar always has a direction.",
-        "Transistors can act as switches or amplifiers;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "identify emitter, base and collector in a bipolar transistor."
-      ],
-      "answer": 3,
-      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "A scalar always has a direction.",
-        "Conductors, insulators and semiconductors differ in conductivity;",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "doping changes semiconductor carrier concentration.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics."
-    },
-    {
-      "question": "Which definition matches the term being tested? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
       "options": [
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
@@ -504,29 +457,116 @@
         "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias."
       ],
       "answer": 3,
-      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics."
+      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A rectifier converts AC to pulsating DC;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "a smoothing capacitor reduces ripple.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "A scalar always has a direction.",
+        "Transistors can act as switches or amplifiers;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Transistors can act as switches or amplifiers; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "identify emitter, base and collector in a bipolar transistor.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "identify emitter, base and collector in a bipolar transistor. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Conductors, insulators and semiconductors differ in conductivity;"
+      ],
+      "answer": 3,
+      "explanation": "Conductors, insulators and semiconductors differ in conductivity; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "doping changes semiconductor carrier concentration."
+      ],
+      "answer": 3,
+      "explanation": "doping changes semiconductor carrier concentration. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias."
+      ],
+      "answer": 3,
+      "explanation": "A p–n junction diode conducts mainly in forward bias and blocks in reverse bias. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
       "options": [
-        "A rectifier converts AC to pulsating DC;",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "A rectifier converts AC to pulsating DC;"
       ],
-      "answer": 0,
-      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics."
+      "answer": 3,
+      "explanation": "A rectifier converts AC to pulsating DC; This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Introductory Electronics — when interpreting a JAMB practical or diagram for Introductory Electronics.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "a smoothing capacitor reduces ripple.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "a smoothing capacitor reduces ripple."
       ],
-      "answer": 2,
-      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics."
+      "answer": 3,
+      "explanation": "a smoothing capacitor reduces ripple. This is the syllabus point being tested in Introductory Electronics.",
+      "focusIndex": 2
     }
   ]
 }

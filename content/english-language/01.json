@@ -107,7 +107,8 @@
         "reduce exposure to midday heat."
       ],
       "answer": 3,
-      "explanation": "The stated purpose is avoiding the hottest hours, so heat exposure is reduced."
+      "explanation": "The stated purpose is avoiding the hottest hours, so heat exposure is reduced.",
+      "focusIndex": 0
     },
     {
       "question": "Which detail is explicitly stated in a passage about a school garden?",
@@ -118,7 +119,8 @@
         "The harvest will feed every family in town."
       ],
       "answer": 2,
-      "explanation": "Only a directly reported detail is explicit; the other options add unsupported claims."
+      "explanation": "Only a directly reported detail is explicit; the other options add unsupported claims.",
+      "focusIndex": 1
     },
     {
       "question": "If a narrator says “Ada checked the dark clouds and carried an umbrella,” the safest inference is that Ada",
@@ -129,7 +131,8 @@
         "wanted to lend the umbrella."
       ],
       "answer": 1,
-      "explanation": "The clouds and umbrella suggest expectation of rain, not certainty or the other details."
+      "explanation": "The clouds and umbrella suggest expectation of rain, not certainty or the other details.",
+      "focusIndex": 2
     },
     {
       "question": "A writer who gives reasons and evidence to persuade readers is mainly using",
@@ -140,7 +143,8 @@
         "dialogue."
       ],
       "answer": 0,
-      "explanation": "Argumentation presents claims and supporting reasons to influence a reader."
+      "explanation": "Argumentation presents claims and supporting reasons to influence a reader.",
+      "focusIndex": 3
     },
     {
       "question": "A passage that explains how a solar panel converts sunlight into electricity is mainly",
@@ -151,7 +155,8 @@
         "expository."
       ],
       "answer": 3,
-      "explanation": "Exposition explains a process or idea."
+      "explanation": "Exposition explains a process or idea.",
+      "focusIndex": 4
     },
     {
       "question": "In a passage, “the clinic was a beehive of activity” most likely means the clinic was",
@@ -162,7 +167,8 @@
         "filled with insects."
       ],
       "answer": 0,
-      "explanation": "The expression is figurative and describes intense activity."
+      "explanation": "The expression is figurative and describes intense activity.",
+      "focusIndex": 5
     },
     {
       "question": "The phrase “she kept her word” means that she",
@@ -173,7 +179,8 @@
         "forgot a new vocabulary item."
       ],
       "answer": 1,
-      "explanation": "The idiom means to honour a promise."
+      "explanation": "The idiom means to honour a promise.",
+      "focusIndex": 6
     },
     {
       "question": "When asked for the writer’s attitude, a candidate should identify the writer’s",
@@ -184,7 +191,8 @@
         "publication price."
       ],
       "answer": 2,
-      "explanation": "Attitude is the writer’s feeling or position toward the subject."
+      "explanation": "Attitude is the writer’s feeling or position toward the subject.",
+      "focusIndex": 0
     },
     {
       "question": "Which is the best summary of “The bridge was damaged by floodwater. Residents organised a repair team and reopened it two days later”?",
@@ -195,7 +203,8 @@
         "Residents repaired the flood-damaged bridge and reopened it."
       ],
       "answer": 3,
-      "explanation": "A good summary preserves only the central facts without adding claims."
+      "explanation": "A good summary preserves only the central facts without adding claims.",
+      "focusIndex": 1
     },
     {
       "question": "In a cloze passage, the best first step is to",
@@ -206,7 +215,8 @@
         "select the longest option each time."
       ],
       "answer": 0,
-      "explanation": "The full context provides semantic and grammatical clues."
+      "explanation": "The full context provides semantic and grammatical clues.",
+      "focusIndex": 2
     },
     {
       "question": "“Although the rain was heavy, the match continued.” The word “Although” introduces",
@@ -217,7 +227,8 @@
         "addition."
       ],
       "answer": 2,
-      "explanation": "Although signals a contrast between heavy rain and continuation."
+      "explanation": "Although signals a contrast between heavy rain and continuation.",
+      "focusIndex": 3
     },
     {
       "question": "A passage says a clinic introduced a queue system and waiting time fell. Which conclusion is supported?",
@@ -228,7 +239,8 @@
         "The queue system caused an increase in illness."
       ],
       "answer": 0,
-      "explanation": "The passage supports a link to shorter waits but not the extra claims."
+      "explanation": "The passage supports a link to shorter waits but not the extra claims.",
+      "focusIndex": 4
     },
     {
       "question": "Which question asks for an implied meaning rather than a stated fact?",
@@ -239,7 +251,8 @@
         "What does the empty classroom suggest about the pupils?"
       ],
       "answer": 3,
-      "explanation": "The first question asks the reader to infer from a clue."
+      "explanation": "The first question asks the reader to infer from a clue.",
+      "focusIndex": 5
     },
     {
       "question": "A writer describes a village stream as “clear, shallow and edged with reeds.” The passage is primarily",
@@ -250,7 +263,8 @@
         "argumentative."
       ],
       "answer": 2,
-      "explanation": "Sensory details about a place are characteristic of description."
+      "explanation": "Sensory details about a place are characteristic of description.",
+      "focusIndex": 6
     },
     {
       "question": "A passage reports events in the order that a student travelled and arrived. Its dominant form is",
@@ -261,7 +275,8 @@
         "argumentation."
       ],
       "answer": 1,
-      "explanation": "Narration presents a sequence of events."
+      "explanation": "Narration presents a sequence of events.",
+      "focusIndex": 0
     },
     {
       "question": "In “The proposal was rejected because it lacked evidence,” “because” expresses",
@@ -272,7 +287,8 @@
         "condition."
       ],
       "answer": 0,
-      "explanation": "Because introduces the reason for rejection."
+      "explanation": "Because introduces the reason for rejection.",
+      "focusIndex": 1
     },
     {
       "question": "Which is the most reliable basis for answering a passage question?",
@@ -283,7 +299,8 @@
         "Evidence in the passage and its immediate context."
       ],
       "answer": 3,
-      "explanation": "Reading-comprehension answers must be anchored in the given text."
+      "explanation": "Reading-comprehension answers must be anchored in the given text.",
+      "focusIndex": 2
     },
     {
       "question": "A summary should generally",
@@ -294,7 +311,8 @@
         "repeat every example and minor detail."
       ],
       "answer": 0,
-      "explanation": "Synthesis selects and combines relevant ideas without distortion."
+      "explanation": "Synthesis selects and combines relevant ideas without distortion.",
+      "focusIndex": 3
     },
     {
       "question": "If a writer calls a policy “short-sighted,” the tone is most likely",
@@ -305,7 +323,8 @@
         "indifferent."
       ],
       "answer": 1,
-      "explanation": "Short-sighted conveys disapproval of poor planning."
+      "explanation": "Short-sighted conveys disapproval of poor planning.",
+      "focusIndex": 4
     },
     {
       "question": "The best meaning of “The farmers reaped the benefits” in context is that they",
@@ -316,7 +335,8 @@
         "planted in the rainy season."
       ],
       "answer": 2,
-      "explanation": "Reaped the benefits means obtained the advantages."
+      "explanation": "Reaped the benefits means obtained the advantages.",
+      "focusIndex": 5
     },
     {
       "question": "What is the writer’s main purpose? a passage states that traders moved their closing time to avoid the hottest hours. The reason for the change is to",
@@ -327,7 +347,8 @@
         "reduce exposure to midday heat."
       ],
       "answer": 3,
-      "explanation": "The stated purpose is avoiding the hottest hours, so heat exposure is reduced. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The stated purpose is avoiding the hottest hours, so heat exposure is reduced. Apply the relevant syllabus point: JAMB syllabus passage forms include description, narration, exposition and argumentation/persuasion; the syllabus lists The Lekki Headmaster by Kabir Alabi Garba.",
+      "focusIndex": 6
     },
     {
       "question": "What is the writer’s main purpose? which detail is explicitly stated in a passage about a school garden?",
@@ -338,7 +359,8 @@
         "The harvest will feed every family in town."
       ],
       "answer": 0,
-      "explanation": "Only a directly reported detail is explicit; the other options add unsupported claims. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Only a directly reported detail is explicit; the other options add unsupported claims. Apply the relevant syllabus point: Read for the whole message before answering detail questions.",
+      "focusIndex": 0
     },
     {
       "question": "What is the writer’s main purpose? if a narrator says “Ada checked the dark clouds and carried an umbrella,” the safest inference is that Ada",
@@ -349,7 +371,8 @@
         "wanted to lend the umbrella."
       ],
       "answer": 2,
-      "explanation": "The clouds and umbrella suggest expectation of rain, not certainty or the other details. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The clouds and umbrella suggest expectation of rain, not certainty or the other details. Apply the relevant syllabus point: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude.",
+      "focusIndex": 1
     },
     {
       "question": "What is the writer’s main purpose? a writer who gives reasons and evidence to persuade readers is mainly using",
@@ -360,7 +383,8 @@
         "dialogue."
       ],
       "answer": 0,
-      "explanation": "Argumentation presents claims and supporting reasons to influence a reader. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Argumentation presents claims and supporting reasons to influence a reader. Apply the relevant syllabus point: An inference must be supported by clues in the passage; do not add outside assumptions.",
+      "focusIndex": 2
     },
     {
       "question": "What is the writer’s main purpose? a passage that explains how a solar panel converts sunlight into electricity is mainly",
@@ -371,7 +395,8 @@
         "expository."
       ],
       "answer": 3,
-      "explanation": "Exposition explains a process or idea. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Exposition explains a process or idea. Apply the relevant syllabus point: Interpret words, idioms, figures of speech and grammatical functions in context.",
+      "focusIndex": 3
     },
     {
       "question": "What is the writer’s main purpose? in a passage, “the clinic was a beehive of activity” most likely means the clinic was",
@@ -382,7 +407,8 @@
         "filled with insects."
       ],
       "answer": 2,
-      "explanation": "The expression is figurative and describes intense activity. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The expression is figurative and describes intense activity. Apply the relevant syllabus point: Cloze answers must fit meaning, grammar, collocation and links between sentences.",
+      "focusIndex": 4
     },
     {
       "question": "What is the writer’s main purpose? the phrase “she kept her word” means that she",
@@ -393,7 +419,8 @@
         "forgot a new vocabulary item."
       ],
       "answer": 1,
-      "explanation": "The idiom means to honour a promise. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The idiom means to honour a promise. Apply the relevant syllabus point: Synthesis combines related ideas concisely without changing their meaning.",
+      "focusIndex": 5
     },
     {
       "question": "What is the writer’s main purpose? when asked for the writer’s attitude, a candidate should identify the writer’s",
@@ -404,7 +431,8 @@
         "publication price."
       ],
       "answer": 0,
-      "explanation": "Attitude is the writer’s feeling or position toward the subject. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Attitude is the writer’s feeling or position toward the subject. Apply the relevant syllabus point: JAMB syllabus passage forms include description, narration, exposition and argumentation/persuasion; the syllabus lists The Lekki Headmaster by Kabir Alabi Garba.",
+      "focusIndex": 6
     },
     {
       "question": "What is the writer’s main purpose? which is the best summary of “The bridge was damaged by floodwater. Residents organised a repair team and reopened it two days later”?",
@@ -415,7 +443,8 @@
         "Residents repaired the flood-damaged bridge and reopened it."
       ],
       "answer": 3,
-      "explanation": "A good summary preserves only the central facts without adding claims. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "A good summary preserves only the central facts without adding claims. Apply the relevant syllabus point: Read for the whole message before answering detail questions.",
+      "focusIndex": 0
     },
     {
       "question": "What is the writer’s main purpose? in a cloze passage, the best first step is to",
@@ -426,7 +455,8 @@
         "select the longest option each time."
       ],
       "answer": 0,
-      "explanation": "The full context provides semantic and grammatical clues. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The full context provides semantic and grammatical clues. Apply the relevant syllabus point: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude.",
+      "focusIndex": 1
     },
     {
       "question": "What is the writer’s main purpose? “Although the rain was heavy, the match continued.” The word “Although” introduces",
@@ -437,7 +467,8 @@
         "addition."
       ],
       "answer": 1,
-      "explanation": "Although signals a contrast between heavy rain and continuation. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Although signals a contrast between heavy rain and continuation. Apply the relevant syllabus point: An inference must be supported by clues in the passage; do not add outside assumptions.",
+      "focusIndex": 2
     },
     {
       "question": "What is the writer’s main purpose? a passage says a clinic introduced a queue system and waiting time fell. Which conclusion is supported?",
@@ -448,7 +479,8 @@
         "The queue system caused an increase in illness."
       ],
       "answer": 2,
-      "explanation": "The passage supports a link to shorter waits but not the extra claims. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The passage supports a link to shorter waits but not the extra claims. Apply the relevant syllabus point: Interpret words, idioms, figures of speech and grammatical functions in context.",
+      "focusIndex": 3
     },
     {
       "question": "What is the writer’s main purpose? which question asks for an implied meaning rather than a stated fact?",
@@ -459,7 +491,8 @@
         "What does the empty classroom suggest about the pupils?"
       ],
       "answer": 3,
-      "explanation": "The first question asks the reader to infer from a clue. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "The first question asks the reader to infer from a clue. Apply the relevant syllabus point: Cloze answers must fit meaning, grammar, collocation and links between sentences.",
+      "focusIndex": 4
     },
     {
       "question": "What is the writer’s main purpose? a writer describes a village stream as “clear, shallow and edged with reeds.” The passage is primarily",
@@ -470,7 +503,8 @@
         "argumentative."
       ],
       "answer": 0,
-      "explanation": "Sensory details about a place are characteristic of description. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Sensory details about a place are characteristic of description. Apply the relevant syllabus point: Synthesis combines related ideas concisely without changing their meaning.",
+      "focusIndex": 5
     },
     {
       "question": "What is the writer’s main purpose? a passage reports events in the order that a student travelled and arrived. Its dominant form is",
@@ -481,7 +515,8 @@
         "argumentation."
       ],
       "answer": 2,
-      "explanation": "Narration presents a sequence of events. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Narration presents a sequence of events. Apply the relevant syllabus point: JAMB syllabus passage forms include description, narration, exposition and argumentation/persuasion; the syllabus lists The Lekki Headmaster by Kabir Alabi Garba.",
+      "focusIndex": 6
     },
     {
       "question": "What is the writer’s main purpose? in “The proposal was rejected because it lacked evidence,” “because” expresses",
@@ -492,7 +527,8 @@
         "condition."
       ],
       "answer": 0,
-      "explanation": "Because introduces the reason for rejection. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Because introduces the reason for rejection. Apply the relevant syllabus point: Read for the whole message before answering detail questions.",
+      "focusIndex": 0
     },
     {
       "question": "What is the writer’s main purpose? which is the most reliable basis for answering a passage question?",
@@ -503,7 +539,8 @@
         "Evidence in the passage and its immediate context."
       ],
       "answer": 3,
-      "explanation": "Reading-comprehension answers must be anchored in the given text. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Reading-comprehension answers must be anchored in the given text. Apply the relevant syllabus point: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude.",
+      "focusIndex": 1
     },
     {
       "question": "What is the writer’s main purpose? a summary should generally",
@@ -514,7 +551,8 @@
         "repeat every example and minor detail."
       ],
       "answer": 2,
-      "explanation": "Synthesis selects and combines relevant ideas without distortion. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Synthesis selects and combines relevant ideas without distortion. Apply the relevant syllabus point: An inference must be supported by clues in the passage; do not add outside assumptions.",
+      "focusIndex": 2
     },
     {
       "question": "What is the writer’s main purpose? if a writer calls a policy “short-sighted,” the tone is most likely",
@@ -525,7 +563,8 @@
         "indifferent."
       ],
       "answer": 1,
-      "explanation": "Short-sighted conveys disapproval of poor planning. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Short-sighted conveys disapproval of poor planning. Apply the relevant syllabus point: Interpret words, idioms, figures of speech and grammatical functions in context.",
+      "focusIndex": 3
     },
     {
       "question": "What is the writer’s main purpose? the best meaning of “The farmers reaped the benefits” in context is that they",
@@ -536,7 +575,8 @@
         "planted in the rainy season."
       ],
       "answer": 0,
-      "explanation": "Reaped the benefits means obtained the advantages. Apply the same principle in this syllabus area: Identify topic, main idea, supporting detail, audience, purpose, mood and attitude."
+      "explanation": "Reaped the benefits means obtained the advantages. Apply the relevant syllabus point: Cloze answers must fit meaning, grammar, collocation and links between sentences.",
+      "focusIndex": 4
     }
   ]
 }

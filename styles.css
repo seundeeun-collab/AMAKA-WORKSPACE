@@ -16,3 +16,31 @@
 .test-top{background:#25332e;border:0;border-left:6px solid #f47b2b;color:#fff;box-shadow:0 12px 30px #1c302d20}.test-top h1{color:#fff}.test-top .eyebrow{color:#ffb77c}.test-top p{color:#d5ded8}.timer{background:#ff8b3d;color:#fff;box-shadow:0 5px 18px #ff8b3d55}.question-card{border-top:4px solid #f47b2b;box-shadow:0 12px 30px #1c302d0c}.question-card h2{font-size:20px;line-height:1.7}.option:hover,.option.selected{border-color:#ef863f;background:#fff4e9}.option.selected>b{background:#e86d22}.option i{color:#c35216}.palette-card{position:sticky;top:95px;border-top:4px solid #f47b2b}.palette button.current{background:#f47b2b;color:white;border-color:#f47b2b;box-shadow:0 4px 12px #f47b2b4d}.palette button.answered{background:#398963;border-color:#398963}.palette button.flagged{background:#bc4b53;border-color:#bc4b53}.submit-band{background:#25332e;color:white;border-left:5px solid #f47b2b}.submit-band small{color:#d4ded7}.submit-band .btn-primary{background:#f47b2b}.keyboard-hint{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:15px;padding:11px 12px;background:#f4f5ef;border-radius:10px;color:#65736a;font-size:9px}.keyboard-hint b{color:#bd4e12;margin-right:4px}.keyboard-hint span{padding:4px 7px;border:1px solid #e3e7df;border-radius:6px;background:#fff}.flag.on{color:#bd4e12}.result-hero.passed{border-top:5px solid #398963}.result-hero.failed{border-top:5px solid #bc4b53}.result-metrics b{color:#bd4e12}.answer-review summary{color:#bd4e12}.modal-mark{color:#e86d22}
 .welcome-art{background:#25332e}.art-book{box-shadow:17px 18px 0 #ff8b3d,30px 35px 70px #091c1766}.art-book span,.art-star{color:#ff9a4c}.orbit-one,.orbit-two{border-color:#ff9a4c55}.welcome-kicker{color:#bd4e12}.welcome-copy form input:focus{border-color:#e86d22;box-shadow:0 0 0 3px #e86d221e}.welcome-submit{background:#e86d22}.welcome-submit:hover{background:#c95513}.welcome-subjects span{background:#fff0e4;color:#a9430b}.welcome-copy .brand-mark{background:#e86d22}
 @media(max-width:760px){.palette-card{position:static}.test-top{border-left-width:4px}.question-card h2{font-size:17px}.keyboard-hint{line-height:1.5}}
+
+/* High-contrast, bold lesson typography and readable topic content. */
+.lesson-content,.lesson-content p,.lesson-content li,.lesson-content small{font-weight:650;color:#26332e;line-height:1.85}
+.lesson-content p,.lesson-content li{font-size:16px}
+.lesson-content h2,.lesson-content h3,.lesson-content b,.lesson-head h1{font-weight:850}
+.lesson-section h2{font-size:21px;line-height:1.35}
+.lesson-section h3{font-size:17px;line-height:1.4}
+.lesson-emphasis,.lesson-lead{font-size:18px!important;font-weight:800!important}
+.reader-progress{max-width:410px;margin-top:13px;font-weight:800;font-size:12px;color:#8a410e}
+.reader-progress .bar{margin-top:6px}
+.contents-list{padding-left:25px}
+.contents-list li{padding:7px 0}
+.contents-list a{font-weight:800;color:#a9430b;text-decoration:none}
+.topic-content-card{padding:20px;margin:16px 0;border:1px solid #f0c9a9;border-left:5px solid #e86d22;border-radius:14px;background:linear-gradient(145deg,#fffaf5,#fff)}
+.content-card-heading span{font-size:10px;font-weight:900;letter-spacing:1.3px;color:#b84c10}
+.content-card-heading h3{margin:6px 0 12px;color:#26332e}
+.content-explanation{font-size:16px!important;font-weight:700!important}
+.content-example,.exam-approach{margin-top:12px;padding:12px 14px;border-radius:10px;background:#fff1e5}
+.content-example>b,.exam-approach>b{font-weight:900;color:#9d420d}
+.content-example p,.exam-approach p{margin:6px 0 0;font-size:14px!important;font-weight:650!important}
+.subtopic-link{font-size:12px!important;font-weight:750!important}
+.question-content-tag{display:grid;gap:5px;padding:11px 13px;border-left:4px solid #e86d22;border-radius:9px;background:#fff3e8;color:#71360f}
+.question-content-tag b{font-size:10px;letter-spacing:.8px;font-weight:900}
+.question-content-tag span{font-size:13px;font-weight:750}
+.review-content-group{margin:18px 0;padding:15px;border:1px solid #f0c9a9;border-radius:13px;background:#fffaf5}
+.review-content-group>h3{font-weight:850;color:#8e3d0b}
+.review-row p,.review-row small{font-size:14px;font-weight:650;line-height:1.7}
+@media(max-width:760px){.lesson-content p,.lesson-content li{font-size:15px}.lesson-section h2{font-size:19px}.topic-content-card{padding:15px 13px}}

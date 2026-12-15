@@ -91,170 +91,125 @@
     {
       "question": "Which statement about this syllabus point is correct? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "Population size changes through births, deaths, immigration and emigration.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 1,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
         "Density = number of organisms per unit area/volume;",
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "use quadrats for plants and suitable capture methods for mobile animals.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
-        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
-        "Competition, disease, predation, food supply and climate limit population growth.",
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "Competition, disease, predation, food supply and climate limit population growth.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "Population size changes through births, deaths, immigration and emigration.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 1,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "Density = number of organisms per unit area/volume;",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "use quadrats for plants and suitable capture methods for mobile animals.",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 2,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 1,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Ecology of Populations — Counting grass plants with quadrats.",
       "options": [
-        "Competition, disease, predation, food supply and climate limit population growth.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Ecology of Populations — Estimating fish numbers in a pond.",
-      "options": [
-        "Population size changes through births, deaths, immigration and emigration.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Ecology of Populations — Estimating fish numbers in a pond.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Density = number of organisms per unit area/volume;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Ecology of Populations — Estimating fish numbers in a pond.",
-      "options": [
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "use quadrats for plants and suitable capture methods for mobile animals."
-      ],
-      "answer": 3,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Ecology of Populations — Estimating fish numbers in a pond.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative."
-      ],
-      "answer": 3,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Ecology of Populations — Estimating fish numbers in a pond.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "Competition, disease, predation, food supply and climate limit population growth."
       ],
       "answer": 3,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
     },
     {
-      "question": "Which statement is scientifically accurate? Ecology of Populations — Estimating fish numbers in a pond.",
+      "question": "Which statement about this syllabus point is correct? Ecology of Populations — Estimating fish numbers in a pond.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
@@ -262,120 +217,251 @@
         "Population size changes through births, deaths, immigration and emigration."
       ],
       "answer": 3,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Ecology of Populations — Estimating fish numbers in a pond.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Density = number of organisms per unit area/volume;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Ecology of Populations — Estimating fish numbers in a pond.",
+      "options": [
+        "use quadrats for plants and suitable capture methods for mobile animals.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Ecology of Populations — Estimating fish numbers in a pond.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative."
+      ],
+      "answer": 3,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Ecology of Populations — Estimating fish numbers in a pond.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Competition, disease, predation, food supply and climate limit population growth."
+      ],
+      "answer": 3,
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Ecology of Populations — Estimating fish numbers in a pond.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Population size changes through births, deaths, immigration and emigration.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Ecology of Populations — Estimating fish numbers in a pond.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Density = number of organisms per unit area/volume;"
+        "Density = number of organisms per unit area/volume;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Ecology of Populations — Estimating fish numbers in a pond.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "use quadrats for plants and suitable capture methods for mobile animals."
+        "All organisms in a habitat occupy the same niche.",
+        "use quadrats for plants and suitable capture methods for mobile animals.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Ecology of Populations — Estimating fish numbers in a pond.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 1,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Ecology of Populations — Estimating fish numbers in a pond.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "Competition, disease, predation, food supply and climate limit population growth.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "Competition, disease, predation, food supply and climate limit population growth."
       ],
-      "answer": 2,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 3,
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Population size changes through births, deaths, immigration and emigration.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "Population size changes through births, deaths, immigration and emigration.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Density = number of organisms per unit area/volume;",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 1,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
+      "answer": 0,
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "use quadrats for plants and suitable capture methods for mobile animals.",
         "Respiration and breathing mean exactly the same process.",
+        "use quadrats for plants and suitable capture methods for mobile animals.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 1,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
         "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 1,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
       "options": [
-        "Competition, disease, predation, food supply and climate limit population growth.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "Competition, disease, predation, food supply and climate limit population growth.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 1,
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
       "options": [
-        "Population size changes through births, deaths, immigration and emigration.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Population size changes through births, deaths, immigration and emigration.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 2,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Density = number of organisms per unit area/volume;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
+      "options": [
+        "use quadrats for plants and suitable capture methods for mobile animals.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Competition, disease, predation, food supply and climate limit population growth.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
+      "options": [
+        "Population size changes through births, deaths, immigration and emigration.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
@@ -383,139 +469,92 @@
         "Density = number of organisms per unit area/volume;"
       ],
       "answer": 3,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which definition matches the term being tested? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
-      "options": [
-        "use quadrats for plants and suitable capture methods for mobile animals.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Ecology of Populations — Mosquito population increasing after stagnant rainwater.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "Competition, disease, predation, food supply and climate limit population growth.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 1,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Population size changes through births, deaths, immigration and emigration."
-      ],
-      "answer": 3,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Density = number of organisms per unit area/volume;",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 2,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "use quadrats for plants and suitable capture methods for mobile animals."
-      ],
-      "answer": 3,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative."
-      ],
-      "answer": 3,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Competition, disease, predation, food supply and climate limit population growth."
-      ],
-      "answer": 3,
-      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "Population size changes through births, deaths, immigration and emigration.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "Density = number of organisms per unit area/volume;",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations."
-    },
-    {
-      "question": "Which definition matches the term being tested? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
         "use quadrats for plants and suitable capture methods for mobile animals.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 1,
-      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations."
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 1,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
+      "options": [
+        "Competition, disease, predation, food supply and climate limit population growth.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Competition, disease, predation, food supply and climate limit population growth. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
+      "options": [
+        "Population size changes through births, deaths, immigration and emigration.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Population size changes through births, deaths, immigration and emigration. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "Density = number of organisms per unit area/volume;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Density = number of organisms per unit area/volume; This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "use quadrats for plants and suitable capture methods for mobile animals.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "use quadrats for plants and suitable capture methods for mobile animals. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Ecology of Populations — when interpreting a JAMB practical or diagram for Ecology of Populations.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
+        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative.",
         "An individual changes its genes because it needs to adapt.",
-        "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations."
+      "answer": 0,
+      "explanation": "A mark–release–recapture estimate assumes marks persist, mixing is adequate and sampling is representative. This is the syllabus point being tested in Ecology of Populations.",
+      "focusIndex": 2
     },
     {
       "question": "A quadrat of 0.5 m² contains 12 plants. Estimate density per m².",
@@ -526,7 +565,8 @@
         "25 plants m⁻²"
       ],
       "answer": 0,
-      "explanation": "Density=12/0.5=24 plants m⁻²."
+      "explanation": "Density=12/0.5=24 plants m⁻².",
+      "focusIndex": 3
     }
   ]
 }

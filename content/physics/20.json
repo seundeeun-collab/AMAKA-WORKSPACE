@@ -91,49 +91,413 @@
     {
       "question": "Which statement about this syllabus point is correct? Waves — Ripples spreading after rain hits a puddle.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Transverse waves vibrate perpendicular to propagation;",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
+      "answer": 1,
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Waves — Ripples spreading after rain hits a puddle.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "longitudinal waves vibrate parallel to it.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
+      "answer": 0,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Waves — Ripples spreading after rain hits a puddle.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "frequency is measured in hertz and wavelength in metres.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "frequency is measured in hertz and wavelength in metres."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
+      "answer": 1,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Waves — Ripples spreading after rain hits a puddle.",
       "options": [
+        "A scalar always has a direction.",
         "Amplitude relates to energy carried;",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves."
+      "answer": 1,
+      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Waves — Ripples spreading after rain hits a puddle.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "frequency is set by the source.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement is scientifically accurate? Waves — Ripples spreading after rain hits a puddle.",
+      "options": [
+        "A scalar always has a direction.",
+        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Waves — Ripples spreading after rain hits a puddle.",
+      "options": [
+        "Transverse waves vibrate perpendicular to propagation;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Waves — Ripples spreading after rain hits a puddle.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "longitudinal waves vibrate parallel to it.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Waves — Ripples spreading after rain hits a puddle.",
+      "options": [
+        "A scalar always has a direction.",
+        "frequency is measured in hertz and wavelength in metres.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Waves — Ripples spreading after rain hits a puddle.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Amplitude relates to energy carried;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Waves — A rope wave at a school sports field.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "frequency is set by the source.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Waves — A rope wave at a school sports field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which relationship should be used in this situation? Waves — A rope wave at a school sports field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Transverse waves vibrate perpendicular to propagation;"
+      ],
+      "answer": 3,
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Waves — A rope wave at a school sports field.",
+      "options": [
+        "longitudinal waves vibrate parallel to it.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Waves — A rope wave at a school sports field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "frequency is measured in hertz and wavelength in metres."
+      ],
+      "answer": 3,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Waves — A rope wave at a school sports field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Amplitude relates to energy carried;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Waves — A rope wave at a school sports field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "frequency is set by the source.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which definition matches the term being tested? Waves — A rope wave at a school sports field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Waves — A rope wave at a school sports field.",
+      "options": [
+        "A scalar always has a direction.",
+        "Transverse waves vibrate perpendicular to propagation;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Waves — A rope wave at a school sports field.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "longitudinal waves vibrate parallel to it.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "frequency is measured in hertz and wavelength in metres.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "Amplitude relates to energy carried;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "frequency is set by the source.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "Transverse waves vibrate perpendicular to propagation;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "longitudinal waves vibrate parallel to it.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "frequency is measured in hertz and wavelength in metres.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "Amplitude relates to energy carried;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "frequency is set by the source."
+      ],
+      "answer": 3,
+      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Waves — Comparing radio waves and water waves.",
+      "options": [
+        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Waves — when interpreting a JAMB practical or diagram for Waves.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Transverse waves vibrate perpendicular to propagation;",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Waves — when interpreting a JAMB practical or diagram for Waves.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "longitudinal waves vibrate parallel to it.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Waves — when interpreting a JAMB practical or diagram for Waves.",
+      "options": [
+        "frequency is measured in hertz and wavelength in metres.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Waves — when interpreting a JAMB practical or diagram for Waves.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Amplitude relates to energy carried;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Waves — when interpreting a JAMB practical or diagram for Waves.",
       "options": [
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
@@ -141,10 +505,11 @@
         "frequency is set by the source."
       ],
       "answer": 3,
-      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves."
+      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves.",
+      "focusIndex": 2
     },
     {
-      "question": "Which statement is scientifically accurate? Waves — Ripples spreading after rain hits a puddle.",
+      "question": "Which statement is scientifically accurate? Waves — when interpreting a JAMB practical or diagram for Waves.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
@@ -152,370 +517,44 @@
         "Reflection, refraction, diffraction and interference are characteristic wave behaviours."
       ],
       "answer": 3,
-      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Waves — Ripples spreading after rain hits a puddle.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Transverse waves vibrate perpendicular to propagation;"
-      ],
-      "answer": 3,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Waves — Ripples spreading after rain hits a puddle.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "longitudinal waves vibrate parallel to it.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Waves — Ripples spreading after rain hits a puddle.",
-      "options": [
-        "frequency is measured in hertz and wavelength in metres.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Waves — Ripples spreading after rain hits a puddle.",
-      "options": [
-        "Amplitude relates to energy carried;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Waves — A rope wave at a school sports field.",
-      "options": [
-        "frequency is set by the source.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Waves — A rope wave at a school sports field.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Waves — A rope wave at a school sports field.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Transverse waves vibrate perpendicular to propagation;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Waves — A rope wave at a school sports field.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "longitudinal waves vibrate parallel to it."
-      ],
-      "answer": 3,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Waves — A rope wave at a school sports field.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "frequency is measured in hertz and wavelength in metres.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Waves — A rope wave at a school sports field.",
-      "options": [
-        "Amplitude relates to energy carried;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Waves — A rope wave at a school sports field.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "frequency is set by the source.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Waves — A rope wave at a school sports field.",
-      "options": [
-        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Waves — A rope wave at a school sports field.",
-      "options": [
-        "Transverse waves vibrate perpendicular to propagation;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Waves — A rope wave at a school sports field.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "longitudinal waves vibrate parallel to it.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "frequency is measured in hertz and wavelength in metres.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Amplitude relates to energy carried;"
-      ],
-      "answer": 3,
-      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "frequency is set by the source."
-      ],
-      "answer": 3,
-      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "Transverse waves vibrate perpendicular to propagation;"
-      ],
-      "answer": 3,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "longitudinal waves vibrate parallel to it."
-      ],
-      "answer": 3,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "frequency is measured in hertz and wavelength in metres."
-      ],
-      "answer": 3,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Amplitude relates to energy carried;",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "frequency is set by the source.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Waves — Comparing radio waves and water waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "Transverse waves vibrate perpendicular to propagation;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "longitudinal waves vibrate parallel to it.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "frequency is measured in hertz and wavelength in metres.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Amplitude relates to energy carried;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Amplitude relates to energy carried; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "frequency is set by the source.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "frequency is set by the source. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Reflection, refraction, diffraction and interference are characteristic wave behaviours.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves."
+      "explanation": "Reflection, refraction, diffraction and interference are characteristic wave behaviours. This is the syllabus point being tested in Waves.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Waves — when interpreting a JAMB practical or diagram for Waves.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Transverse waves vibrate perpendicular to propagation;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which definition matches the term being tested? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "longitudinal waves vibrate parallel to it."
-      ],
-      "answer": 3,
-      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Waves — when interpreting a JAMB practical or diagram for Waves.",
-      "options": [
-        "frequency is measured in hertz and wavelength in metres.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves."
+      "explanation": "Transverse waves vibrate perpendicular to propagation; This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Waves — when interpreting a JAMB practical or diagram for Waves.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "longitudinal waves vibrate parallel to it.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "longitudinal waves vibrate parallel to it. This is the syllabus point being tested in Waves.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Waves — when interpreting a JAMB practical or diagram for Waves.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "frequency is measured in hertz and wavelength in metres.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "frequency is measured in hertz and wavelength in metres. This is the syllabus point being tested in Waves.",
+      "focusIndex": 1
     },
     {
       "question": "A wave has frequency 5 Hz and wavelength 2 m. Find its speed.",
@@ -526,7 +565,8 @@
         "11 m s⁻¹"
       ],
       "answer": 0,
-      "explanation": "v=fλ=5×2=10 m s⁻¹."
+      "explanation": "v=fλ=5×2=10 m s⁻¹.",
+      "focusIndex": 2
     }
   ]
 }

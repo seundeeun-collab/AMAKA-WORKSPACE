@@ -92,210 +92,229 @@
       "question": "Which statement about this syllabus point is correct? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
         "Limiting friction is the maximum static friction just before sliding;",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction."
+      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "kinetic friction acts during sliding.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "kinetic friction acts during sliding."
       ],
-      "answer": 1,
-      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction."
+      "answer": 3,
+      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
+        "A scalar always has a direction.",
         "Friction depends on the nature of surfaces and normal reaction;",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction."
+      "answer": 1,
+      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
         "in the simple model F = μR.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction."
+      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
-        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear."
       ],
-      "answer": 0,
-      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction."
+      "answer": 3,
+      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
-        "Lubricants, ball bearings and polishing reduce friction;",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "Lubricants, ball bearings and polishing reduce friction;",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction."
+      "answer": 2,
+      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
         "treads and rough surfaces can increase grip.",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction."
+      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
-        "Limiting friction is the maximum static friction just before sliding;",
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "Limiting friction is the maximum static friction just before sliding;"
       ],
-      "answer": 0,
-      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction."
+      "answer": 3,
+      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
-        "kinetic friction acts during sliding.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "kinetic friction acts during sliding.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction."
+      "answer": 2,
+      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Friction — Tyres gripping a wet Nigerian road.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "Friction depends on the nature of surfaces and normal reaction;",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction."
+      "answer": 1,
+      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Friction — Oil reducing friction in a generator engine.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "in the simple model F = μR."
+        "in the simple model F = μR.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction."
+      "answer": 2,
+      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Friction — Oil reducing friction in a generator engine.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction."
+      "answer": 0,
+      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Friction — Oil reducing friction in a generator engine.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Lubricants, ball bearings and polishing reduce friction;",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction."
+      "answer": 0,
+      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Friction — Oil reducing friction in a generator engine.",
       "options": [
+        "A scalar always has a direction.",
         "treads and rough surfaces can increase grip.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction."
+      "answer": 1,
+      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Friction — Oil reducing friction in a generator engine.",
       "options": [
-        "Limiting friction is the maximum static friction just before sliding;",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Limiting friction is the maximum static friction just before sliding;"
       ],
-      "answer": 0,
-      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction."
+      "answer": 3,
+      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Friction — Oil reducing friction in a generator engine.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "kinetic friction acts during sliding.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "kinetic friction acts during sliding.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction."
+      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Friction — Oil reducing friction in a generator engine.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "Friction depends on the nature of surfaces and normal reaction;",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction."
+      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Friction — Oil reducing friction in a generator engine.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "in the simple model F = μR.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "in the simple model F = μR."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction."
+      "answer": 0,
+      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Friction — Oil reducing friction in a generator engine.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear."
+        "The result is independent of the stated conditions.",
+        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction."
+      "answer": 2,
+      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Friction — Oil reducing friction in a generator engine.",
@@ -306,21 +325,191 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction."
+      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Friction — A block sliding across a bench.",
       "options": [
-        "The result is independent of the stated conditions.",
         "treads and rough surfaces can increase grip.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Friction — A block sliding across a bench.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Limiting friction is the maximum static friction just before sliding;",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction."
+      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
-      "question": "Which explanation best accounts for this observation? Friction — A block sliding across a bench.",
+      "question": "Which relationship should be used in this situation? Friction — A block sliding across a bench.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "kinetic friction acts during sliding.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Friction — A block sliding across a bench.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Friction depends on the nature of surfaces and normal reaction;"
+      ],
+      "answer": 3,
+      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Friction — A block sliding across a bench.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "in the simple model F = μR.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Friction — A block sliding across a bench.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Friction — A block sliding across a bench.",
+      "options": [
+        "Lubricants, ball bearings and polishing reduce friction;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Friction — A block sliding across a bench.",
+      "options": [
+        "treads and rough surfaces can increase grip.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Friction — A block sliding across a bench.",
+      "options": [
+        "Limiting friction is the maximum static friction just before sliding;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Friction — A block sliding across a bench.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "kinetic friction acts during sliding.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Friction — when interpreting a JAMB practical or diagram for Friction.",
+      "options": [
+        "Friction depends on the nature of surfaces and normal reaction;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Friction — when interpreting a JAMB practical or diagram for Friction.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "in the simple model F = μR."
+      ],
+      "answer": 3,
+      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Friction — when interpreting a JAMB practical or diagram for Friction.",
+      "options": [
+        "A scalar always has a direction.",
+        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Friction — when interpreting a JAMB practical or diagram for Friction.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Lubricants, ball bearings and polishing reduce friction;"
+      ],
+      "answer": 3,
+      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Friction — when interpreting a JAMB practical or diagram for Friction.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "treads and rough surfaces can increase grip.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Friction — when interpreting a JAMB practical or diagram for Friction.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
@@ -328,194 +517,44 @@
         "Limiting friction is the maximum static friction just before sliding;"
       ],
       "answer": 3,
-      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Friction — A block sliding across a bench.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "kinetic friction acts during sliding."
-      ],
-      "answer": 3,
-      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Friction — A block sliding across a bench.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Friction depends on the nature of surfaces and normal reaction;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Friction — A block sliding across a bench.",
-      "options": [
-        "in the simple model F = μR.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Friction — A block sliding across a bench.",
-      "options": [
-        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Friction — A block sliding across a bench.",
-      "options": [
-        "Lubricants, ball bearings and polishing reduce friction;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which definition matches the term being tested? Friction — A block sliding across a bench.",
-      "options": [
-        "A scalar always has a direction.",
-        "treads and rough surfaces can increase grip.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Friction — A block sliding across a bench.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Limiting friction is the maximum static friction just before sliding;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Friction — A block sliding across a bench.",
-      "options": [
-        "kinetic friction acts during sliding.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Friction — when interpreting a JAMB practical or diagram for Friction.",
-      "options": [
-        "Friction depends on the nature of surfaces and normal reaction;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Friction — when interpreting a JAMB practical or diagram for Friction.",
-      "options": [
-        "in the simple model F = μR.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Friction — when interpreting a JAMB practical or diagram for Friction.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Friction can be useful for walking, braking and gripping, but wastes energy as heat and causes wear. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Friction — when interpreting a JAMB practical or diagram for Friction.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Lubricants, ball bearings and polishing reduce friction;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Lubricants, ball bearings and polishing reduce friction; This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Friction — when interpreting a JAMB practical or diagram for Friction.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "treads and rough surfaces can increase grip.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "treads and rough surfaces can increase grip. This is the syllabus point being tested in Friction."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Friction — when interpreting a JAMB practical or diagram for Friction.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Limiting friction is the maximum static friction just before sliding;",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction."
+      "explanation": "Limiting friction is the maximum static friction just before sliding; This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Friction — when interpreting a JAMB practical or diagram for Friction.",
       "options": [
         "The result is independent of the stated conditions.",
-        "kinetic friction acts during sliding.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "kinetic friction acts during sliding."
       ],
-      "answer": 1,
-      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction."
+      "answer": 3,
+      "explanation": "kinetic friction acts during sliding. This is the syllabus point being tested in Friction.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Friction — when interpreting a JAMB practical or diagram for Friction.",
       "options": [
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Friction depends on the nature of surfaces and normal reaction;"
       ],
       "answer": 3,
-      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction."
+      "explanation": "Friction depends on the nature of surfaces and normal reaction; This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Friction — when interpreting a JAMB practical or diagram for Friction.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "in the simple model F = μR.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction."
+      "explanation": "in the simple model F = μR. This is the syllabus point being tested in Friction.",
+      "focusIndex": 1
     },
     {
       "question": "A 12 N limiting friction acts when the normal reaction is 40 N. Find μ.",
@@ -526,7 +565,8 @@
         "1.3"
       ],
       "answer": 0,
-      "explanation": "μ = F/R = 12/40 = 0.30."
+      "explanation": "μ = F/R = 12/40 = 0.30.",
+      "focusIndex": 2
     }
   ]
 }

@@ -91,431 +91,470 @@
     {
       "question": "Which statement about this syllabus point is correct? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
-        "For coplanar forces, resolve horizontally and vertically;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Equilibrium of Forces — Balancing a plank on a fulcrum.",
-      "options": [
         "A scalar always has a direction.",
-        "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0.",
+        "For coplanar forces, resolve horizontally and vertically;",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
-      "question": "Which relationship should be used in this situation? Equilibrium of Forces — Balancing a plank on a fulcrum.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "Moment = force × perpendicular distance from pivot.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Equilibrium of Forces — Balancing a plank on a fulcrum.",
+      "question": "Which explanation best accounts for this observation? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "For rotational equilibrium, clockwise moments equal anticlockwise moments."
+        "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0."
       ],
       "answer": 3,
-      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
-      "question": "Which option correctly distinguishes the two ideas? Equilibrium of Forces — Balancing a plank on a fulcrum.",
+      "question": "Which relationship should be used in this situation? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
-        "A couple consists of equal, opposite parallel forces with separated lines of action;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Moment = force × perpendicular distance from pivot.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Equilibrium of Forces — Balancing a plank on a fulcrum.",
+      "options": [
+        "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Equilibrium of Forces — Balancing a plank on a fulcrum.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A couple consists of equal, opposite parallel forces with separated lines of action;"
+      ],
+      "answer": 3,
+      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "its moment is force × couple arm.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action."
+        "The result is independent of the stated conditions.",
+        "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
+        "For coplanar forces, resolve horizontally and vertically;",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "For coplanar forces, resolve horizontally and vertically;"
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Equilibrium of Forces — Balancing a plank on a fulcrum.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Moment = force × perpendicular distance from pivot."
+        "Moment = force × perpendicular distance from pivot.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 1,
+      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "For rotational equilibrium, clockwise moments equal anticlockwise moments."
+        "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "A couple consists of equal, opposite parallel forces with separated lines of action;"
+        "The result is independent of the stated conditions.",
+        "A couple consists of equal, opposite parallel forces with separated lines of action;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "its moment is force × couple arm.",
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action."
+        "Changing a unit changes the physical quantity itself.",
+        "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "For coplanar forces, resolve horizontally and vertically;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
         "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "Moment = force × perpendicular distance from pivot.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Moment = force × perpendicular distance from pivot.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 1,
+      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "A couple consists of equal, opposite parallel forces with separated lines of action;"
       ],
       "answer": 3,
-      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Equilibrium of Forces — A wheelbarrow loaded with produce.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "its moment is force × couple arm.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "its moment is force × couple arm."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "For coplanar forces, resolve horizontally and vertically;",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "For coplanar forces, resolve horizontally and vertically;",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0."
+        "A scalar always has a direction.",
+        "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "Moment = force × perpendicular distance from pivot.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 1,
+      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "For rotational equilibrium, clockwise moments equal anticlockwise moments."
       ],
-      "answer": 0,
-      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 3,
+      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "A couple consists of equal, opposite parallel forces with separated lines of action;",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A couple consists of equal, opposite parallel forces with separated lines of action;"
       ],
-      "answer": 2,
-      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 3,
+      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "its moment is force × couple arm.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 1,
+      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
-        "For coplanar forces, resolve horizontally and vertically;",
         "A scalar always has a direction.",
+        "For coplanar forces, resolve horizontally and vertically;",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 1,
+      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Equilibrium of Forces — A door turning on its hinges.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Moment = force × perpendicular distance from pivot."
+        "A scalar always has a direction.",
+        "Moment = force × perpendicular distance from pivot.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
         "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
+      "options": [
+        "A couple consists of equal, opposite parallel forces with separated lines of action;",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A couple consists of equal, opposite parallel forces with separated lines of action;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "A couple consists of equal, opposite parallel forces with separated lines of action; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "its moment is force × couple arm.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "its moment is force × couple arm. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action."
       ],
-      "answer": 2,
-      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 3,
+      "explanation": "A stable body returns after a small displacement when its centre of gravity rises and its base provides restoring action. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
         "For coplanar forces, resolve horizontally and vertically;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "For coplanar forces, resolve horizontally and vertically; This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0."
+        "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 2,
+      "explanation": "equilibrium requires ΣFₓ = 0 and ΣFᵧ = 0. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
+        "Moment = force × perpendicular distance from pivot.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Moment = force × perpendicular distance from pivot.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces."
+      "answer": 0,
+      "explanation": "Moment = force × perpendicular distance from pivot. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Equilibrium of Forces — when interpreting a JAMB practical or diagram for Equilibrium of Forces.",
       "options": [
         "For rotational equilibrium, clockwise moments equal anticlockwise moments.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces."
+      "explanation": "For rotational equilibrium, clockwise moments equal anticlockwise moments. This is the syllabus point being tested in Equilibrium of Forces.",
+      "focusIndex": 1
     },
     {
       "question": "A 20 N force acts 0.30 m from a pivot. What is its moment?",
@@ -526,7 +565,8 @@
         "7 N m"
       ],
       "answer": 0,
-      "explanation": "Moment = Fd = 20 × 0.30 = 6.0 N m."
+      "explanation": "Moment = Fd = 20 × 0.30 = 6.0 N m.",
+      "focusIndex": 2
     }
   ]
 }

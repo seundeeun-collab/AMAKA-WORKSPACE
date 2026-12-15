@@ -91,189 +91,206 @@
     {
       "question": "Which statement about this syllabus point is correct? Electric Cells — A dry cell powering a torch.",
       "options": [
+        "Electromotive force (emf) is energy supplied per unit charge;",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Electromotive force (emf) is energy supplied per unit charge;"
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Electric Cells — A dry cell powering a torch.",
       "options": [
-        "A scalar always has a direction.",
-        "terminal voltage can fall under load because of internal resistance.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "terminal voltage can fall under load because of internal resistance.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells."
+      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Electric Cells — A dry cell powering a torch.",
       "options": [
         "The result is independent of the stated conditions.",
         "For a cell delivering current, V = ε − Ir;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells."
+      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Electric Cells — A dry cell powering a torch.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "at open circuit, V ≈ ε.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells."
+      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electric Cells — A dry cell powering a torch.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "Cells in series increase total emf;",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Electric Cells — A dry cell powering a torch.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "parallel identical cells increase capacity/current delivery but not emf."
       ],
       "answer": 3,
-      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells."
+      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Electric Cells — A dry cell powering a torch.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Primary cells are not rechargeable;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Primary cells are not rechargeable;"
       ],
-      "answer": 1,
-      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells."
+      "answer": 3,
+      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Electric Cells — A dry cell powering a torch.",
       "options": [
         "A scalar always has a direction.",
-        "secondary cells can be recharged by reversing the chemical reaction.",
         "The result is independent of the stated conditions.",
+        "secondary cells can be recharged by reversing the chemical reaction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells."
+      "answer": 2,
+      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Electric Cells — A dry cell powering a torch.",
       "options": [
         "The result is independent of the stated conditions.",
-        "Electromotive force (emf) is energy supplied per unit charge;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Electromotive force (emf) is energy supplied per unit charge;"
       ],
-      "answer": 1,
-      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells."
+      "answer": 3,
+      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Electric Cells — A dry cell powering a torch.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "terminal voltage can fall under load because of internal resistance."
       ],
       "answer": 3,
-      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells."
+      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Electric Cells — A car battery starting an engine.",
       "options": [
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "For a cell delivering current, V = ε − Ir;"
+        "For a cell delivering current, V = ε − Ir;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells."
+      "answer": 2,
+      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Electric Cells — A car battery starting an engine.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "at open circuit, V ≈ ε.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Electric Cells — A car battery starting an engine.",
       "options": [
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "Cells in series increase total emf;",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells."
+      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Electric Cells — A car battery starting an engine.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "parallel identical cells increase capacity/current delivery but not emf.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "parallel identical cells increase capacity/current delivery but not emf."
       ],
-      "answer": 2,
-      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells."
+      "answer": 3,
+      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electric Cells — A car battery starting an engine.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "Primary cells are not rechargeable;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells."
+      "answer": 2,
+      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Electric Cells — A car battery starting an engine.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "secondary cells can be recharged by reversing the chemical reaction."
+        "secondary cells can be recharged by reversing the chemical reaction.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells."
+      "answer": 1,
+      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Electric Cells — A car battery starting an engine.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "Electromotive force (emf) is energy supplied per unit charge;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells."
+      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Electric Cells — A car battery starting an engine.",
@@ -284,238 +301,260 @@
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells."
+      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Electric Cells — A car battery starting an engine.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "For a cell delivering current, V = ε − Ir;",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Electric Cells — A car battery starting an engine.",
       "options": [
-        "at open circuit, V ≈ ε.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "Cells in series increase total emf;"
-      ],
-      "answer": 3,
-      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "A scalar always has a direction.",
-        "parallel identical cells increase capacity/current delivery but not emf.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "Primary cells are not rechargeable;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "secondary cells can be recharged by reversing the chemical reaction."
-      ],
-      "answer": 3,
-      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "Electromotive force (emf) is energy supplied per unit charge;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "terminal voltage can fall under load because of internal resistance."
-      ],
-      "answer": 3,
-      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "For a cell delivering current, V = ε − Ir;"
-      ],
-      "answer": 3,
-      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells."
-    },
-    {
-      "question": "Which definition matches the term being tested? Electric Cells — Cells connected in series in a remote control.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "at open circuit, V ≈ ε.",
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells."
+      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Cells in series increase total emf;"
+      ],
+      "answer": 3,
+      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "parallel identical cells increase capacity/current delivery but not emf.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Primary cells are not rechargeable;"
+      ],
+      "answer": 3,
+      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "secondary cells can be recharged by reversing the chemical reaction.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "A scalar always has a direction.",
+        "Electromotive force (emf) is energy supplied per unit charge;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "terminal voltage can fall under load because of internal resistance."
+      ],
+      "answer": 3,
+      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "For a cell delivering current, V = ε − Ir;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Electric Cells — Cells connected in series in a remote control.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "at open circuit, V ≈ ε.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Electric Cells — Cells connected in series in a remote control.",
       "options": [
         "Cells in series increase total emf;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells."
+      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Electric Cells — Cells connected in series in a remote control.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "parallel identical cells increase capacity/current delivery but not emf.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells."
+      "answer": 1,
+      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "Primary cells are not rechargeable;",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells."
+      "answer": 1,
+      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "secondary cells can be recharged by reversing the chemical reaction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "secondary cells can be recharged by reversing the chemical reaction. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
         "Electromotive force (emf) is energy supplied per unit charge;",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells."
+      "explanation": "Electromotive force (emf) is energy supplied per unit charge; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "terminal voltage can fall under load because of internal resistance.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells."
+      "explanation": "terminal voltage can fall under load because of internal resistance. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
-        "For a cell delivering current, V = ε − Ir;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "For a cell delivering current, V = ε − Ir;",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells."
+      "answer": 2,
+      "explanation": "For a cell delivering current, V = ε − Ir; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "at open circuit, V ≈ ε.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells."
+      "answer": 2,
+      "explanation": "at open circuit, V ≈ ε. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Cells in series increase total emf;",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "Cells in series increase total emf; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
-        "parallel identical cells increase capacity/current delivery but not emf.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "parallel identical cells increase capacity/current delivery but not emf.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells."
+      "answer": 1,
+      "explanation": "parallel identical cells increase capacity/current delivery but not emf. This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Electric Cells — when interpreting a JAMB practical or diagram for Electric Cells.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "Primary cells are not rechargeable;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Primary cells are not rechargeable;"
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells."
+      "answer": 0,
+      "explanation": "Primary cells are not rechargeable; This is the syllabus point being tested in Electric Cells.",
+      "focusIndex": 3
     },
     {
       "question": "A cell supplies 0.5 A through internal resistance 1 Ω and has emf 6 V. Find terminal voltage.",
@@ -526,7 +565,8 @@
         "6.5 V"
       ],
       "answer": 0,
-      "explanation": "V=ε−Ir=6−(0.5×1)=5.5 V."
+      "explanation": "V=ε−Ir=6−(0.5×1)=5.5 V.",
+      "focusIndex": 3
     }
   ]
 }

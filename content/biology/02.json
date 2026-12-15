@@ -91,24 +91,26 @@
     {
       "question": "Which statement about this syllabus point is correct? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction."
       ],
-      "answer": 2,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 3,
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
+        "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Evolution among organisms — Comparing moss, fern and maize.",
@@ -119,62 +121,68 @@
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
-        "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche.",
+        "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;"
       ],
-      "answer": 0,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "answer": 3,
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "do not treat classification as a ladder of value.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "do not treat classification as a ladder of value."
       ],
-      "answer": 1,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 3,
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
-        "An individual changes its genes because it needs to adapt."
+        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction."
       ],
-      "answer": 2,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 3,
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
-        "All organisms in a habitat occupy the same niche."
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone."
       ],
       "answer": 3,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Evolution among organisms — Comparing moss, fern and maize.",
@@ -185,348 +193,380 @@
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Evolution among organisms — Comparing moss, fern and maize.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "do not treat classification as a ladder of value.",
-        "All organisms in a habitat occupy the same niche."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 1,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 2,
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants."
+        "An individual changes its genes because it needs to adapt.",
+        "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 2,
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 2,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
         "do not treat classification as a ladder of value.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 1,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 2,
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
+        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
         "All organisms in a habitat occupy the same niche.",
-        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants."
       ],
-      "answer": 1,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 3,
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone.",
-        "All organisms in a habitat occupy the same niche."
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;"
       ],
       "answer": 3,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Evolution among organisms — Classifying a mushroom versus a green plant.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "do not treat classification as a ladder of value.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
         "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction."
       ],
       "answer": 3,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
         "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone."
       ],
       "answer": 3,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "do not treat classification as a ladder of value.",
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction."
       ],
       "answer": 3,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
+        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
         "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants."
       ],
       "answer": 3,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone."
+        "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
         "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Evolution among organisms — Sorting fish, frog and lizard by vertebrate class.",
       "options": [
-        "do not treat classification as a ladder of value.",
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "do not treat classification as a ladder of value.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 2,
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
+        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 0,
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 0,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
-        "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
-        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
+      "answer": 2,
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "do not treat classification as a ladder of value.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "do not treat classification as a ladder of value.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "JAMB classification ranges across Monera, Protista, Fungi, Plantae and Animalia, with characteristic structures and reproduction. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 2,
-      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "Plant groups progress from simpler thallophytes through bryophytes and pteridophytes to seed plants. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
+        "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone.",
         "All organisms in a habitat occupy the same niche.",
-        "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone."
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms."
+      "answer": 1,
+      "explanation": "Animal groups include invertebrates and vertebrates, distinguished by body plan and presence/absence of a backbone. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
       "options": [
         "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
+      "options": [
+        "do not treat classification as a ladder of value.",
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "Compare examples by cell type, body organisation, vascular tissue, seeds, limbs and reproduction; This is the syllabus point being tested in Evolution among organisms."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Evolution among organisms — when interpreting a JAMB practical or diagram for Evolution among organisms.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "do not treat classification as a ladder of value."
-      ],
-      "answer": 3,
-      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms."
+      "explanation": "do not treat classification as a ladder of value. This is the syllabus point being tested in Evolution among organisms.",
+      "focusIndex": 3
     }
   ]
 }

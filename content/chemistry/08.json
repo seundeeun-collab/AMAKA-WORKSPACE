@@ -91,442 +91,482 @@
     {
       "question": "Which statement about this syllabus point is correct? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Air pollutants include CO, SO₂, NOₓ and particulates;",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Air pollutants include CO, SO₂, NOₓ and particulates;"
       ],
-      "answer": 2,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "water pollutants include sewage, fertilisers, oil and heavy metals.",
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "water pollutants include sewage, fertilisers, oil and heavy metals."
       ],
-      "answer": 0,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals."
       ],
-      "answer": 1,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
-        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water."
       ],
-      "answer": 0,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Air pollutants include CO, SO₂, NOₓ and particulates;",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Air pollutants include CO, SO₂, NOₓ and particulates;",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 1,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "water pollutants include sewage, fertilisers, oil and heavy metals."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "water pollutants include sewage, fertilisers, oil and heavy metals.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals."
       ],
-      "answer": 0,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
         "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Environmental Pollution — Fertiliser runoff into a pond after heavy rain.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
         "Air pollutants include CO, SO₂, NOₓ and particulates;",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "water pollutants include sewage, fertilisers, oil and heavy metals."
+        "water pollutants include sewage, fertilisers, oil and heavy metals.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals."
       ],
-      "answer": 2,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water."
+        "A catalyst changes the equilibrium constant.",
+        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
         "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
+        "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "Air pollutants include CO, SO₂, NOₓ and particulates;",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Air pollutants include CO, SO₂, NOₓ and particulates;"
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "answer": 0,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "water pollutants include sewage, fertilisers, oil and heavy metals.",
         "A catalyst changes the equilibrium constant.",
+        "water pollutants include sewage, fertilisers, oil and heavy metals.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 1,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
-        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Environmental Pollution — Smoke from diesel generators in a neighbourhood.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring."
       ],
       "answer": 3,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "Air pollutants include CO, SO₂, NOₓ and particulates;",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "water pollutants include sewage, fertilisers, oil and heavy metals."
-      ],
-      "answer": 3,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
+        "water pollutants include sewage, fertilisers, oil and heavy metals.",
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 1,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
+      "options": [
+        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water."
+        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
+        "A catalyst changes the equilibrium constant.",
         "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "Air pollutants include CO, SO₂, NOₓ and particulates;",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "answer": 0,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "water pollutants include sewage, fertilisers, oil and heavy metals.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "water pollutants include sewage, fertilisers, oil and heavy metals.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
         "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
         "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 1,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Environmental Pollution — Oil spill affecting Niger Delta mangroves.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Air pollutants include CO, SO₂, NOₓ and particulates;"
+        "Air pollutants include CO, SO₂, NOₓ and particulates;",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
+      "answer": 2,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
-        "water pollutants include sewage, fertilisers, oil and heavy metals.",
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "water pollutants include sewage, fertilisers, oil and heavy metals."
       ],
-      "answer": 0,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
         "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 0,
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
         "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
+        "A catalyst changes the equilibrium constant.",
         "Air pollutants include CO, SO₂, NOₓ and particulates;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
+      "options": [
+        "water pollutants include sewage, fertilisers, oil and heavy metals.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 0,
-      "explanation": "Air pollutants include CO, SO₂, NOₓ and particulates; This is the syllabus point being tested in Environmental Pollution."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "water pollutants include sewage, fertilisers, oil and heavy metals.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 2,
-      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "water pollutants include sewage, fertilisers, oil and heavy metals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals."
       ],
-      "answer": 2,
-      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Eutrophication follows nutrient enrichment: algal growth, decomposition, oxygen depletion and harm to aquatic animals. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution."
+      "explanation": "Acid rain forms when sulfur and nitrogen oxides produce acids in atmospheric water. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Environmental Pollution — when interpreting a JAMB practical or diagram for Environmental Pollution.",
       "options": [
-        "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring.",
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring."
       ],
-      "answer": 0,
-      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution."
+      "answer": 3,
+      "explanation": "Control uses emission reduction, wastewater treatment, safe waste disposal and environmental monitoring. This is the syllabus point being tested in Environmental Pollution.",
+      "focusIndex": 3
     }
   ]
 }

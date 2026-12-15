@@ -93,33 +93,36 @@
       "options": [
         "A catalyst changes the equilibrium constant.",
         "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 1,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Oxygen supports combustion;",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Oxygen supports combustion;"
       ],
-      "answer": 1,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
+      "answer": 3,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
@@ -130,373 +133,47 @@
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 2,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "answer": 0,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
       "options": [
+        "A catalyst changes the equilibrium constant.",
         "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "answer": 1,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Oxygen supports combustion;",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 2,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 2,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture."
-      ],
-      "answer": 3,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Oxygen supports combustion;",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 2,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 2,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which definition matches the term being tested? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Oxygen supports combustion;",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
-      "options": [
-        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group."
-      ],
-      "answer": 3,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Oxygen supports combustion;",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 1,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Carbon forms allotropes such as diamond and graphite with different structures and properties."
-      ],
-      "answer": 3,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 1,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture."
-      ],
-      "answer": 3,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which definition matches the term being tested? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Oxygen supports combustion;",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 0,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
-      "options": [
-        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Oxygen supports combustion;",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 1,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "sulfur forms sulfur dioxide and sulfuric acid industrially."
-      ],
-      "answer": 3,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group."
-      ],
-      "answer": 3,
-      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds."
-    },
-    {
-      "question": "Which definition matches the term being tested? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
@@ -504,10 +181,191 @@
         "Oxygen supports combustion;"
       ],
       "answer": 3,
-      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds."
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
     },
     {
-      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
+      "options": [
+        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — Graphite conducting in a pencil core.",
+      "options": [
+        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group."
+      ],
+      "answer": 3,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Oxygen supports combustion;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture."
+      ],
+      "answer": 3,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Oxygen supports combustion;"
+      ],
+      "answer": 3,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — Chlorine disinfecting treated water.",
+      "options": [
+        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Oxygen supports combustion;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
       "options": [
         "sulfur forms sulfur dioxide and sulfuric acid industrially.",
         "A catalyst changes the equilibrium constant.",
@@ -515,18 +373,200 @@
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group."
+      ],
+      "answer": 3,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Oxygen supports combustion;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — Sulfur dioxide from burning sulfur-containing fuel.",
+      "options": [
+        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Oxygen supports combustion;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 2,
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group."
+      ],
+      "answer": 3,
+      "explanation": "Compare Group 17 halogens: diatomic molecules, coloured vapours/liquids/solids, and decreasing reactivity down the group. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "Hydrogen forms water on combustion and combines with nitrogen in ammonia manufacture. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Oxygen supports combustion;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Oxygen supports combustion; This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "sulfur forms sulfur dioxide and sulfuric acid industrially.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 1,
+      "explanation": "sulfur forms sulfur dioxide and sulfuric acid industrially. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Non-metals and Their Compounds — when interpreting a JAMB practical or diagram for Non-metals and Their Compounds.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Carbon forms allotropes such as diamond and graphite with different structures and properties.",
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds."
+      "explanation": "Carbon forms allotropes such as diamond and graphite with different structures and properties. This is the syllabus point being tested in Non-metals and Their Compounds.",
+      "focusIndex": 3
     }
   ]
 }

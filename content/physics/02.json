@@ -91,258 +91,89 @@
     {
       "question": "Which statement about this syllabus point is correct? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Scalars: mass, time, distance, speed, energy and temperature.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Scalars: mass, time, distance, speed, energy and temperature."
       ],
-      "answer": 2,
-      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 3,
+      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Vectors: displacement, velocity, acceleration, force and momentum.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "Vectors: displacement, velocity, acceleration, force and momentum."
       ],
-      "answer": 2,
-      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 3,
+      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "For parallel vectors, choose a positive direction and add signed values.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "For parallel vectors, choose a positive direction and add signed values."
       ],
-      "answer": 2,
-      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 3,
+      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "Opposite directions subtract.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 1,
+      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
-        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 2,
+      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Resolve vectors before combining them."
+        "Resolve vectors before combining them.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 1,
+      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Scalars and Vectors — Two students pull a water drum in different directions.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Distance is scalar path length;"
+        "Distance is scalar path length;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 1,
+      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Scalars and Vectors — Two students pull a water drum in different directions.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "displacement is the directed straight-line change in position."
-      ],
-      "answer": 3,
-      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Scalars and Vectors — Two students pull a water drum in different directions.",
-      "options": [
-        "Scalars: mass, time, distance, speed, energy and temperature.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Scalars and Vectors — Two students pull a water drum in different directions.",
-      "options": [
-        "Vectors: displacement, velocity, acceleration, force and momentum.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "For parallel vectors, choose a positive direction and add signed values."
-      ],
-      "answer": 3,
-      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Opposite directions subtract.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "A scalar always has a direction.",
-        "Resolve vectors before combining them.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "Distance is scalar path length;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "displacement is the directed straight-line change in position."
-      ],
-      "answer": 3,
-      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Scalars: mass, time, distance, speed, energy and temperature.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which definition matches the term being tested? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "Vectors: displacement, velocity, acceleration, force and momentum.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "For parallel vectors, choose a positive direction and add signed values.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Opposite directions subtract.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Resolve vectors before combining them.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
-      "options": [
-        "Distance is scalar path length;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
@@ -350,29 +181,224 @@
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors."
+      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
     },
     {
-      "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "question": "Which explanation is consistent with the evidence? Scalars and Vectors — Two students pull a water drum in different directions.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Scalars: mass, time, distance, speed, energy and temperature."
+      ],
+      "answer": 3,
+      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Scalars and Vectors — Two students pull a water drum in different directions.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Vectors: displacement, velocity, acceleration, force and momentum.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "For parallel vectors, choose a positive direction and add signed values.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
       "options": [
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Scalars: mass, time, distance, speed, energy and temperature.",
+        "Opposite directions subtract.",
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors."
+      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
     },
     {
-      "question": "Which statement is scientifically accurate? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "question": "Which relationship should be used in this situation? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "For perpendicular components R = √(A²+B²), with tan θ = B/A."
+      ],
+      "answer": 3,
+      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
       "options": [
         "A scalar always has a direction.",
-        "Vectors: displacement, velocity, acceleration, force and momentum.",
+        "Changing a unit changes the physical quantity itself.",
+        "Resolve vectors before combining them.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Distance is scalar path length;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement is scientifically accurate? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "displacement is the directed straight-line change in position.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "A scalar always has a direction.",
+        "Scalars: mass, time, distance, speed, energy and temperature.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors."
+      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which definition matches the term being tested? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "Vectors: displacement, velocity, acceleration, force and momentum.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "For parallel vectors, choose a positive direction and add signed values.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Scalars and Vectors — A boat crosses a river while the current flows downstream.",
+      "options": [
+        "A scalar always has a direction.",
+        "Opposite directions subtract.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "options": [
+        "Resolve vectors before combining them.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Distance is scalar path length;"
+      ],
+      "answer": 3,
+      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "displacement is the directed straight-line change in position.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "options": [
+        "A scalar always has a direction.",
+        "Scalars: mass, time, distance, speed, energy and temperature.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Vectors: displacement, velocity, acceleration, force and momentum."
+      ],
+      "answer": 3,
+      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
@@ -383,131 +409,47 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors."
+      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Opposite directions subtract."
+        "Opposite directions subtract.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 2,
+      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
       "options": [
-        "A scalar always has a direction.",
-        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "For perpendicular components R = √(A²+B²), with tan θ = B/A."
       ],
-      "answer": 1,
-      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors."
+      "answer": 3,
+      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Scalars and Vectors — Comparing a danfo trip distance with its displacement.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Resolve vectors before combining them.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Distance is scalar path length;"
-      ],
-      "answer": 3,
-      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "displacement is the directed straight-line change in position.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Scalars: mass, time, distance, speed, energy and temperature."
-      ],
-      "answer": 3,
-      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "Vectors: displacement, velocity, acceleration, force and momentum.",
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors."
+      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
     },
     {
-      "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "For parallel vectors, choose a positive direction and add signed values.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Opposite directions subtract.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which definition matches the term being tested? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Resolve vectors before combining them.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "question": "Which statement about this syllabus point is correct? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
       "options": [
         "Distance is scalar path length;",
         "The result is independent of the stated conditions.",
@@ -515,7 +457,104 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors."
+      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "displacement is the directed straight-line change in position.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "displacement is the directed straight-line change in position. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which relationship should be used in this situation? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "Scalars: mass, time, distance, speed, energy and temperature.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Scalars: mass, time, distance, speed, energy and temperature. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Vectors: displacement, velocity, acceleration, force and momentum.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Vectors: displacement, velocity, acceleration, force and momentum. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "A scalar always has a direction.",
+        "For parallel vectors, choose a positive direction and add signed values.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "For parallel vectors, choose a positive direction and add signed values. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Opposite directions subtract."
+      ],
+      "answer": 3,
+      "explanation": "Opposite directions subtract. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "For perpendicular components R = √(A²+B²), with tan θ = B/A.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "For perpendicular components R = √(A²+B²), with tan θ = B/A. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which definition matches the term being tested? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Resolve vectors before combining them."
+      ],
+      "answer": 3,
+      "explanation": "Resolve vectors before combining them. This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Scalars and Vectors — when interpreting a JAMB practical or diagram for Scalars and Vectors.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Distance is scalar path length;",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Distance is scalar path length; This is the syllabus point being tested in Scalars and Vectors.",
+      "focusIndex": 3
     },
     {
       "question": "Two perpendicular forces of 6 N east and 8 N north act on a trolley. Find the resultant magnitude.",
@@ -526,7 +565,8 @@
         "10 N at 36.9° south of east"
       ],
       "answer": 0,
-      "explanation": "R = √(6² + 8²) = 10 N. Direction: tan⁻¹(8/6) = 53.1° north of east."
+      "explanation": "R = √(6² + 8²) = 10 N. Direction: tan⁻¹(8/6) = 53.1° north of east.",
+      "focusIndex": 3
     }
   ]
 }

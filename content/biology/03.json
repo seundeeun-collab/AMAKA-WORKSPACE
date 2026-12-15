@@ -91,115 +91,29 @@
     {
       "question": "Which statement about this syllabus point is correct? Adaptations — A cactus surviving a dry northern Nigerian season.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "Structural examples: cactus spines reduce water loss;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations."
+      "answer": 0,
+      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Adaptations — A cactus surviving a dry northern Nigerian season.",
       "options": [
-        "fish gills extract oxygen;",
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "fish gills extract oxygen;"
       ],
-      "answer": 0,
-      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations."
+      "answer": 3,
+      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "webbed feet aid swimming.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "Physiological adaptations include water conservation and temperature regulation;",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "behavioural adaptations include migration and basking.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 1,
-      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "Adaptive colouration includes camouflage, countershading and warning colouration.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "Relate each feature to the environmental challenge and benefit;"
-      ],
-      "answer": 3,
-      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which definition matches the term being tested? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "avoid claiming individuals develop inherited adaptations because they need them."
-      ],
-      "answer": 3,
-      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "Structural examples: cactus spines reduce water loss;",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Adaptations — A cactus surviving a dry northern Nigerian season.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "fish gills extract oxygen;",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 2,
-      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Adaptations — A lizard basking in morning sun.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
@@ -207,40 +121,140 @@
         "webbed feet aid swimming."
       ],
       "answer": 3,
-      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations."
+      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Physiological adaptations include water conservation and temperature regulation;"
+      ],
+      "answer": 3,
+      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "behavioural adaptations include migration and basking.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "Adaptive colouration includes camouflage, countershading and warning colouration.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Relate each feature to the environmental challenge and benefit;",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "avoid claiming individuals develop inherited adaptations because they need them."
+      ],
+      "answer": 3,
+      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "Structural examples: cactus spines reduce water loss;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 0,
+      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Adaptations — A cactus surviving a dry northern Nigerian season.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "fish gills extract oxygen;"
+      ],
+      "answer": 3,
+      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Adaptations — A lizard basking in morning sun.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "webbed feet aid swimming.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Adaptations — A lizard basking in morning sun.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "Physiological adaptations include water conservation and temperature regulation;",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations."
+      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Adaptations — A lizard basking in morning sun.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "behavioural adaptations include migration and basking.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "behavioural adaptations include migration and basking."
       ],
-      "answer": 2,
-      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations."
+      "answer": 3,
+      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Adaptations — A lizard basking in morning sun.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "Adaptive colouration includes camouflage, countershading and warning colouration.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Adaptive colouration includes camouflage, countershading and warning colouration."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations."
+      "answer": 0,
+      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Adaptations — A lizard basking in morning sun.",
@@ -251,128 +265,140 @@
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations."
+      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Adaptations — A lizard basking in morning sun.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "avoid claiming individuals develop inherited adaptations because they need them.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Adaptations — A lizard basking in morning sun.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "Structural examples: cactus spines reduce water loss;",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Structural examples: cactus spines reduce water loss;"
       ],
-      "answer": 2,
-      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations."
+      "answer": 3,
+      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Adaptations — A lizard basking in morning sun.",
       "options": [
-        "fish gills extract oxygen;",
         "Respiration and breathing mean exactly the same process.",
+        "fish gills extract oxygen;",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 0,
-      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Adaptations — A lizard basking in morning sun.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
         "webbed feet aid swimming.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Adaptations — A lizard basking in morning sun.",
       "options": [
+        "An individual changes its genes because it needs to adapt.",
         "Physiological adaptations include water conservation and temperature regulation;",
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Adaptations — A stick insect hidden among vegetation.",
       "options": [
-        "behavioural adaptations include migration and basking.",
         "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "behavioural adaptations include migration and basking."
       ],
-      "answer": 0,
-      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations."
+      "answer": 3,
+      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Adaptations — A stick insect hidden among vegetation.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
         "Adaptive colouration includes camouflage, countershading and warning colouration.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Adaptations — A stick insect hidden among vegetation.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "Relate each feature to the environmental challenge and benefit;",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Relate each feature to the environmental challenge and benefit;"
       ],
-      "answer": 1,
-      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations."
+      "answer": 3,
+      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Adaptations — A stick insect hidden among vegetation.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "avoid claiming individuals develop inherited adaptations because they need them.",
         "Respiration and breathing mean exactly the same process.",
+        "avoid claiming individuals develop inherited adaptations because they need them.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations."
+      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Adaptations — A stick insect hidden among vegetation.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "Structural examples: cactus spines reduce water loss;",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Adaptations — A stick insect hidden among vegetation.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
+        "fish gills extract oxygen;",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "fish gills extract oxygen;"
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Adaptations — A stick insect hidden among vegetation.",
@@ -383,131 +409,47 @@
         "webbed feet aid swimming."
       ],
       "answer": 3,
-      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations."
+      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Adaptations — A stick insect hidden among vegetation.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
+        "Physiological adaptations include water conservation and temperature regulation;",
         "Respiration and breathing mean exactly the same process.",
-        "Physiological adaptations include water conservation and temperature regulation;"
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations."
+      "answer": 1,
+      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Adaptations — A stick insect hidden among vegetation.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
         "behavioural adaptations include migration and basking."
       ],
       "answer": 3,
-      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations."
+      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Adaptations — A stick insect hidden among vegetation.",
       "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "Adaptive colouration includes camouflage, countershading and warning colouration.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Relate each feature to the environmental challenge and benefit;"
-      ],
-      "answer": 3,
-      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "avoid claiming individuals develop inherited adaptations because they need them."
-      ],
-      "answer": 3,
-      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "Structural examples: cactus spines reduce water loss;"
-      ],
-      "answer": 3,
-      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "fish gills extract oxygen;",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 2,
-      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "webbed feet aid swimming.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 1,
-      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "Physiological adaptations include water conservation and temperature regulation;",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "behavioural adaptations include migration and basking.",
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 2,
-      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations."
+      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 2
     },
     {
-      "question": "Which definition matches the term being tested? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Adaptive colouration includes camouflage, countershading and warning colouration.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 1,
-      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "question": "Which statement about this syllabus point is correct? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "Relate each feature to the environmental challenge and benefit;",
@@ -515,18 +457,116 @@
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 1,
-      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations."
+      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "avoid claiming individuals develop inherited adaptations because they need them.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which relationship should be used in this situation? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Structural examples: cactus spines reduce water loss;"
+      ],
+      "answer": 3,
+      "explanation": "Structural examples: cactus spines reduce water loss; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "fish gills extract oxygen;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "fish gills extract oxygen; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "webbed feet aid swimming.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "webbed feet aid swimming. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Physiological adaptations include water conservation and temperature regulation;",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Physiological adaptations include water conservation and temperature regulation; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "behavioural adaptations include migration and basking."
+      ],
+      "answer": 3,
+      "explanation": "behavioural adaptations include migration and basking. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Adaptive colouration includes camouflage, countershading and warning colouration.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "Adaptive colouration includes camouflage, countershading and warning colouration. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
+      "options": [
+        "Relate each feature to the environmental challenge and benefit;",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 0,
+      "explanation": "Relate each feature to the environmental challenge and benefit; This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Adaptations — when interpreting a JAMB practical or diagram for Adaptations.",
       "options": [
+        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "avoid claiming individuals develop inherited adaptations because they need them.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations."
+      "explanation": "avoid claiming individuals develop inherited adaptations because they need them. This is the syllabus point being tested in Adaptations.",
+      "focusIndex": 3
     }
   ]
 }

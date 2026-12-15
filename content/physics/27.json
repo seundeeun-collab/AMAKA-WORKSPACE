@@ -91,431 +91,470 @@
     {
       "question": "Which statement about this syllabus point is correct? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A prism produces red, orange, yellow, green, blue, indigo and violet;",
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "violet deviates most and red least in glass."
+        "violet deviates most and red least in glass.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A rainbow forms through refraction, dispersion and internal reflection in water droplets.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "All electromagnetic waves travel at c in vacuum;"
       ],
       "answer": 3,
-      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
-        "The result is independent of the stated conditions.",
         "they differ in wavelength, frequency, energy and uses.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
         "A prism produces red, orange, yellow, green, blue, indigo and violet;",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
         "The result is independent of the stated conditions.",
         "violet deviates most and red least in glass.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "A rainbow forms through refraction, dispersion and internal reflection in water droplets."
+        "A rainbow forms through refraction, dispersion and internal reflection in water droplets.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Dispersion of Light and Colours + Electromagnetic Spectrum — A rainbow after rainfall.",
       "options": [
-        "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
       ],
-      "answer": 0,
-      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "All electromagnetic waves travel at c in vacuum;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "A scalar always has a direction.",
         "they differ in wavelength, frequency, energy and uses.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A prism produces red, orange, yellow, green, blue, indigo and violet;",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "A prism produces red, orange, yellow, green, blue, indigo and violet;"
       ],
-      "answer": 1,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "violet deviates most and red least in glass.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "A rainbow forms through refraction, dispersion and internal reflection in water droplets."
       ],
       "answer": 3,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "All electromagnetic waves travel at c in vacuum;",
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "they differ in wavelength, frequency, energy and uses.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "they differ in wavelength, frequency, energy and uses.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A prism produces red, orange, yellow, green, blue, indigo and violet;",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Dispersion of Light and Colours + Electromagnetic Spectrum — Infrared remote controls and heat lamps.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "violet deviates most and red least in glass.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 1,
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "A rainbow forms through refraction, dispersion and internal reflection in water droplets."
       ],
       "answer": 3,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
+        "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "All electromagnetic waves travel at c in vacuum;",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "All electromagnetic waves travel at c in vacuum;"
       ],
-      "answer": 2,
-      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "they differ in wavelength, frequency, energy and uses.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "they differ in wavelength, frequency, energy and uses."
       ],
-      "answer": 2,
-      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
+        "A prism produces red, orange, yellow, green, blue, indigo and violet;",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A prism produces red, orange, yellow, green, blue, indigo and violet;"
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
         "violet deviates most and red least in glass.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A rainbow forms through refraction, dispersion and internal reflection in water droplets.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "A rainbow forms through refraction, dispersion and internal reflection in water droplets."
       ],
-      "answer": 2,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
+        "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "All electromagnetic waves travel at c in vacuum;",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "All electromagnetic waves travel at c in vacuum;"
       ],
-      "answer": 2,
-      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Dispersion of Light and Colours + Electromagnetic Spectrum — X-rays used for medical imaging.",
       "options": [
+        "they differ in wavelength, frequency, energy and uses.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "they differ in wavelength, frequency, energy and uses.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "A prism produces red, orange, yellow, green, blue, indigo and violet;",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
-        "violet deviates most and red least in glass.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "violet deviates most and red least in glass.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A rainbow forms through refraction, dispersion and internal reflection in water droplets.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
         "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "explanation": "The electromagnetic spectrum ordered by increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "All electromagnetic waves travel at c in vacuum;",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "All electromagnetic waves travel at c in vacuum;",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "All electromagnetic waves travel at c in vacuum; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "they differ in wavelength, frequency, energy and uses.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "they differ in wavelength, frequency, energy and uses."
       ],
-      "answer": 1,
-      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 3,
+      "explanation": "they differ in wavelength, frequency, energy and uses. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "A prism produces red, orange, yellow, green, blue, indigo and violet;",
         "Changing a unit changes the physical quantity itself.",
-        "A prism produces red, orange, yellow, green, blue, indigo and violet;"
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "A prism produces red, orange, yellow, green, blue, indigo and violet; This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
-        "violet deviates most and red least in glass.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "violet deviates most and red least in glass.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 2,
+      "explanation": "violet deviates most and red least in glass. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Dispersion of Light and Colours + Electromagnetic Spectrum — when interpreting a JAMB practical or diagram for Dispersion of Light and Colours + Electromagnetic Spectrum.",
       "options": [
+        "A rainbow forms through refraction, dispersion and internal reflection in water droplets.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "A rainbow forms through refraction, dispersion and internal reflection in water droplets."
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum."
+      "answer": 0,
+      "explanation": "A rainbow forms through refraction, dispersion and internal reflection in water droplets. This is the syllabus point being tested in Dispersion of Light and Colours + Electromagnetic Spectrum.",
+      "focusIndex": 1
     },
     {
       "question": "A radio wave has frequency 100 MHz. Find its wavelength in vacuum.",
@@ -526,7 +565,8 @@
         "4 m"
       ],
       "answer": 0,
-      "explanation": "λ=c/f=3×10⁸/(100×10⁶)=3 m."
+      "explanation": "λ=c/f=3×10⁸/(100×10⁶)=3 m.",
+      "focusIndex": 2
     }
   ]
 }

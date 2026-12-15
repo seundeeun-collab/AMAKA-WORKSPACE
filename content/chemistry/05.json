@@ -91,68 +91,74 @@
     {
       "question": "Which statement about this syllabus point is correct? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases."
       ],
-      "answer": 0,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
         "Oxygen supports combustion and respiration;",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
+      "answer": 0,
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "nitrogen is comparatively unreactive and is used in ammonia manufacture."
       ],
-      "answer": 0,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates."
+        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air."
+      "answer": 1,
+      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "Test gases with specific reagents: oxygen relights a glowing splint;",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Test gases with specific reagents: oxygen relights a glowing splint;"
       ],
-      "answer": 0,
-      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "carbon dioxide turns limewater milky.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "carbon dioxide turns limewater milky."
       ],
-      "answer": 2,
-      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Air — Burning charcoal in a poorly ventilated room.",
@@ -163,175 +169,263 @@
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 1,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
-        "Oxygen supports combustion and respiration;",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Oxygen supports combustion and respiration;"
       ],
-      "answer": 0,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
         "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Air — Burning charcoal in a poorly ventilated room.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates."
       ],
-      "answer": 1,
-      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Air — Testing exhaled air with limewater.",
       "options": [
-        "Test gases with specific reagents: oxygen relights a glowing splint;",
         "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Test gases with specific reagents: oxygen relights a glowing splint;"
       ],
-      "answer": 0,
-      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Air — Testing exhaled air with limewater.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "carbon dioxide turns limewater milky."
+        "carbon dioxide turns limewater milky.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Air — Testing exhaled air with limewater.",
       "options": [
-        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 0,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Air — Testing exhaled air with limewater.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Oxygen supports combustion and respiration;",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Oxygen supports combustion and respiration;"
       ],
-      "answer": 1,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Air — Testing exhaled air with limewater.",
       "options": [
+        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
         "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
-        "Subscripts may be changed to balance an equation."
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Air — Testing exhaled air with limewater.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates."
       ],
-      "answer": 1,
-      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Air — Testing exhaled air with limewater.",
       "options": [
         "Test gases with specific reagents: oxygen relights a glowing splint;",
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 0,
-      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air."
+      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Air — Testing exhaled air with limewater.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
         "carbon dioxide turns limewater milky.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 2,
-      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air."
+      "answer": 0,
+      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Air — Testing exhaled air with limewater.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
+        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Air — Testing exhaled air with limewater.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "Oxygen supports combustion and respiration;"
       ],
       "answer": 3,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Air — Nitrogen used to make fertiliser.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "nitrogen is comparatively unreactive and is used in ammonia manufacture."
+        "Subscripts may be changed to balance an equation.",
+        "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Air — Nitrogen used to make fertiliser.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
         "Subscripts may be changed to balance an equation.",
+        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Air — Nitrogen used to make fertiliser.",
+      "options": [
+        "Test gases with specific reagents: oxygen relights a glowing splint;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Air — Nitrogen used to make fertiliser.",
+      "options": [
+        "carbon dioxide turns limewater milky.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Air — Nitrogen used to make fertiliser.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Air — Nitrogen used to make fertiliser.",
+      "options": [
+        "Oxygen supports combustion and respiration;",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 0,
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Air — Nitrogen used to make fertiliser.",
+      "options": [
+        "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Air — Nitrogen used to make fertiliser.",
+      "options": [
+        "Subscripts may be changed to balance an equation.",
+        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 1,
+      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Air — Nitrogen used to make fertiliser.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
@@ -339,161 +433,104 @@
         "Atoms are destroyed when a balanced reaction occurs."
       ],
       "answer": 2,
-      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Air — Nitrogen used to make fertiliser.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "carbon dioxide turns limewater milky."
-      ],
-      "answer": 3,
-      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Air — Nitrogen used to make fertiliser.",
-      "options": [
-        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Air — Nitrogen used to make fertiliser.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Oxygen supports combustion and respiration;"
-      ],
-      "answer": 3,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Air — Nitrogen used to make fertiliser.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
-    },
-    {
-      "question": "Which definition matches the term being tested? Air — Nitrogen used to make fertiliser.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates."
-      ],
-      "answer": 3,
-      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Air — Nitrogen used to make fertiliser.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Test gases with specific reagents: oxygen relights a glowing splint;"
-      ],
-      "answer": 3,
-      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air."
+      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Air — Nitrogen used to make fertiliser.",
       "options": [
+        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "carbon dioxide turns limewater milky.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "carbon dioxide turns limewater milky."
       ],
-      "answer": 1,
-      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air."
+      "answer": 3,
+      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 1,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Oxygen supports combustion and respiration;",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Oxygen supports combustion and respiration;",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 1,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates."
+        "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air."
+      "answer": 1,
+      "explanation": "Pollutants include carbon monoxide, sulfur dioxide, nitrogen oxides and particulates. This is the syllabus point being tested in Air.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
-        "Test gases with specific reagents: oxygen relights a glowing splint;",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Test gases with specific reagents: oxygen relights a glowing splint;",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 0,
-      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "Test gases with specific reagents: oxygen relights a glowing splint; This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "carbon dioxide turns limewater milky."
+        "carbon dioxide turns limewater milky.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air."
+      "answer": 2,
+      "explanation": "carbon dioxide turns limewater milky. This is the syllabus point being tested in Air.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
+        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air."
+      "answer": 0,
+      "explanation": "Dry air is mostly nitrogen (~78%) and oxygen (~21%), with argon, carbon dioxide and trace gases. This is the syllabus point being tested in Air.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Air — when interpreting a JAMB practical or diagram for Air.",
@@ -504,18 +541,20 @@
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 1,
-      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air."
+      "explanation": "Oxygen supports combustion and respiration; This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Air — when interpreting a JAMB practical or diagram for Air.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "nitrogen is comparatively unreactive and is used in ammonia manufacture."
+        "nitrogen is comparatively unreactive and is used in ammonia manufacture.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air."
+      "answer": 1,
+      "explanation": "nitrogen is comparatively unreactive and is used in ammonia manufacture. This is the syllabus point being tested in Air.",
+      "focusIndex": 1
     },
     {
       "question": "10 cm³ oxygen reacts with excess hydrogen. What volume of steam forms at the same temperature and pressure?",
@@ -526,7 +565,8 @@
         "21 cm³ steam"
       ],
       "answer": 0,
-      "explanation": "2H₂ + O₂ → 2H₂O; volume ratio 1:2, so 20 cm³ steam forms."
+      "explanation": "2H₂ + O₂ → 2H₂O; volume ratio 1:2, so 20 cm³ steam forms.",
+      "focusIndex": 2
     }
   ]
 }

@@ -91,442 +91,482 @@
     {
       "question": "Which statement about this syllabus point is correct? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
-        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
         "Respiration and breathing mean exactly the same process.",
+        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 0,
-      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 1,
+      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Xylem conducts water/mineral salts and supports;",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 2,
-      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
-        "phloem translocates sugars;",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "phloem translocates sugars;",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 0,
-      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 2,
+      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "collenchyma and sclerenchyma provide support."
+        "collenchyma and sclerenchyma provide support.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 2,
+      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems."
+        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 1,
+      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "Use structure-function links and labelled diagrams;",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "Use structure-function links and labelled diagrams;"
       ],
-      "answer": 1,
-      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
         "distinguish xylem vessel direction from phloem translocation.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 1,
-      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
-        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 1,
+      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "Xylem conducts water/mineral salts and supports;"
       ],
       "answer": 3,
-      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Internal Structure of Flowering Plant and Mammal — Tracing water from maize roots to leaves.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "phloem translocates sugars;"
+        "phloem translocates sugars;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 1,
+      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
       "options": [
-        "collenchyma and sclerenchyma provide support.",
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
         "Respiration and breathing mean exactly the same process.",
-        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 1,
-      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Use structure-function links and labelled diagrams;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
-        "distinguish xylem vessel direction from phloem translocation.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Xylem conducts water/mineral salts and supports;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "phloem translocates sugars;"
-      ],
-      "answer": 3,
-      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which definition matches the term being tested? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
         "collenchyma and sclerenchyma provide support."
       ],
       "answer": 3,
-      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Use structure-function links and labelled diagrams;",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "distinguish xylem vessel direction from phloem translocation."
+      ],
+      "answer": 3,
+      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Xylem conducts water/mineral salts and supports;"
+      ],
+      "answer": 3,
+      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates sugars;",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "collenchyma and sclerenchyma provide support.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Internal Structure of Flowering Plant and Mammal — Comparing a dicot stem and root section.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Use structure-function links and labelled diagrams;"
       ],
       "answer": 3,
-      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "distinguish xylem vessel direction from phloem translocation.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 2,
+      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
         "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
-        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "Xylem conducts water/mineral salts and supports;",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 1,
-      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "phloem translocates sugars;",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 1,
-      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "collenchyma and sclerenchyma provide support."
-      ],
-      "answer": 3,
-      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
-      "options": [
-        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
         "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates sugars;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
+      "options": [
+        "collenchyma and sclerenchyma provide support.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
-        "Use structure-function links and labelled diagrams;",
-        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "Use structure-function links and labelled diagrams;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 2,
+      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "distinguish xylem vessel direction from phloem translocation.",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 1,
-      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 0,
+      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
         "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Internal Structure of Flowering Plant and Mammal — Locating the liver in a mammal digestive system.",
       "options": [
-        "Xylem conducts water/mineral salts and supports;",
-        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "Xylem conducts water/mineral salts and supports;"
       ],
-      "answer": 0,
-      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "phloem translocates sugars;",
-        "All organisms in a habitat occupy the same niche."
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "phloem translocates sugars;"
       ],
-      "answer": 2,
-      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "collenchyma and sclerenchyma provide support.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "collenchyma and sclerenchyma provide support."
       ],
-      "answer": 1,
-      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
+        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems."
       ],
-      "answer": 1,
-      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "Use structure-function links and labelled diagrams;",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "Use structure-function links and labelled diagrams; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "distinguish xylem vessel direction from phloem translocation.",
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "distinguish xylem vessel direction from phloem translocation. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections."
       ],
-      "answer": 2,
-      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "In roots, stems and leaves, locate epidermis, cortex, xylem, phloem and supporting tissues in transverse sections. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "Xylem conducts water/mineral salts and supports;"
+        "An individual changes its genes because it needs to adapt.",
+        "Xylem conducts water/mineral salts and supports;",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 2,
+      "explanation": "Xylem conducts water/mineral salts and supports; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "phloem translocates sugars;",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "phloem translocates sugars;"
       ],
-      "answer": 1,
-      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 3,
+      "explanation": "phloem translocates sugars; This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "collenchyma and sclerenchyma provide support.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "explanation": "collenchyma and sclerenchyma provide support. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Internal Structure of Flowering Plant and Mammal — when interpreting a JAMB practical or diagram for Internal Structure of Flowering Plant and Mammal.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal."
+      "answer": 0,
+      "explanation": "Mammalian organs form digestive, respiratory, circulatory, excretory and reproductive systems. This is the syllabus point being tested in Internal Structure of Flowering Plant and Mammal.",
+      "focusIndex": 2
     }
   ]
 }

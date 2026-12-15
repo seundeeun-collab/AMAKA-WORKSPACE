@@ -91,225 +91,185 @@
     {
       "question": "Which statement about this syllabus point is correct? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "Use kelvin, not Celsius.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Use kelvin, not Celsius.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
         "A scalar always has a direction.",
+        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
+      "answer": 1,
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 0,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Gas Laws — Air trapped in a bicycle pump.",
-      "options": [
-        "Use kelvin, not Celsius.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Gas Laws — Air trapped in a bicycle pump.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Use kelvin, not Celsius."
+      ],
+      "answer": 3,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Gas Laws — Air trapped in a bicycle pump.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas."
+        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
+      "answer": 1,
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Gas Laws — A balloon expanding in the sun.",
       "options": [
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
-        "Changing a unit changes the physical quantity itself."
+        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume."
       ],
-      "answer": 2,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Gas Laws — A balloon expanding in the sun.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Charles’s law: at constant pressure, volume is proportional to absolute temperature."
+        "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 1,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Gas Laws — A balloon expanding in the sun.",
       "options": [
-        "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "Pressure law: at constant volume, pressure is proportional to absolute temperature."
       ],
-      "answer": 0,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Gas Laws — A balloon expanding in the sun.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Use kelvin, not Celsius."
+        "Use kelvin, not Celsius.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "answer": 1,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Gas Laws — A balloon expanding in the sun.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Gas Laws — A balloon expanding in the sun.",
-      "options": [
-        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Gas Laws — A balloon expanding in the sun.",
-      "options": [
-        "A scalar always has a direction.",
-        "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
     },
     {
-      "question": "Which definition matches the term being tested? Gas Laws — A balloon expanding in the sun.",
-      "options": [
-        "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Gas Laws — A balloon expanding in the sun.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Use kelvin, not Celsius."
-      ],
-      "answer": 3,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Gas Laws — A balloon expanding in the sun.",
-      "options": [
-        "A scalar always has a direction.",
-        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Gas Laws — Pressure change in a sealed gas cylinder.",
+      "question": "Which statement is scientifically accurate? Gas Laws — A balloon expanding in the sun.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
@@ -317,62 +277,128 @@
         "Boyle’s law: at constant temperature, pressure is inversely proportional to volume."
       ],
       "answer": 3,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Gas Laws — A balloon expanding in the sun.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Charles’s law: at constant pressure, volume is proportional to absolute temperature."
+      ],
+      "answer": 3,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Gas Laws — A balloon expanding in the sun.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Pressure law: at constant volume, pressure is proportional to absolute temperature."
+      ],
+      "answer": 3,
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Gas Laws — A balloon expanding in the sun.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "Use kelvin, not Celsius.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Gas Laws — A balloon expanding in the sun.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Gas Laws — Pressure change in a sealed gas cylinder.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume."
+      ],
+      "answer": 3,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
+        "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "Charles’s law: at constant pressure, volume is proportional to absolute temperature."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 0,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 1,
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
-        "Use kelvin, not Celsius.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Use kelvin, not Celsius.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
+        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
         "The result is independent of the stated conditions.",
-        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
+      "answer": 0,
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
         "A scalar always has a direction.",
+        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Gas Laws — Pressure change in a sealed gas cylinder.",
@@ -383,139 +409,152 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 0,
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
-        "Use kelvin, not Celsius.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Use kelvin, not Celsius."
       ],
-      "answer": 0,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Gas Laws — Pressure change in a sealed gas cylinder.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
         "A scalar always has a direction.",
+        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "answer": 0,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "Changing a unit changes the physical quantity itself."
+        "Pressure law: at constant volume, pressure is proportional to absolute temperature."
       ],
-      "answer": 2,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Use kelvin, not Celsius.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Use kelvin, not Celsius."
       ],
-      "answer": 2,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas."
+        "The result is independent of the stated conditions.",
+        "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws."
+      "answer": 2,
+      "explanation": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂ for a fixed mass of gas. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
-        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume.",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Boyle’s law: at constant temperature, pressure is inversely proportional to volume."
       ],
-      "answer": 0,
-      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Boyle’s law: at constant temperature, pressure is inversely proportional to volume. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Charles’s law: at constant pressure, volume is proportional to absolute temperature.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 0,
+      "explanation": "Charles’s law: at constant pressure, volume is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Pressure law: at constant volume, pressure is proportional to absolute temperature.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "Pressure law: at constant volume, pressure is proportional to absolute temperature."
       ],
-      "answer": 2,
-      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws."
+      "answer": 3,
+      "explanation": "Pressure law: at constant volume, pressure is proportional to absolute temperature. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Gas Laws — when interpreting a JAMB practical or diagram for Gas Laws.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "Use kelvin, not Celsius.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws."
+      "explanation": "Use kelvin, not Celsius. This is the syllabus point being tested in Gas Laws.",
+      "focusIndex": 2
     },
     {
       "question": "A gas occupies 300 cm³ at 100 kPa. Find its volume at 150 kPa if temperature is constant.",
@@ -526,7 +565,8 @@
         "201 cm³"
       ],
       "answer": 0,
-      "explanation": "P₁V₁=P₂V₂; V₂=(100×300)/150=200 cm³."
+      "explanation": "P₁V₁=P₂V₂; V₂=(100×300)/150=200 cm³.",
+      "focusIndex": 3
     }
   ]
 }

@@ -91,46 +91,50 @@
     {
       "question": "Which statement about this syllabus point is correct? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
-        "A scalar always has a direction.",
-        "Like charges repel and unlike charges attract;",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "Like charges repel and unlike charges attract;",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
-        "charge is measured in coulombs and is conserved.",
         "The result is independent of the stated conditions.",
+        "charge is measured in coulombs and is conserved.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
         "Charging methods include friction, contact and electrostatic induction.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 0,
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electrostatics — A small shock after walking on a dry carpet.",
+      "options": [
+        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Electrostatics — A small shock after walking on a dry carpet.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics."
+      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrostatics — A small shock after walking on a dry carpet.",
@@ -141,150 +145,164 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics."
+      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "Electric field lines point away from positive charges and toward negative charges;",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "Electric field lines point away from positive charges and toward negative charges;"
       ],
-      "answer": 2,
-      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
-        "Like charges repel and unlike charges attract;",
-        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "Like charges repel and unlike charges attract;"
       ],
-      "answer": 0,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
         "The result is independent of the stated conditions.",
+        "charge is measured in coulombs and is conserved.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "charge is measured in coulombs and is conserved."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "Charging methods include friction, contact and electrostatic induction.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Electrostatics — A small shock after walking on a dry carpet.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;"
+        "The result is independent of the stated conditions.",
+        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "electric field strength E = F/q.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "Electric field lines point away from positive charges and toward negative charges;",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Electric field lines point away from positive charges and toward negative charges;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "Like charges repel and unlike charges attract;",
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Like charges repel and unlike charges attract;",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "charge is measured in coulombs and is conserved.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Charging methods include friction, contact and electrostatic induction."
+        "Charging methods include friction, contact and electrostatic induction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "A scalar always has a direction.",
-        "electric field strength E = F/q.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "electric field strength E = F/q.",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Electric field lines point away from positive charges and toward negative charges;",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Electric field lines point away from positive charges and toward negative charges;"
       ],
-      "answer": 2,
-      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Electrostatics — A charged comb attracting paper pieces.",
@@ -295,227 +313,248 @@
         "Like charges repel and unlike charges attract;"
       ],
       "answer": 3,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Electrostatics — A charged comb attracting paper pieces.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "charge is measured in coulombs and is conserved.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Electrostatics — Lightning discharge during a storm.",
       "options": [
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "Charging methods include friction, contact and electrostatic induction.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Electrostatics — Lightning discharge during a storm.",
       "options": [
-        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;"
       ],
-      "answer": 0,
-      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Electrostatics — Lightning discharge during a storm.",
       "options": [
-        "electric field strength E = F/q.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "electric field strength E = F/q.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Electrostatics — Lightning discharge during a storm.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Electric field lines point away from positive charges and toward negative charges;",
         "The result is independent of the stated conditions.",
+        "Electric field lines point away from positive charges and toward negative charges;",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics."
+      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrostatics — Lightning discharge during a storm.",
       "options": [
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Like charges repel and unlike charges attract;",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction.",
+        "Like charges repel and unlike charges attract;"
       ],
-      "answer": 2,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Electrostatics — Lightning discharge during a storm.",
       "options": [
-        "charge is measured in coulombs and is conserved.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "charge is measured in coulombs and is conserved.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrostatics — Lightning discharge during a storm.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "Charging methods include friction, contact and electrostatic induction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
-    },
-    {
-      "question": "Which definition matches the term being tested? Electrostatics — Lightning discharge during a storm.",
-      "options": [
-        "A scalar always has a direction.",
-        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Electrostatics — Lightning discharge during a storm.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "electric field strength E = F/q.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Electrostatics — Lightning discharge during a storm.",
-      "options": [
-        "Electric field lines point away from positive charges and toward negative charges;",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics."
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Electrostatics — Lightning discharge during a storm.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;"
+      ],
+      "answer": 3,
+      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electrostatics — Lightning discharge during a storm.",
+      "options": [
+        "electric field strength E = F/q.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 0,
+      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electrostatics — Lightning discharge during a storm.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Electric field lines point away from positive charges and toward negative charges;"
+      ],
+      "answer": 3,
+      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Like charges repel and unlike charges attract;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Like charges repel and unlike charges attract;"
       ],
-      "answer": 1,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "charge is measured in coulombs and is conserved."
       ],
       "answer": 3,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Charging methods include friction, contact and electrostatic induction.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
+      "answer": 0,
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
+        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;",
         "Changing a unit changes the physical quantity itself.",
-        "Coulomb force magnitude F = kq₁q₂/r² in a vacuum;"
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics."
+      "answer": 0,
+      "explanation": "Coulomb force magnitude F = kq₁q₂/r² in a vacuum; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "electric field strength E = F/q.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 1,
-      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics."
+      "explanation": "electric field strength E = F/q. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "Electric field lines point away from positive charges and toward negative charges;",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics."
+      "answer": 1,
+      "explanation": "Electric field lines point away from positive charges and toward negative charges; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
-        "A scalar always has a direction.",
-        "Like charges repel and unlike charges attract;",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Like charges repel and unlike charges attract;",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics."
+      "answer": 2,
+      "explanation": "Like charges repel and unlike charges attract; This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "charge is measured in coulombs and is conserved.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "charge is measured in coulombs and is conserved."
       ],
-      "answer": 1,
-      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics."
+      "answer": 3,
+      "explanation": "charge is measured in coulombs and is conserved. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Electrostatics — when interpreting a JAMB practical or diagram for Electrostatics.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "Charging methods include friction, contact and electrostatic induction.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics."
+      "answer": 0,
+      "explanation": "Charging methods include friction, contact and electrostatic induction. This is the syllabus point being tested in Electrostatics.",
+      "focusIndex": 1
     },
     {
       "question": "Two charges 2 μC and 3 μC are 0.30 m apart in vacuum. Find the force (k=9×10⁹).",
@@ -526,7 +565,8 @@
         "1.6 N"
       ],
       "answer": 0,
-      "explanation": "F=kq₁q₂/r²=9×10⁹×2×10⁻⁶×3×10⁻⁶/0.09=0.60 N."
+      "explanation": "F=kq₁q₂/r²=9×10⁹×2×10⁻⁶×3×10⁻⁶/0.09=0.60 N.",
+      "focusIndex": 2
     }
   ]
 }

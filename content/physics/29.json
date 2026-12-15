@@ -91,200 +91,218 @@
     {
       "question": "Which statement about this syllabus point is correct? Capacitors — A camera flash storing energy.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Capacitance C = Q/V;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Capacitors — A camera flash storing energy.",
       "options": [
-        "A scalar always has a direction.",
         "the farad is the SI unit.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Capacitors — A camera flash storing energy.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "For parallel plates C = εA/d;",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "For parallel plates C = εA/d;"
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Capacitors — A camera flash storing energy.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "larger plate area increases capacitance, while greater separation decreases it.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Capacitors — A camera flash storing energy.",
       "options": [
-        "Capacitors in parallel add directly;",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Capacitors in parallel add directly;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors."
+      "answer": 2,
+      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Capacitors — A camera flash storing energy.",
       "options": [
         "for series, reciprocals add.",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors."
+      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Capacitors — A camera flash storing energy.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Stored energy U = ½CV² = ½QV = Q²/(2C);",
-        "A scalar always has a direction."
+        "Stored energy U = ½CV² = ½QV = Q²/(2C);"
       ],
-      "answer": 2,
-      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors."
+      "answer": 3,
+      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Capacitors — A camera flash storing energy.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "a dielectric increases capacitance.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "a dielectric increases capacitance."
       ],
-      "answer": 1,
-      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors."
+      "answer": 3,
+      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Capacitors — A camera flash storing energy.",
       "options": [
         "Capacitance C = Q/V;",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors."
+      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Capacitors — A camera flash storing energy.",
       "options": [
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "the farad is the SI unit.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors."
+      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
         "For parallel plates C = εA/d;",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 2,
-      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors."
+      "answer": 1,
+      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "larger plate area increases capacitance, while greater separation decreases it.",
         "The result is independent of the stated conditions.",
+        "larger plate area increases capacitance, while greater separation decreases it.",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors."
+      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "Capacitors in parallel add directly;",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
-        "A scalar always has a direction.",
-        "for series, reciprocals add.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "for series, reciprocals add.",
+        "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors."
+      "answer": 2,
+      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
         "Stored energy U = ½CV² = ½QV = Q²/(2C);",
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors."
+      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "a dielectric increases capacitance.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors."
+      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Capacitance C = Q/V;"
+        "Capacitance C = Q/V;",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors."
+      "answer": 1,
+      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "the farad is the SI unit.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "the farad is the SI unit."
       ],
-      "answer": 1,
-      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors."
+      "answer": 3,
+      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Capacitors — A capacitor in a radio tuning circuit.",
@@ -295,227 +313,248 @@
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors."
+      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Capacitors — A capacitor in a radio tuning circuit.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "larger plate area increases capacitance, while greater separation decreases it.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Capacitors — Capacitors smoothing a power supply.",
       "options": [
-        "A scalar always has a direction.",
-        "Capacitors in parallel add directly;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Capacitors in parallel add directly;"
       ],
-      "answer": 1,
-      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors."
+      "answer": 3,
+      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Capacitors — Capacitors smoothing a power supply.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "for series, reciprocals add."
+        "for series, reciprocals add.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors."
+      "answer": 1,
+      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Capacitors — Capacitors smoothing a power supply.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Stored energy U = ½CV² = ½QV = Q²/(2C);"
+        "Stored energy U = ½CV² = ½QV = Q²/(2C);",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors."
+      "answer": 1,
+      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Capacitors — Capacitors smoothing a power supply.",
       "options": [
-        "A scalar always has a direction.",
         "a dielectric increases capacitance.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Capacitors — Capacitors smoothing a power supply.",
       "options": [
-        "A scalar always has a direction.",
         "Capacitance C = Q/V;",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 1,
-      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Capacitors — Capacitors smoothing a power supply.",
       "options": [
-        "The result is independent of the stated conditions.",
         "the farad is the SI unit.",
         "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "A scalar always has a direction."
       ],
-      "answer": 1,
-      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Capacitors — Capacitors smoothing a power supply.",
       "options": [
         "The result is independent of the stated conditions.",
         "For parallel plates C = εA/d;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors."
-    },
-    {
-      "question": "Which definition matches the term being tested? Capacitors — Capacitors smoothing a power supply.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "larger plate area increases capacitance, while greater separation decreases it.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Capacitors — Capacitors smoothing a power supply.",
-      "options": [
-        "Capacitors in parallel add directly;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Capacitors — Capacitors smoothing a power supply.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "for series, reciprocals add.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors."
+      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Capacitors — Capacitors smoothing a power supply.",
+      "options": [
+        "larger plate area increases capacitance, while greater separation decreases it.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 0,
+      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Capacitors — Capacitors smoothing a power supply.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Capacitors in parallel add directly;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Capacitors — Capacitors smoothing a power supply.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "for series, reciprocals add."
+      ],
+      "answer": 3,
+      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
         "Stored energy U = ½CV² = ½QV = Q²/(2C);",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 2,
-      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "a dielectric increases capacitance."
       ],
       "answer": 3,
-      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors."
+      "explanation": "a dielectric increases capacitance. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "Capacitance C = Q/V;",
         "A scalar always has a direction.",
+        "Capacitance C = Q/V;",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors."
+      "answer": 2,
+      "explanation": "Capacitance C = Q/V; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "the farad is the SI unit.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "For parallel plates C = εA/d;",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
-      "options": [
-        "larger plate area increases capacitance, while greater separation decreases it.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors."
+      "explanation": "the farad is the SI unit. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
+      "options": [
+        "A scalar always has a direction.",
+        "For parallel plates C = εA/d;",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "For parallel plates C = εA/d; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "larger plate area increases capacitance, while greater separation decreases it."
+      ],
+      "answer": 3,
+      "explanation": "larger plate area increases capacitance, while greater separation decreases it. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "Capacitors in parallel add directly;"
+        "Capacitors in parallel add directly;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors."
+      "answer": 1,
+      "explanation": "Capacitors in parallel add directly; This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "for series, reciprocals add.",
         "A scalar always has a direction.",
-        "for series, reciprocals add."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors."
+      "answer": 1,
+      "explanation": "for series, reciprocals add. This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Capacitors — when interpreting a JAMB practical or diagram for Capacitors.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
+        "Stored energy U = ½CV² = ½QV = Q²/(2C);",
         "A scalar always has a direction.",
-        "Stored energy U = ½CV² = ½QV = Q²/(2C);"
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors."
+      "answer": 0,
+      "explanation": "Stored energy U = ½CV² = ½QV = Q²/(2C); This is the syllabus point being tested in Capacitors.",
+      "focusIndex": 3
     },
     {
       "question": "A 4 μF capacitor is connected to 12 V. Find its charge.",
@@ -526,7 +565,8 @@
         "49 μC"
       ],
       "answer": 0,
-      "explanation": "Q=CV=4×10⁻⁶×12=48 μC."
+      "explanation": "Q=CV=4×10⁻⁶×12=48 μC.",
+      "focusIndex": 3
     }
   ]
 }

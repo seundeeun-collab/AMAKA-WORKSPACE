@@ -91,178 +91,194 @@
     {
       "question": "Which statement about this syllabus point is correct? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma."
       ],
-      "answer": 2,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;"
       ],
-      "answer": 0,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
-        "joints permit movement.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "joints permit movement."
       ],
-      "answer": 1,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Antagonistic muscle pairs contract and relax to move bones around a joint."
+        "An individual changes its genes because it needs to adapt.",
+        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
+      "answer": 2,
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "Hydrostatic skeletons support soft-bodied animals;",
-        "All organisms in a habitat occupy the same niche."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "exoskeletons and endoskeletons differ in position and growth.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "exoskeletons and endoskeletons differ in position and growth."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
+        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
         "An individual changes its genes because it needs to adapt.",
-        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;"
       ],
-      "answer": 2,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "joints permit movement.",
-        "All organisms in a habitat occupy the same niche."
+        "An individual changes its genes because it needs to adapt.",
+        "joints permit movement."
       ],
-      "answer": 2,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Support and Movement — A wilted vegetable regaining firmness in water.",
       "options": [
-        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
         "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 0,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
+      "answer": 2,
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "Hydrostatic skeletons support soft-bodied animals;"
-      ],
-      "answer": 3,
-      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Support and Movement — Biceps and triceps bending an elbow.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "exoskeletons and endoskeletons differ in position and growth.",
+        "Hydrostatic skeletons support soft-bodied animals;",
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement."
+      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Support and Movement — Biceps and triceps bending an elbow.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "exoskeletons and endoskeletons differ in position and growth.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 2,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
         "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;"
       ],
-      "answer": 0,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
-        "joints permit movement.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "joints permit movement.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
+      "answer": 2,
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Antagonistic muscle pairs contract and relax to move bones around a joint."
       ],
-      "answer": 1,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Support and Movement — Biceps and triceps bending an elbow.",
@@ -273,65 +289,143 @@
         "Respiration and breathing mean exactly the same process."
       ],
       "answer": 0,
-      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement."
+      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "exoskeletons and endoskeletons differ in position and growth.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement."
+      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
+        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma."
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Support and Movement — Biceps and triceps bending an elbow.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;"
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
+      "answer": 1,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Support and Movement — A snail moving with a muscular foot.",
       "options": [
         "joints permit movement.",
-        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Support and Movement — A snail moving with a muscular foot.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "Antagonistic muscle pairs contract and relax to move bones around a joint.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 1,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Support and Movement — A snail moving with a muscular foot.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
+        "Hydrostatic skeletons support soft-bodied animals;",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Support and Movement — A snail moving with a muscular foot.",
+      "options": [
+        "exoskeletons and endoskeletons differ in position and growth.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Support and Movement — A snail moving with a muscular foot.",
+      "options": [
+        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Support and Movement — A snail moving with a muscular foot.",
+      "options": [
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 0,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Support and Movement — A snail moving with a muscular foot.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "joints permit movement."
+      ],
+      "answer": 3,
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Support and Movement — A snail moving with a muscular foot.",
+      "options": [
+        "An individual changes its genes because it needs to adapt.",
+        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 1,
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Support and Movement — A snail moving with a muscular foot.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
@@ -339,73 +433,8 @@
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Support and Movement — A snail moving with a muscular foot.",
-      "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "exoskeletons and endoskeletons differ in position and growth.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Support and Movement — A snail moving with a muscular foot.",
-      "options": [
-        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 0,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Support and Movement — A snail moving with a muscular foot.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 1,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Support and Movement — A snail moving with a muscular foot.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "joints permit movement.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which definition matches the term being tested? Support and Movement — A snail moving with a muscular foot.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "Antagonistic muscle pairs contract and relax to move bones around a joint."
-      ],
-      "answer": 3,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Support and Movement — A snail moving with a muscular foot.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Hydrostatic skeletons support soft-bodied animals;",
-        "Respiration and breathing mean exactly the same process."
-      ],
-      "answer": 2,
-      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement."
+      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which fact should a candidate select for this concept? Support and Movement — A snail moving with a muscular foot.",
@@ -416,117 +445,128 @@
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 2,
-      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement."
+      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement about this syllabus point is correct? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma."
       ],
-      "answer": 1,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "joints permit movement.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 1,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
+      "answer": 2,
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "Antagonistic muscle pairs contract and relax to move bones around a joint.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "Hydrostatic skeletons support soft-bodied animals;",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement."
+      "answer": 0,
+      "explanation": "Hydrostatic skeletons support soft-bodied animals; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "exoskeletons and endoskeletons differ in position and growth."
+        "exoskeletons and endoskeletons differ in position and growth.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement."
+      "answer": 1,
+      "explanation": "exoskeletons and endoskeletons differ in position and growth. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma.",
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement."
+      "explanation": "Plant support comes from turgor, cellulose walls, xylem, collenchyma and sclerenchyma. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;"
+        "An individual changes its genes because it needs to adapt.",
+        "Mammalian skeleton protects organs, supports the body and provides muscle attachment;",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 3,
-      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement."
+      "answer": 2,
+      "explanation": "Mammalian skeleton protects organs, supports the body and provides muscle attachment; This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "joints permit movement.",
+        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "joints permit movement."
       ],
-      "answer": 1,
-      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement."
+      "answer": 3,
+      "explanation": "joints permit movement. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Support and Movement — when interpreting a JAMB practical or diagram for Support and Movement.",
       "options": [
-        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "Antagonistic muscle pairs contract and relax to move bones around a joint.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement."
+      "answer": 2,
+      "explanation": "Antagonistic muscle pairs contract and relax to move bones around a joint. This is the syllabus point being tested in Support and Movement.",
+      "focusIndex": 2
     }
   ]
 }

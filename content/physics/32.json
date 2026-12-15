@@ -91,159 +91,77 @@
     {
       "question": "Which statement about this syllabus point is correct? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
       "options": [
-        "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
-        "using Ohm’s law, P = I²R = V²/R.",
-        "Changing a unit changes the physical quantity itself."
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "using Ohm’s law, P = I²R = V²/R."
       ],
-      "answer": 2,
-      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 3,
+      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
       "options": [
-        "Electrical energy E = Pt = VIt.",
-        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Electrical energy E = Pt = VIt.",
+        "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 2,
+      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "The SI unit is the joule;"
       ],
       "answer": 3,
-      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "utility billing commonly uses the kilowatt-hour."
+        "Changing a unit changes the physical quantity itself.",
+        "utility billing commonly uses the kilowatt-hour.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 2,
+      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
       "options": [
-        "1 kWh = 3.6 × 10⁶ J.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "1 kWh = 3.6 × 10⁶ J.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 1,
+      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "Read appliance ratings as power at a specified voltage.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Read appliance ratings as power at a specified voltage."
       ],
-      "answer": 1,
-      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 3,
+      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Fuse rating and cable choice depend on current;"
-      ],
-      "answer": 3,
-      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which definition matches the term being tested? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "high-power appliances draw greater current at the same voltage.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "using Ohm’s law, P = I²R = V²/R.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 2,
-      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
-      "options": [
-        "Electrical energy E = Pt = VIt.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The SI unit is the joule;",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 2,
-      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
-      "options": [
-        "utility billing commonly uses the kilowatt-hour.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "1 kWh = 3.6 × 10⁶ J.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Read appliance ratings as power at a specified voltage.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 1,
-      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
       "options": [
         "Fuse rating and cable choice depend on current;",
         "A scalar always has a direction.",
@@ -251,205 +169,320 @@
         "The result is independent of the stated conditions."
       ],
       "answer": 0,
-      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which definition matches the term being tested? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "high-power appliances draw greater current at the same voltage."
+      ],
+      "answer": 3,
+      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "using Ohm’s law, P = I²R = V²/R.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electrical Energy and Power — Calculating a prepaid meter’s energy use.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "Electrical energy E = Pt = VIt.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The SI unit is the joule;"
+      ],
+      "answer": 3,
+      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "utility billing commonly uses the kilowatt-hour.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "1 kWh = 3.6 × 10⁶ J.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "Read appliance ratings as power at a specified voltage.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Fuse rating and cable choice depend on current;"
+      ],
+      "answer": 3,
+      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
       "options": [
-        "The result is independent of the stated conditions.",
+        "high-power appliances draw greater current at the same voltage.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "high-power appliances draw greater current at the same voltage."
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 0,
+      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
       "options": [
-        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "using Ohm’s law, P = I²R = V²/R."
       ],
       "answer": 3,
-      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
+        "Electrical energy E = Pt = VIt.",
         "Changing a unit changes the physical quantity itself.",
-        "Electrical energy E = Pt = VIt."
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 0,
+      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
       "options": [
-        "The result is independent of the stated conditions.",
         "The SI unit is the joule;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "utility billing commonly uses the kilowatt-hour."
-      ],
-      "answer": 3,
-      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Electrical Energy and Power — Choosing a fuse for a household appliance.",
-      "options": [
-        "1 kWh = 3.6 × 10⁶ J.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Electrical Energy and Power — A 1000 W kettle running for 3 minutes.",
+      "options": [
+        "A scalar always has a direction.",
+        "utility billing commonly uses the kilowatt-hour.",
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Electrical Energy and Power — Choosing a fuse for a household appliance.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "1 kWh = 3.6 × 10⁶ J.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
+        "Read appliance ratings as power at a specified voltage.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Read appliance ratings as power at a specified voltage."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 0,
+      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Fuse rating and cable choice depend on current;"
+        "Fuse rating and cable choice depend on current;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
-      "answer": 3,
-      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 1,
+      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "Which conclusion follows from the stated principle? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "high-power appliances draw greater current at the same voltage.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
         "using Ohm’s law, P = I²R = V²/R.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 0,
+      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Electrical energy E = Pt = VIt."
       ],
       "answer": 3,
-      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
-        "The SI unit is the joule;",
         "A scalar always has a direction.",
+        "The SI unit is the joule;",
         "The result is independent of the stated conditions."
       ],
-      "answer": 1,
-      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 2,
+      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "utility billing commonly uses the kilowatt-hour.",
         "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
-        "utility billing commonly uses the kilowatt-hour."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 0,
+      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "1 kWh = 3.6 × 10⁶ J.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
       ],
       "answer": 1,
-      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Electrical Energy and Power — Choosing a fuse for a household appliance.",
       "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
         "Read appliance ratings as power at a specified voltage.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 0,
+      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
+        "Fuse rating and cable choice depend on current;",
         "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Fuse rating and cable choice depend on current;"
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 1,
+      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation best accounts for this observation? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "high-power appliances draw greater current at the same voltage.",
-        "The result is independent of the stated conditions."
+        "high-power appliances draw greater current at the same voltage."
       ],
-      "answer": 2,
-      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 3,
+      "explanation": "high-power appliances draw greater current at the same voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
-        "using Ohm’s law, P = I²R = V²/R.",
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "using Ohm’s law, P = I²R = V²/R.",
         "A scalar always has a direction."
       ],
-      "answer": 0,
-      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 2,
+      "explanation": "using Ohm’s law, P = I²R = V²/R. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
@@ -460,62 +493,68 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 2,
-      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power."
+      "explanation": "Electrical energy E = Pt = VIt. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
+        "A scalar always has a direction.",
         "The SI unit is the joule;",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 1,
+      "explanation": "The SI unit is the joule; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
-        "utility billing commonly uses the kilowatt-hour.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
+        "A scalar always has a direction.",
+        "utility billing commonly uses the kilowatt-hour."
       ],
-      "answer": 0,
-      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 3,
+      "explanation": "utility billing commonly uses the kilowatt-hour. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 1
     },
     {
       "question": "Which outcome is expected when this condition changes? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
-        "1 kWh = 3.6 × 10⁶ J.",
+        "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "1 kWh = 3.6 × 10⁶ J.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 0,
-      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 2,
+      "explanation": "1 kWh = 3.6 × 10⁶ J. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
+        "A scalar always has a direction.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "Read appliance ratings as power at a specified voltage.",
-        "A scalar always has a direction."
+        "Read appliance ratings as power at a specified voltage."
       ],
-      "answer": 2,
-      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 3,
+      "explanation": "Read appliance ratings as power at a specified voltage. This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation is consistent with the evidence? Electrical Energy and Power — when interpreting a JAMB practical or diagram for Electrical Energy and Power.",
       "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
         "Fuse rating and cable choice depend on current;",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 2,
-      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power."
+      "answer": 1,
+      "explanation": "Fuse rating and cable choice depend on current; This is the syllabus point being tested in Electrical Energy and Power.",
+      "focusIndex": 3
     },
     {
       "question": "A 1.5 kW heater runs for 2 h. Find energy used in kWh and joules.",
@@ -526,7 +565,8 @@
         "30 kWh (1.08 × 10⁸ J)"
       ],
       "answer": 0,
-      "explanation": "E=Pt=1.5×2=3 kWh=3×3.6×10⁶=1.08×10⁷ J."
+      "explanation": "E=Pt=1.5×2=3 kWh=3×3.6×10⁶=1.08×10⁷ J.",
+      "focusIndex": 3
     }
   ]
 }

@@ -91,112 +91,122 @@
     {
       "question": "Which statement about this syllabus point is correct? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction."
+        "Subscripts may be changed to balance an equation.",
+        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
         "A balanced equation has equal numbers of each type of atom on both sides;",
-        "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 1,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
         "A catalyst changes the equilibrium constant.",
-        "change coefficients, never subscripts.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "change coefficients, never subscripts."
       ],
-      "answer": 1,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "Empirical formula gives the simplest whole-number atom ratio;",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Empirical formula gives the simplest whole-number atom ratio;"
       ],
-      "answer": 2,
-      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
-        "molecular formula is a whole-number multiple.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "molecular formula is a whole-number multiple."
       ],
-      "answer": 2,
-      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
         "Subscripts may be changed to balance an equation.",
-        "Percentage composition and reacting masses follow mole ratios from the balanced equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 3,
-      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination."
+      "answer": 0,
+      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
         "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
-        "Subscripts may be changed to balance an equation."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant."
       ],
-      "answer": 2,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
+      "answer": 1,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "A balanced equation has equal numbers of each type of atom on both sides;",
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "A catalyst changes the equilibrium constant.",
+        "A balanced equation has equal numbers of each type of atom on both sides;"
       ],
-      "answer": 0,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "change coefficients, never subscripts.",
-        "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "change coefficients, never subscripts.",
         "A catalyst changes the equilibrium constant."
       ],
-      "answer": 0,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Chemical Combination — Balancing the reaction of magnesium with oxygen.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "Empirical formula gives the simplest whole-number atom ratio;",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Empirical formula gives the simplest whole-number atom ratio;",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 1,
-      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Chemical Combination — Calculating salt formed from measured reactants.",
@@ -207,51 +217,56 @@
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 1,
-      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination."
+      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
       "question": "Which explanation best accounts for this observation? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
-        "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
+        "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
         "Subscripts may be changed to balance an equation."
       ],
-      "answer": 0,
-      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 3
     },
     {
       "question": "Which relationship should be used in this situation? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
+        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
         "Subscripts may be changed to balance an equation.",
         "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction."
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
+      "answer": 0,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
-        "A balanced equation has equal numbers of each type of atom on both sides;",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A balanced equation has equal numbers of each type of atom on both sides;"
       ],
-      "answer": 0,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
         "change coefficients, never subscripts.",
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
       ],
       "answer": 1,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement is scientifically accurate? Chemical Combination — Calculating salt formed from measured reactants.",
@@ -262,54 +277,203 @@
         "Subscripts may be changed to balance an equation."
       ],
       "answer": 2,
-      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination."
+      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
         "molecular formula is a whole-number multiple.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 1,
-      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
       "question": "Which definition matches the term being tested? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
         "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant."
       ],
       "answer": 0,
-      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination."
+      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
-        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
-        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
+        "Subscripts may be changed to balance an equation.",
+        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction."
       ],
-      "answer": 0,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Chemical Combination — Calculating salt formed from measured reactants.",
       "options": [
         "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "A balanced equation has equal numbers of each type of atom on both sides;",
-        "Subscripts may be changed to balance an equation."
+        "Subscripts may be changed to balance an equation.",
+        "A balanced equation has equal numbers of each type of atom on both sides;"
       ],
-      "answer": 2,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which statement about this syllabus point is correct? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "change coefficients, never subscripts.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 2,
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Empirical formula gives the simplest whole-number atom ratio;"
+      ],
+      "answer": 3,
+      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "molecular formula is a whole-number multiple.",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Atoms are destroyed when a balanced reaction occurs."
+      ],
+      "answer": 0,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A balanced equation has equal numbers of each type of atom on both sides;"
+      ],
+      "answer": 3,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "A catalyst changes the equilibrium constant.",
+        "change coefficients, never subscripts.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation.",
+        "Empirical formula gives the simplest whole-number atom ratio;"
+      ],
+      "answer": 3,
+      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "molecular formula is a whole-number multiple.",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 1,
+      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Chemical Combination — Comparing empirical and molecular formulae.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "A catalyst changes the equilibrium constant.",
+        "Percentage composition and reacting masses follow mole ratios from the balanced equation."
+      ],
+      "answer": 3,
+      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
+      "options": [
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation.",
+        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
+        "A catalyst changes the equilibrium constant."
+      ],
+      "answer": 2,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
+      "options": [
+        "A balanced equation has equal numbers of each type of atom on both sides;",
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "Subscripts may be changed to balance an equation."
+      ],
+      "answer": 0,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which relationship should be used in this situation? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
         "A catalyst changes the equilibrium constant.",
         "Subscripts may be changed to balance an equation.",
@@ -317,10 +481,11 @@
         "change coefficients, never subscripts."
       ],
       "answer": 3,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
-      "question": "Which explanation best accounts for this observation? Chemical Combination — Comparing empirical and molecular formulae.",
+      "question": "Which conclusion follows from the stated principle? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
         "Subscripts may be changed to balance an equation.",
         "Atoms are destroyed when a balanced reaction occurs.",
@@ -328,21 +493,23 @@
         "A catalyst changes the equilibrium constant."
       ],
       "answer": 2,
-      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination."
+      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
-      "question": "Which relationship should be used in this situation? Chemical Combination — Comparing empirical and molecular formulae.",
+      "question": "Which option correctly distinguishes the two ideas? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
-        "molecular formula is a whole-number multiple.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant."
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "A catalyst changes the equilibrium constant.",
+        "molecular formula is a whole-number multiple."
       ],
-      "answer": 0,
-      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 2
     },
     {
-      "question": "Which conclusion follows from the stated principle? Chemical Combination — Comparing empirical and molecular formulae.",
+      "question": "Which statement is scientifically accurate? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
         "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
@@ -350,172 +517,44 @@
         "Percentage composition and reacting masses follow mole ratios from the balanced equation."
       ],
       "answer": 3,
-      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Chemical Combination — Comparing empirical and molecular formulae.",
-      "options": [
-        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Chemical Combination — Comparing empirical and molecular formulae.",
-      "options": [
-        "A balanced equation has equal numbers of each type of atom on both sides;",
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 0,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Chemical Combination — Comparing empirical and molecular formulae.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "change coefficients, never subscripts.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which definition matches the term being tested? Chemical Combination — Comparing empirical and molecular formulae.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Empirical formula gives the simplest whole-number atom ratio;",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 1,
-      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Chemical Combination — Comparing empirical and molecular formulae.",
-      "options": [
-        "molecular formula is a whole-number multiple.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Chemical Combination — Comparing empirical and molecular formulae.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 1,
-      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction."
-      ],
-      "answer": 3,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "Subscripts may be changed to balance an equation.",
-        "A balanced equation has equal numbers of each type of atom on both sides;"
-      ],
-      "answer": 3,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
-      "options": [
-        "Subscripts may be changed to balance an equation.",
-        "change coefficients, never subscripts.",
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant."
-      ],
-      "answer": 1,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
-      "options": [
-        "Atoms are destroyed when a balanced reaction occurs.",
-        "A catalyst changes the equilibrium constant.",
-        "Empirical formula gives the simplest whole-number atom ratio;",
-        "Subscripts may be changed to balance an equation."
-      ],
-      "answer": 2,
-      "explanation": "Empirical formula gives the simplest whole-number atom ratio; This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
-      "options": [
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "molecular formula is a whole-number multiple.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 2,
-      "explanation": "molecular formula is a whole-number multiple. This is the syllabus point being tested in Chemical Combination."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
-      "options": [
-        "Percentage composition and reacting masses follow mole ratios from the balanced equation.",
-        "A catalyst changes the equilibrium constant.",
-        "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
-      ],
-      "answer": 0,
-      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination."
+      "explanation": "Percentage composition and reacting masses follow mole ratios from the balanced equation. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 3
     },
     {
       "question": "Which outcome is expected when this condition changes? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs.",
         "A catalyst changes the equilibrium constant.",
-        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction."
+        "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction.",
+        "Atoms are destroyed when a balanced reaction occurs."
       ],
-      "answer": 3,
-      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination."
+      "answer": 2,
+      "explanation": "The law of conservation of mass: atoms are rearranged, not created or destroyed in a chemical reaction. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
-        "Subscripts may be changed to balance an equation.",
-        "A catalyst changes the equilibrium constant.",
         "Atoms are destroyed when a balanced reaction occurs.",
-        "A balanced equation has equal numbers of each type of atom on both sides;"
+        "A balanced equation has equal numbers of each type of atom on both sides;",
+        "A catalyst changes the equilibrium constant.",
+        "Subscripts may be changed to balance an equation."
       ],
-      "answer": 3,
-      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination."
+      "answer": 1,
+      "explanation": "A balanced equation has equal numbers of each type of atom on both sides; This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Chemical Combination — when interpreting a JAMB practical or diagram for Chemical Combination.",
       "options": [
-        "A catalyst changes the equilibrium constant.",
-        "change coefficients, never subscripts.",
         "Subscripts may be changed to balance an equation.",
-        "Atoms are destroyed when a balanced reaction occurs."
+        "A catalyst changes the equilibrium constant.",
+        "Atoms are destroyed when a balanced reaction occurs.",
+        "change coefficients, never subscripts."
       ],
-      "answer": 1,
-      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination."
+      "answer": 3,
+      "explanation": "change coefficients, never subscripts. This is the syllabus point being tested in Chemical Combination.",
+      "focusIndex": 1
     },
     {
       "question": "How many moles are in 11 g of carbon dioxide? (Mᵣ=44)",
@@ -526,7 +565,8 @@
         "1.25 mol"
       ],
       "answer": 0,
-      "explanation": "n=m/Mᵣ=11/44=0.25 mol."
+      "explanation": "n=m/Mᵣ=11/44=0.25 mol.",
+      "focusIndex": 2
     }
   ]
 }

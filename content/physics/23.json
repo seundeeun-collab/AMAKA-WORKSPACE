@@ -93,55 +93,60 @@
       "options": [
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹."
+        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy."
+      "answer": 2,
+      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Light Energy — A shadow cast by the midday Sun.",
       "options": [
-        "A scalar always has a direction.",
-        "Transparent materials transmit light;",
+        "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "A scalar always has a direction.",
+        "Transparent materials transmit light;"
       ],
-      "answer": 1,
-      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy."
+      "answer": 3,
+      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Light Energy — A shadow cast by the midday Sun.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "translucent materials scatter it;",
         "The result is independent of the stated conditions.",
-        "A scalar always has a direction."
+        "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy."
+      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Which conclusion follows from the stated principle? Light Energy — A shadow cast by the midday Sun.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "opaque materials block transmission.",
         "The result is independent of the stated conditions."
       ],
       "answer": 2,
-      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy."
+      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Light Energy — A shadow cast by the midday Sun.",
       "options": [
-        "Light energy can be absorbed, reflected or transmitted;",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
+        "Light energy can be absorbed, reflected or transmitted;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 0,
-      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy."
+      "answer": 1,
+      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Light Energy — A shadow cast by the midday Sun.",
@@ -152,252 +157,23 @@
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy."
+      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Light Energy — A shadow cast by the midday Sun.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
+        "A pinhole camera forms an inverted image because light travels in straight lines.",
         "The result is independent of the stated conditions.",
-        "A pinhole camera forms an inverted image because light travels in straight lines."
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy."
+      "answer": 1,
+      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Light Energy — A shadow cast by the midday Sun.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Light Energy — A shadow cast by the midday Sun.",
-      "options": [
-        "Transparent materials transmit light;",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Light Energy — A shadow cast by the midday Sun.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "translucent materials scatter it;"
-      ],
-      "answer": 3,
-      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "opaque materials block transmission."
-      ],
-      "answer": 3,
-      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Light energy can be absorbed, reflected or transmitted;"
-      ],
-      "answer": 3,
-      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "intensity decreases with distance from a point source.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A pinhole camera forms an inverted image because light travels in straight lines.",
-        "A scalar always has a direction."
-      ],
-      "answer": 2,
-      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "Transparent materials transmit light;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "translucent materials scatter it;"
-      ],
-      "answer": 3,
-      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which definition matches the term being tested? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "opaque materials block transmission."
-      ],
-      "answer": 3,
-      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "Light energy can be absorbed, reflected or transmitted;"
-      ],
-      "answer": 3,
-      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which fact should a candidate select for this concept? Light Energy — A pinhole image of a street scene.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "intensity decreases with distance from a point source."
-      ],
-      "answer": 3,
-      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which statement about this syllabus point is correct? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "A pinhole camera forms an inverted image because light travels in straight lines."
-      ],
-      "answer": 3,
-      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 0,
-      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "Transparent materials transmit light;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 0,
-      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "translucent materials scatter it;",
-        "The result is independent of the stated conditions.",
-        "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
-      ],
-      "answer": 0,
-      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "opaque materials block transmission."
-      ],
-      "answer": 3,
-      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "The result is independent of the stated conditions.",
-        "Light energy can be absorbed, reflected or transmitted;",
-        "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction."
-      ],
-      "answer": 1,
-      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "Changing a unit changes the physical quantity itself.",
-        "intensity decreases with distance from a point source.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
-      ],
-      "answer": 1,
-      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which definition matches the term being tested? Light Energy — Solar panels converting sunlight to electricity.",
-      "options": [
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
-        "A pinhole camera forms an inverted image because light travels in straight lines."
-      ],
-      "answer": 3,
-      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy."
-    },
-    {
-      "question": "Which explanation is consistent with the evidence? Light Energy — Solar panels converting sunlight to electricity.",
       "options": [
         "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
@@ -405,117 +181,380 @@
         "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹."
       ],
       "answer": 3,
-      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy."
+      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 0
     },
     {
-      "question": "Which fact should a candidate select for this concept? Light Energy — Solar panels converting sunlight to electricity.",
+      "question": "Which explanation is consistent with the evidence? Light Energy — A shadow cast by the midday Sun.",
       "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
         "Transparent materials transmit light;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Light Energy — A shadow cast by the midday Sun.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "translucent materials scatter it;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "opaque materials block transmission.",
         "The result is independent of the stated conditions.",
         "A scalar always has a direction.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 0,
-      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy."
+      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
-      "question": "Which statement about this syllabus point is correct? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
+      "question": "Which explanation best accounts for this observation? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Light energy can be absorbed, reflected or transmitted;",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which relationship should be used in this situation? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "intensity decreases with distance from a point source.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "A pinhole camera forms an inverted image because light travels in straight lines.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Light Energy — A pinhole image of a street scene.",
       "options": [
         "A scalar always has a direction.",
-        "translucent materials scatter it;",
+        "Changing a unit changes the physical quantity itself.",
+        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which statement is scientifically accurate? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "A scalar always has a direction.",
+        "Transparent materials transmit light;",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself."
       ],
       "answer": 1,
-      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy."
+      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
-      "question": "Which explanation best accounts for this observation? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
+      "question": "Which outcome is expected when this condition changes? Light Energy — A pinhole image of a street scene.",
       "options": [
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "translucent materials scatter it;",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 2,
+      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which definition matches the term being tested? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "The result is independent of the stated conditions.",
         "opaque materials block transmission.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction."
+      ],
+      "answer": 1,
+      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Light energy can be absorbed, reflected or transmitted;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Light Energy — A pinhole image of a street scene.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "intensity decreases with distance from a point source.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A pinhole camera forms an inverted image because light travels in straight lines.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹."
+      ],
+      "answer": 3,
+      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "A scalar always has a direction.",
+        "Transparent materials transmit light;",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction.",
+        "translucent materials scatter it;"
+      ],
+      "answer": 3,
+      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "A scalar always has a direction.",
+        "opaque materials block transmission.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself."
+      ],
+      "answer": 1,
+      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "Light energy can be absorbed, reflected or transmitted;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
+        "intensity decreases with distance from a point source."
+      ],
+      "answer": 3,
+      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which definition matches the term being tested? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A pinhole camera forms an inverted image because light travels in straight lines.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 1,
+      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation is consistent with the evidence? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
         "The result is independent of the stated conditions.",
         "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy."
+      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which fact should a candidate select for this concept? Light Energy — Solar panels converting sunlight to electricity.",
+      "options": [
+        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
+        "Transparent materials transmit light;",
+        "The result is independent of the stated conditions."
+      ],
+      "answer": 2,
+      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement about this syllabus point is correct? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "A scalar always has a direction.",
+        "The result is independent of the stated conditions.",
+        "translucent materials scatter it;"
+      ],
+      "answer": 3,
+      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
+      "options": [
+        "Changing a unit changes the physical quantity itself.",
+        "The result is independent of the stated conditions.",
+        "opaque materials block transmission.",
+        "A scalar always has a direction."
+      ],
+      "answer": 2,
+      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Light energy can be absorbed, reflected or transmitted;",
+        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself."
+        "The result is independent of the stated conditions.",
+        "Light energy can be absorbed, reflected or transmitted;"
       ],
-      "answer": 1,
-      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy."
+      "answer": 3,
+      "explanation": "Light energy can be absorbed, reflected or transmitted; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
         "intensity decreases with distance from a point source.",
         "Changing a unit changes the physical quantity itself.",
-        "A scalar always has a direction.",
-        "The result is independent of the stated conditions."
+        "The result is independent of the stated conditions.",
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy."
+      "explanation": "intensity decreases with distance from a point source. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
         "A pinhole camera forms an inverted image because light travels in straight lines.",
-        "A scalar always has a direction.",
+        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself."
+        "A scalar always has a direction."
       ],
       "answer": 0,
-      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy."
+      "explanation": "A pinhole camera forms an inverted image because light travels in straight lines. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹.",
         "A scalar always has a direction."
       ],
       "answer": 2,
-      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy."
+      "explanation": "The speed of light in vacuum is approximately 3.0 × 10⁸ m s⁻¹. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
-        "The result is independent of the stated conditions.",
-        "Changing a unit changes the physical quantity itself.",
         "A scalar always has a direction.",
-        "Transparent materials transmit light;"
+        "Changing a unit changes the physical quantity itself.",
+        "Transparent materials transmit light;",
+        "The result is independent of the stated conditions."
       ],
-      "answer": 3,
-      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy."
+      "answer": 2,
+      "explanation": "Transparent materials transmit light; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Which definition matches the term being tested? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
-        "translucent materials scatter it;"
+        "translucent materials scatter it;",
+        "Changing a unit changes the physical quantity itself."
       ],
-      "answer": 3,
-      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy."
+      "answer": 2,
+      "explanation": "translucent materials scatter it; This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Light Energy — when interpreting a JAMB practical or diagram for Light Energy.",
       "options": [
         "A scalar always has a direction.",
-        "Changing a unit changes the physical quantity itself.",
         "The result is independent of the stated conditions.",
+        "Changing a unit changes the physical quantity itself.",
         "opaque materials block transmission."
       ],
       "answer": 3,
-      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy."
+      "explanation": "opaque materials block transmission. This is the syllabus point being tested in Light Energy.",
+      "focusIndex": 1
     },
     {
       "question": "Find the frequency of light with wavelength 6×10⁻⁷ m. Use c=3×10⁸ m s⁻¹.",
@@ -526,7 +565,8 @@
         "6 × 10¹⁴ Hz"
       ],
       "answer": 0,
-      "explanation": "f=c/λ=3×10⁸/(6×10⁻⁷)=5×10¹⁴ Hz."
+      "explanation": "f=c/λ=3×10⁸/(6×10⁻⁷)=5×10¹⁴ Hz.",
+      "focusIndex": 2
     }
   ]
 }

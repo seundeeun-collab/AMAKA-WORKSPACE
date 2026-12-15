@@ -91,46 +91,50 @@
     {
       "question": "Which statement about this syllabus point is correct? Nutrition — Green maize leaves making starch.",
       "options": [
+        "Autotrophs make organic food;",
         "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "Autotrophs make organic food;"
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Nutrition — Green maize leaves making starch.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "heterotrophs obtain it from other organisms.",
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 1,
-      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which relationship should be used in this situation? Nutrition — Green maize leaves making starch.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous."
+        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition."
+      "answer": 1,
+      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which conclusion follows from the stated principle? Nutrition — Green maize leaves making starch.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 1,
-      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition."
+      "answer": 2,
+      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 1
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Nutrition — Green maize leaves making starch.",
@@ -141,51 +145,56 @@
         "All organisms in a habitat occupy the same niche."
       ],
       "answer": 1,
-      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition."
+      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement is scientifically accurate? Nutrition — Green maize leaves making starch.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "deficiencies cause characteristic diseases."
       ],
       "answer": 3,
-      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition."
+      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which outcome is expected when this condition changes? Nutrition — Green maize leaves making starch.",
       "options": [
-        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid.",
-        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
+        "Respiration and breathing mean exactly the same process.",
+        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid."
       ],
-      "answer": 0,
-      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition."
+      "answer": 3,
+      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 3
     },
     {
       "question": "Which definition matches the term being tested? Nutrition — Green maize leaves making starch.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
         "Autotrophs make organic food;",
-        "Respiration and breathing mean exactly the same process."
+        "All organisms in a habitat occupy the same niche."
       ],
       "answer": 2,
-      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition."
+      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Nutrition — Green maize leaves making starch.",
       "options": [
+        "heterotrophs obtain it from other organisms.",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "heterotrophs obtain it from other organisms."
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Nutrition — Green maize leaves making starch.",
@@ -196,73 +205,80 @@
         "An individual changes its genes because it needs to adapt."
       ],
       "answer": 0,
-      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition."
+      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
         "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 1,
-      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition."
+      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation best accounts for this observation? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
         "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;"
       ],
       "answer": 3,
-      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition."
+      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which relationship should be used in this situation? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "deficiencies cause characteristic diseases.",
-        "All organisms in a habitat occupy the same niche."
+        "An individual changes its genes because it needs to adapt."
       ],
       "answer": 2,
-      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition."
+      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid."
       ],
-      "answer": 1,
-      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition."
+      "answer": 3,
+      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 3
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
         "Autotrophs make organic food;",
-        "Respiration and breathing mean exactly the same process."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement is scientifically accurate? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "heterotrophs obtain it from other organisms.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process."
       ],
       "answer": 1,
-      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition."
+      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Nutrition — A balanced meal of beans, rice and vegetables.",
@@ -273,43 +289,131 @@
         "Feeding modes include holozoic, parasitic, saprophytic and carnivorous."
       ],
       "answer": 3,
-      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition."
+      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
-        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
         "All organisms in a habitat occupy the same niche.",
+        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 0,
-      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition."
+      "answer": 1,
+      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 1
     },
     {
       "question": "Which explanation is consistent with the evidence? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;"
+        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition."
+      "answer": 2,
+      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which fact should a candidate select for this concept? Nutrition — A balanced meal of beans, rice and vegetables.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "deficiencies cause characteristic diseases.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 1,
-      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which statement about this syllabus point is correct? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid."
+      ],
+      "answer": 3,
+      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 3
+    },
+    {
+      "question": "Which explanation best accounts for this observation? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Autotrophs make organic food;"
+      ],
+      "answer": 3,
+      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which relationship should be used in this situation? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "heterotrophs obtain it from other organisms.",
+        "All organisms in a habitat occupy the same niche."
+      ],
+      "answer": 2,
+      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which conclusion follows from the stated principle? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous.",
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 1,
+      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
+    },
+    {
+      "question": "Which option correctly distinguishes the two ideas? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process.",
+        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
+        "An individual changes its genes because it needs to adapt."
+      ],
+      "answer": 2,
+      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 1
+    },
+    {
+      "question": "Which statement is scientifically accurate? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "Respiration and breathing mean exactly the same process.",
+        "An individual changes its genes because it needs to adapt.",
+        "All organisms in a habitat occupy the same niche.",
+        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;"
+      ],
+      "answer": 3,
+      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which outcome is expected when this condition changes? Nutrition — Testing cassava extract for starch.",
+      "options": [
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
+        "deficiencies cause characteristic diseases.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "answer": 2,
+      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
+    },
+    {
+      "question": "Which definition matches the term being tested? Nutrition — Testing cassava extract for starch.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
         "An individual changes its genes because it needs to adapt.",
@@ -317,216 +421,152 @@
         "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid."
       ],
       "answer": 3,
-      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which explanation best accounts for this observation? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "Autotrophs make organic food;"
-      ],
-      "answer": 3,
-      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which relationship should be used in this situation? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche.",
-        "heterotrophs obtain it from other organisms."
-      ],
-      "answer": 3,
-      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which conclusion follows from the stated principle? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 0,
-      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which option correctly distinguishes the two ideas? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
-        "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
-      ],
-      "answer": 1,
-      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which statement is scientifically accurate? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 2,
-      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which outcome is expected when this condition changes? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "deficiencies cause characteristic diseases."
-      ],
-      "answer": 3,
-      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition."
-    },
-    {
-      "question": "Which definition matches the term being tested? Nutrition — Testing cassava extract for starch.",
-      "options": [
-        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid.",
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt."
-      ],
-      "answer": 0,
-      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition."
+      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 3
     },
     {
       "question": "Which explanation is consistent with the evidence? Nutrition — Testing cassava extract for starch.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Autotrophs make organic food;"
+        "All organisms in a habitat occupy the same niche.",
+        "Autotrophs make organic food;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition."
+      "answer": 2,
+      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which fact should a candidate select for this concept? Nutrition — Testing cassava extract for starch.",
       "options": [
-        "heterotrophs obtain it from other organisms.",
-        "An individual changes its genes because it needs to adapt.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "heterotrophs obtain it from other organisms.",
+        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 0,
-      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition."
+      "answer": 1,
+      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which statement about this syllabus point is correct? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous."
+        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous.",
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition."
+      "answer": 2,
+      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation best accounts for this observation? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche.",
+        "An individual changes its genes because it needs to adapt.",
         "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
-        "An individual changes its genes because it needs to adapt."
+        "All organisms in a habitat occupy the same niche.",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 2,
-      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition."
+      "answer": 1,
+      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 1
     },
     {
       "question": "Which relationship should be used in this situation? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
-        "Respiration and breathing mean exactly the same process.",
-        "An individual changes its genes because it needs to adapt.",
         "All organisms in a habitat occupy the same niche.",
-        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;"
+        "An individual changes its genes because it needs to adapt.",
+        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition."
+      "answer": 2,
+      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which conclusion follows from the stated principle? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
         "deficiencies cause characteristic diseases.",
-        "An individual changes its genes because it needs to adapt."
+        "An individual changes its genes because it needs to adapt.",
+        "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche."
       ],
-      "answer": 2,
-      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "deficiencies cause characteristic diseases. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     },
     {
       "question": "Which option correctly distinguishes the two ideas? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
-        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid.",
         "Respiration and breathing mean exactly the same process.",
+        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "All organisms in a habitat occupy the same niche."
+        "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid."
       ],
-      "answer": 0,
-      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition."
+      "answer": 3,
+      "explanation": "Food tests: iodine for starch, Benedict’s with heat for reducing sugar, Biuret for protein, ethanol emulsion for lipid. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 3
     },
     {
       "question": "Which statement is scientifically accurate? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
-        "All organisms in a habitat occupy the same niche.",
         "An individual changes its genes because it needs to adapt.",
-        "Respiration and breathing mean exactly the same process.",
-        "Autotrophs make organic food;"
+        "All organisms in a habitat occupy the same niche.",
+        "Autotrophs make organic food;",
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition."
+      "answer": 2,
+      "explanation": "Autotrophs make organic food; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which outcome is expected when this condition changes? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
         "Respiration and breathing mean exactly the same process.",
+        "heterotrophs obtain it from other organisms.",
         "All organisms in a habitat occupy the same niche.",
-        "An individual changes its genes because it needs to adapt.",
-        "heterotrophs obtain it from other organisms."
+        "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 3,
-      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition."
+      "answer": 1,
+      "explanation": "heterotrophs obtain it from other organisms. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which definition matches the term being tested? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
+        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous.",
         "Respiration and breathing mean exactly the same process.",
         "All organisms in a habitat occupy the same niche.",
-        "Feeding modes include holozoic, parasitic, saprophytic and carnivorous.",
         "An individual changes its genes because it needs to adapt."
       ],
-      "answer": 2,
-      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition."
+      "answer": 0,
+      "explanation": "Feeding modes include holozoic, parasitic, saprophytic and carnivorous. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 0
     },
     {
       "question": "Which explanation is consistent with the evidence? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
         "An individual changes its genes because it needs to adapt.",
-        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen.",
+        "All organisms in a habitat occupy the same niche.",
         "Respiration and breathing mean exactly the same process.",
-        "All organisms in a habitat occupy the same niche."
+        "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen."
       ],
-      "answer": 1,
-      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition."
+      "answer": 3,
+      "explanation": "Photosynthesis uses light and chlorophyll to make carbohydrate from carbon dioxide and water, releasing oxygen. This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 1
     },
     {
       "question": "Which fact should a candidate select for this concept? Nutrition — when interpreting a JAMB practical or diagram for Nutrition.",
       "options": [
         "All organisms in a habitat occupy the same niche.",
-        "Respiration and breathing mean exactly the same process.",
+        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;",
         "An individual changes its genes because it needs to adapt.",
-        "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water;"
+        "Respiration and breathing mean exactly the same process."
       ],
-      "answer": 3,
-      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition."
+      "answer": 1,
+      "explanation": "Animal diets supply carbohydrates, proteins, lipids, vitamins, minerals and water; This is the syllabus point being tested in Nutrition.",
+      "focusIndex": 2
     }
   ]
 }
