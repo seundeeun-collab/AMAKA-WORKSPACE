@@ -44,3 +44,12 @@
 .review-content-group>h3{font-weight:850;color:#8e3d0b}
 .review-row p,.review-row small{font-size:14px;font-weight:650;line-height:1.7}
 @media(max-width:760px){.lesson-content p,.lesson-content li{font-size:15px}.lesson-section h2{font-size:19px}.topic-content-card{padding:15px 13px}}
+
+/* Numbered definitions, explanations and examples on every lesson page. */
+.feature-definition,.feature-explanation{margin:12px 0;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid #e9d8cb}
+.feature-definition{border-left:5px solid #e86d22;background:#fff9f3}
+.feature-explanation{border-left:5px solid #7339a8}
+.feature-definition>span,.feature-explanation>span,.content-example>span{display:block;margin-bottom:7px;font-size:11px;letter-spacing:1px;font-weight:950;color:#873d11}
+.feature-definition p,.feature-explanation li,.content-example p{font-size:15px!important;line-height:1.8;font-weight:750!important}
+.feature-explanation ol{margin:6px 0;padding-left:23px}
+.content-example{border:1px solid #f2d4bd}
